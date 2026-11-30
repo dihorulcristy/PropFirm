@@ -5,7 +5,7 @@ import { ArrowLeft, CheckCircle, AlertCircle, TrendingUp, Clock, Target, Award }
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'How Hard Is It To Get Funded Trading? Complete 2026 Guide | PropFirmHub',
+    title: 'How Hard Is It To Get Funded Trading? Complete 2026 Guide | ProFirmsHub',
     description: 'Discover the real difficulty of getting funded in prop trading. Learn success rates, key challenges, and proven strategies to increase your chances of passing prop firm evaluations in 2026.',
     keywords: 'how hard is it to get funded trading, prop firm funding difficulty, prop trading success rate, get funded trading, prop firm challenge pass rate, funded trader success, prop trading evaluation',
     openGraph: {
@@ -36,7 +36,7 @@ export default function HowHardIsItToGetFundedTrading() {
                         <div className="flex items-center gap-4 text-sm text-slate-400">
                             <span>November 27, 2026</span>
                             <span>•</span>
-                            <span>PropFirmHub Team</span>
+                            <span>ProFirmsHub Team</span>
                             <span>•</span>
                             <span>12 min read</span>
                         </div>

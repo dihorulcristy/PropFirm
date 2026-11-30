@@ -12,27 +12,27 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentPath = `/${lang}/about`;
 
     const titles: Record<string, string> = {
-        en: 'About Us | PropFirmHub',
-        ro: 'Despre Noi | PropFirmHub',
-        es: 'Sobre Nosotros | PropFirmHub',
-        it: 'Chi Siamo | PropFirmHub',
+        en: 'About Us | ProFirmsHub',
+        ro: 'Despre Noi | ProFirmsHub',
+        es: 'Sobre Nosotros | ProFirmsHub',
+        it: 'Chi Siamo | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
-        en: 'Learn more about PropFirmHub. Our mission is to provide unbiased, data-driven comparisons of the top proprietary trading firms worldwide.',
-        ro: 'Află mai multe despre PropFirmHub. Misiunea noastră este de a oferi comparații imparțiale și bazate pe date ale celor mai bune firme de prop trading.',
-        es: 'Saber más sobre PropFirmHub. Nuestra misión es proporcionar comparaciones imparciales basadas en datos de las principales firmas de trading propietario.',
-        it: 'Scopri di più su PropFirmHub. La nostra missione è fornire confronti imparziali e basati sui dati delle migliori società di trading proprietario.',
+        en: 'Learn more about ProFirmsHub. Our mission is to provide unbiased, data-driven comparisons of the top proprietary trading firms worldwide.',
+        ro: 'Află mai multe despre ProFirmsHub. Misiunea noastră este de a oferi comparații imparțiale și bazate pe date ale celor mai bune firme de prop trading.',
+        es: 'Saber más sobre ProFirmsHub. Nuestra misión es proporcionar comparaciones imparciales basadas en datos de las principales firmas de trading propietario.',
+        it: 'Scopri di più su ProFirmsHub. La nostra missione è fornire confronti imparziali e basati sui dati delle migliori società di trading proprietario.',
     };
 
     return {
         title: titles[lang] || titles.en,
         description: descriptions[lang] || descriptions.en,
-        keywords: ['about propfirmhub', 'prop firm reviews team', 'prop trading experts', 'independent prop firm comparisons'],
+        keywords: ['about profirmshub', 'prop firm reviews team', 'prop trading experts', 'independent prop firm comparisons'],
         alternates: {
             canonical: `${baseUrl}${currentPath}`,
             languages: {
@@ -55,14 +55,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 const translations = {
     en: {
-        title: "About PropFirmHub",
+        title: "About ProFirmsHub",
         subtitle: "Your Trusted Guide to Proprietary Trading Firms",
         missionTitle: "Our Mission",
-        missionText: "PropFirmHub was founded with a clear purpose: to help traders make informed decisions when choosing a proprietary trading firm. We provide unbiased, data-driven comparisons of the top prop firms worldwide, saving you hours of research and helping you avoid costly mistakes.",
+        missionText: "ProFirmsHub was founded with a clear purpose: to help traders make informed decisions when choosing a proprietary trading firm. We provide unbiased, data-driven comparisons of the top prop firms worldwide, saving you hours of research and helping you avoid costly mistakes.",
         whoWeAreTitle: "Who We Are",
         whoWeAreText: "We are a team of experienced traders and financial analysts who have personally tested and evaluated dozens of prop trading firms. Our team combines over 15 years of combined trading experience across forex, futures, and equity markets. We understand the challenges traders face because we've been there ourselves.",
         methodologyTitle: "Our Review Methodology",
-        methodologySubtitle: "Every firm review on PropFirmHub follows a rigorous, multi-step evaluation process:",
+        methodologySubtitle: "Every firm review on ProFirmsHub follows a rigorous, multi-step evaluation process:",
         methodologySteps: [
             {
                 title: "Account Testing",
@@ -108,14 +108,14 @@ const translations = {
         contactButton: "Contact Us →"
     },
     ro: {
-        title: "Despre PropFirmHub",
+        title: "Despre ProFirmsHub",
         subtitle: "Ghidul Tău de Încredere pentru Firmele de Trading Proprietar",
         missionTitle: "Misiunea Noastră",
-        missionText: "PropFirmHub a fost fondat cu un scop clar: să ajute traderii să ia decizii informate atunci când aleg o firmă de trading proprietar. Oferim comparații imparțiale, bazate pe date, ale celor mai bune firme prop din lume, economisind ore de cercetare și ajutând la evitarea greșelilor costisitoare.",
+        missionText: "ProFirmsHub a fost fondat cu un scop clar: să ajute traderii să ia decizii informate atunci când aleg o firmă de trading proprietar. Oferim comparații imparțiale, bazate pe date, ale celor mai bune firme prop din lume, economisind ore de cercetare și ajutând la evitarea greșelilor costisitoare.",
         whoWeAreTitle: "Cine Suntem",
         whoWeAreText: "Suntem o echipă de traderi experimentați și analiști financiari care au testat și evaluat personal zeci de firme de trading proprietar. Echipa noastră combină peste 15 ani de experiență de trading în piețe forex, futures și acțiuni. Înțelegem provocările cu care se confruntă traderii pentru că am trecut prin ele noi înșine.",
         methodologyTitle: "Metodologia Noastră de Evaluare",
-        methodologySubtitle: "Fiecare recenzie de pe PropFirmHub urmează un proces de evaluare rigoros, cu mai mulți pași:",
+        methodologySubtitle: "Fiecare recenzie de pe ProFirmsHub urmează un proces de evaluare rigoros, cu mai mulți pași:",
         methodologySteps: [
             {
                 title: "Testarea Conturilor",
@@ -161,14 +161,14 @@ const translations = {
         contactButton: "Contactează-ne →"
     },
     es: {
-        title: "Sobre PropFirmHub",
+        title: "Sobre ProFirmsHub",
         subtitle: "Tu Guía de Confianza para Firmas de Trading Propietario",
         missionTitle: "Nuestra Misión",
-        missionText: "PropFirmHub fue fundado con un propósito claro: ayudar a los traders a tomar decisiones informadas al elegir una firma de trading propietario. Proporcionamos comparaciones imparciales basadas en datos de las mejores firmas prop del mundo, ahorrándote horas de investigación y ayudándote a evitar errores costosos.",
+        missionText: "ProFirmsHub fue fundado con un propósito claro: ayudar a los traders a tomar decisiones informadas al elegir una firma de trading propietario. Proporcionamos comparaciones imparciales basadas en datos de las mejores firmas prop del mundo, ahorrándote horas de investigación y ayudándote a evitar errores costosos.",
         whoWeAreTitle: "Quiénes Somos",
         whoWeAreText: "Somos un equipo de traders experimentados y analistas financieros que han probado y evaluado personalmente docenas de firmas de trading propietario. Nuestro equipo combina más de 15 años de experiencia combinada en trading en mercados de forex, futuros y acciones. Entendemos los desafíos que enfrentan los traders porque nosotros mismos los hemos vivido.",
         methodologyTitle: "Nuestra Metodología de Revisión",
-        methodologySubtitle: "Cada revisión en PropFirmHub sigue un riguroso proceso de evaluación de múltiples pasos:",
+        methodologySubtitle: "Cada revisión en ProFirmsHub sigue un riguroso proceso de evaluación de múltiples pasos:",
         methodologySteps: [
             {
                 title: "Prueba de Cuentas",
@@ -214,14 +214,14 @@ const translations = {
         contactButton: "Contáctanos →"
     },
     it: {
-        title: "Informazioni su PropFirmHub",
+        title: "Informazioni su ProFirmsHub",
         subtitle: "La Tua Guida Affidabile alle Società di Trading Proprietario",
         missionTitle: "La Nostra Missione",
-        missionText: "PropFirmHub è stato fondato con uno scopo chiaro: aiutare i trader a prendere decisioni informate nella scelta di una società di trading proprietario. Forniamo confronti imparziali e basati sui dati delle migliori prop firm al mondo, risparmiandoti ore di ricerca e aiutandoti a evitare errori costosi.",
+        missionText: "ProFirmsHub è stato fondato con uno scopo chiaro: aiutare i trader a prendere decisioni informate nella scelta di una società di trading proprietario. Forniamo confronti imparziali e basati sui dati delle migliori prop firm al mondo, risparmiandoti ore di ricerca e aiutandoti a evitare errori costosi.",
         whoWeAreTitle: "Chi Siamo",
         whoWeAreText: "Siamo un team di trader esperti e analisti finanziari che hanno personalmente testato e valutato decine di società di trading proprietario. Il nostro team combina oltre 15 anni di esperienza di trading complessiva nei mercati forex, futures e azionari. Comprendiamo le sfide che i trader affrontano perché le abbiamo vissute noi stessi.",
         methodologyTitle: "La Nostra Metodologia di Revisione",
-        methodologySubtitle: "Ogni recensione su PropFirmHub segue un rigoroso processo di valutazione a più fasi:",
+        methodologySubtitle: "Ogni recensione su ProFirmsHub segue un rigoroso processo di valutazione a più fasi:",
         methodologySteps: [
             {
                 title: "Test dei Conti",
@@ -278,12 +278,12 @@ export default async function AboutPage({ params }: PageProps) {
         "@type": "AboutPage",
         "name": t.title,
         "description": t.missionText,
-        "url": `https://propfirms-hub.com/${lang}/about`,
+        "url": `https://profirmshub.com/${lang}/about`,
         "mainEntity": {
             "@type": "Organization",
-            "name": "PropFirmHub",
-            "url": "https://propfirms-hub.com",
-            "logo": "https://propfirms-hub.com/logo.png",
+            "name": "ProFirmsHub",
+            "url": "https://profirmshub.com",
+            "logo": "https://profirmshub.com/logo.png",
             "description": t.missionText,
             "foundingDate": "2025",
             "knowsAbout": ["Proprietary Trading", "Prop Firms", "Forex Trading", "Futures Trading", "Funded Trading Accounts"]

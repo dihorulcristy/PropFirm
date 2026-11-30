@@ -5,7 +5,7 @@ import { ArrowLeft, TrendingUp, Zap, Clock, DollarSign, AlertCircle, CheckCircle
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'HFT vs Swing Trading: Which Strategy Works Best for Prop Firms? | PropFirmHub',
+    title: 'HFT vs Swing Trading: Which Strategy Works Best for Prop Firms? | ProFirmsHub',
     description: 'Compare high-frequency trading and swing trading strategies to discover which approach maximizes profitability in prop firm evaluations. Includes real examples, success rates, and cost analysis.',
     keywords: 'HFT vs swing trading, high frequency trading prop firms, swing trading prop firms, best trading style for prop firms, scalping vs swing trading, prop firm trading strategies',
     openGraph: {
@@ -36,7 +36,7 @@ export default function HFTvsSwing() {
                         <div className="flex items-center gap-4 text-sm text-slate-400">
                             <span>November 25, 2026</span>
                             <span>•</span>
-                            <span>PropFirmHub Team</span>
+                            <span>ProFirmsHub Team</span>
                             <span>•</span>
                             <span>15 min read</span>
                         </div>

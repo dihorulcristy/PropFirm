@@ -5,7 +5,7 @@ import { ArrowLeft, DollarSign, TrendingDown, Zap, CheckCircle, Award } from 'lu
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Cheapest Prop Firms Under $100 in 2026 (15 Budget Options) | PropFirmHub',
+    title: 'Cheapest Prop Firms Under $100 in 2026 (15 Budget Options) | ProFirmsHub',
     description: 'Find the cheapest prop trading firms under $100. We ranked 15 affordable prop firms by price, features, and value. Start trading with as little as $32.',
     keywords: 'cheapest prop firms, prop firms under $100, affordable prop firms, cheap prop trading, budget prop firms 2026, low cost prop firms',
     openGraph: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         publishedTime: '2026-01-31T00:00:00Z',
     },
     alternates: {
-        canonical: 'https://propfirms-hub.com/en/blog/cheapest-prop-firms',
+        canonical: 'https://profirmshub.com/en/blog/cheapest-prop-firms',
     },
 };
 

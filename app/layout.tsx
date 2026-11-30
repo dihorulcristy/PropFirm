@@ -16,39 +16,39 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "PropFirmHub - Compare Top Prop Trading Firms 2026 | Exclusive Discounts",
+  title: "ProFirmsHub - Compare Top Prop Trading Firms 2026 | Exclusive Discounts",
   description: "Compare top prop firms 2026. Exclusive discounts, evaluation rules & pricing. FTMO, FunderPro, TradingCult & more. Find your perfect firm!",
   keywords: ["prop trading", "prop firms", "FTMO", "funded trading", "trading evaluation", "prop firm comparison", "FunderPro", "TradingCult", "forex prop firms", "futures prop firms"],
-  authors: [{ name: "PropFirmHub Team" }],
-  creator: "PropFirmHub",
-  publisher: "PropFirmHub",
+  authors: [{ name: "ProFirmsHub Team" }],
+  creator: "ProFirmsHub",
+  publisher: "ProFirmsHub",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://propfirms-hub.com'),
+  metadataBase: new URL('https://profirmshub.com'),
   alternates: {
     canonical: '/',
     languages: {
-      'en': 'https://propfirms-hub.com',
-      'ro': 'https://propfirms-hub.com/ro',
-      'es': 'https://propfirms-hub.com/es',
-      'it': 'https://propfirms-hub.com/it',
-      'x-default': 'https://propfirms-hub.com',
+      'en': 'https://profirmshub.com',
+      'ro': 'https://profirmshub.com/ro',
+      'es': 'https://profirmshub.com/es',
+      'it': 'https://profirmshub.com/it',
+      'x-default': 'https://profirmshub.com',
     },
   },
   openGraph: {
-    title: 'PropFirmHub - Compare Top Prop Trading Firms 2026',
+    title: 'ProFirmsHub - Compare Top Prop Trading Firms 2026',
     description: 'Compare the best prop trading firms with exclusive discount codes. FTMO, FunderPro, TradingCult & more. Find the perfect firm for your trading style.',
-    url: 'https://propfirms-hub.com',
-    siteName: 'PropFirmHub',
+    url: 'https://profirmshub.com',
+    siteName: 'ProFirmsHub',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'PropFirmHub - Compare Top Prop Trading Firms',
+        alt: 'ProFirmsHub - Compare Top Prop Trading Firms',
       },
     ],
     locale: 'en_US',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'PropFirmHub - Compare Top Prop Trading Firms 2026',
+    title: 'ProFirmsHub - Compare Top Prop Trading Firms 2026',
     description: 'Compare the best prop trading firms with exclusive discount codes. Find the perfect firm for your trading style.',
     images: ['/og-image.jpg'],
   },

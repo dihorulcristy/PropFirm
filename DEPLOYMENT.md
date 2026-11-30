@@ -1,4 +1,4 @@
-# 🚀 Deployment Guide - PropFirmHub
+# 🚀 Deployment Guide - ProFirmsHub
 
 ## Metoda 1: Vercel (RECOMANDAT - GRATUIT)
 
@@ -112,7 +112,7 @@
 
 ## 🎯 Recomandarea Mea
 
-**Pentru PropFirmHub, recomand Vercel:**
+**Pentru ProFirmsHub, recomand Vercel:**
 - ✅ Cel mai rapid deploy
 - ✅ Optimizat pentru Next.js
 - ✅ Analytics gratuit

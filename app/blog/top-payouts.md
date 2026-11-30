@@ -1,7 +1,7 @@
 ---
 title: "Top 30 Fastest Prop Firm Payouts in 2025"
 date: "2025-11-25"
-author: "PropFirmHub Team"
+author: "ProFirmsHub Team"
 category: "Rankings"
 excerpt: "Discover which prop firms pay the fastest in 2025. See real payout data, processing times, and trader testimonials for the top 30 firms."
 featured: true

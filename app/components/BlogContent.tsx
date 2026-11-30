@@ -7,7 +7,7 @@ import type { Locale } from '@/lib/i18n/config';
 // Translations
 const translations = {
     en: {
-        title: "PropFirmHub Blog",
+        title: "ProFirmsHub Blog",
         subtitle: "Expert insights, in-depth guides, and the latest trends in prop trading. Everything you need to succeed as a funded trader.",
         featured: "Featured",
         readArticle: "Read Article",
@@ -18,7 +18,7 @@ const translations = {
         ctaButton: "Compare Prop Firms →"
     },
     ro: {
-        title: "Blog PropFirmHub",
+        title: "Blog ProFirmsHub",
         subtitle: "Ghiduri de expert, analize detaliate și cele mai noi tendințe în prop trading. Tot ce ai nevoie pentru a reuși ca trader finanțat.",
         featured: "Recomandat",
         readArticle: "Citește Articolul",
@@ -29,7 +29,7 @@ const translations = {
         ctaButton: "Compară Firmele Prop →"
     },
     es: {
-        title: "Blog PropFirmHub",
+        title: "Blog ProFirmsHub",
         subtitle: "Perspectivas de expertos, guías detalladas y las últimas tendencias en prop trading. Todo lo que necesitas para tener éxito como trader financiado.",
         featured: "Destacado",
         readArticle: "Leer Artículo",
@@ -40,7 +40,7 @@ const translations = {
         ctaButton: "Comparar Firmas Prop →"
     },
     it: {
-        title: "Blog PropFirmHub",
+        title: "Blog ProFirmsHub",
         subtitle: "Approfondimenti di esperti, guide dettagliate e le ultime tendenze nel prop trading. Tutto ciò di cui hai bisogno per avere successo come trader finanziato.",
         featured: "In Evidenza",
         readArticle: "Leggi Articolo",

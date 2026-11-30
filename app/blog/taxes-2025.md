@@ -1,7 +1,7 @@
 ---
 title: "Prop Firm Taxes 2025: Complete Guide for Traders"
 date: "2025-11-25"
-author: "PropFirmHub Team"
+author: "ProFirmsHub Team"
 category: "Taxes & Fees"
 excerpt: "Navigate prop firm taxation in 2025 with this comprehensive guide covering tax obligations, deductions, and strategies for maximizing your trading profits."
 featured: true

@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
 
     const m = meta[lang as keyof typeof meta] || meta.en;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const articlePath = '/blog/pass-rates-2026';
     const canonicalUrl = `${baseUrl}/${lang}${articlePath}`;
 
@@ -72,11 +72,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             description: m.description,
             type: 'article',
             url: canonicalUrl,
-            siteName: 'PropFirmHub',
+            siteName: 'ProFirmsHub',
             locale: localeMap[lang as keyof typeof localeMap] || 'en_US',
             publishedTime: '2026-01-07T12:00:00Z',
             modifiedTime: '2026-01-07T12:00:00Z',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
             section: 'Trading Statistics',
             tags: ['prop trading', 'pass rates', 'funded trading', 'trading statistics', 'prop firm comparison'],
             images: [{
@@ -101,7 +101,7 @@ const translations = {
         title: "Prop Firm Challenge Pass Rates 2026",
         subtitle: "Real Data & Statistics",
         date: "January 7, 2026",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "12 min read",
         intro: "What are the real pass rates for prop firm challenges? We've analyzed data from over 15 major prop firms to give you the most accurate picture of your chances of getting funded in 2026. Spoiler: it's harder than most firms advertise, but there are ways to dramatically improve your odds.",
 
@@ -195,7 +195,7 @@ const translations = {
         title: "Rate de Trecere Prop Firm Challenge 2026",
         subtitle: "Date și Statistici Reale",
         date: "7 Ianuarie, 2026",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "12 min citire",
         intro: "Care sunt ratele reale de trecere pentru challenge-urile prop firm? Am analizat date de la peste 15 firme prop majore pentru a-ți oferi cea mai accurată imagine a șanselor tale de a fi finanțat în 2026. Spoiler: este mai greu decât reclamă majoritatea firmelor, dar există modalități de a-ți îmbunătăți dramatic șansele.",
 
@@ -289,7 +289,7 @@ const translations = {
         title: "Tasas de Aprobación Prop Firm Challenge 2026",
         subtitle: "Datos y Estadísticas Reales",
         date: "7 de Enero, 2026",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "12 min lectura",
         intro: "¿Cuáles son las tasas reales de aprobación para los desafíos de prop firms? Hemos analizado datos de más de 15 firmas prop importantes para darte la imagen más precisa de tus posibilidades de ser financiado en 2026. Spoiler: es más difícil de lo que anuncian la mayoría de las firmas, pero hay formas de mejorar dramáticamente tus probabilidades.",
 
@@ -386,7 +386,7 @@ export default async function PassRates2026Page({ params }: PageProps) {
     const homeLink = lang === 'en' ? '/' : `/${lang}`;
 
     // Base URL for structured data
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const articleUrl = `${baseUrl}/${lang}/blog/pass-rates-2026`;
 
     // Article Schema (JSON-LD)
@@ -398,12 +398,12 @@ export default async function PassRates2026Page({ params }: PageProps) {
         "image": `${baseUrl}/og-image.jpg`,
         "author": {
             "@type": "Organization",
-            "name": "PropFirmHub",
+            "name": "ProFirmsHub",
             "url": baseUrl
         },
         "publisher": {
             "@type": "Organization",
-            "name": "PropFirmHub",
+            "name": "ProFirmsHub",
             "logo": {
                 "@type": "ImageObject",
                 "url": `${baseUrl}/logo.png`

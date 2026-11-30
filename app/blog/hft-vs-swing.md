@@ -1,7 +1,7 @@
 ---
 title: "HFT vs Swing Trading: Which Strategy Works Best for Prop Firms?"
 date: "2025-11-25"
-author: "PropFirmHub Team"
+author: "ProFirmsHub Team"
 category: "Trading Strategies"
 excerpt: "Compare high-frequency trading and swing trading strategies to discover which approach maximizes profitability in prop firm evaluations."
 featured: true

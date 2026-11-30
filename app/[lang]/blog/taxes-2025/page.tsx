@@ -12,14 +12,14 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const slug = 'taxes-2025';
     const currentPath = `/${lang}/blog/${slug}`;
 
     const titles: Record<string, string> = {
-        en: 'Prop Firm Taxes 2026: Complete Guide for Traders | PropFirmHub',
-        ro: 'Taxe Prop Firm 2026: Ghid Complet pentru Traderi | PropFirmHub',
-        es: 'Impuestos de Firmas Prop 2026: Guía Completa para Traders | PropFirmHub',
+        en: 'Prop Firm Taxes 2026: Complete Guide for Traders | ProFirmsHub',
+        ro: 'Taxe Prop Firm 2026: Ghid Complet pentru Traderi | ProFirmsHub',
+        es: 'Impuestos de Firmas Prop 2026: Guía Completa para Traders | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             url: `${baseUrl}${currentPath}`,
             type: 'article',
             publishedTime: '2026-11-25',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
         },
     };
 }
@@ -57,7 +57,7 @@ const translations = {
         backToHome: "Back to Blog",
         title: "Prop Firm Taxes 2026: Complete Guide for Traders",
         date: "November 25, 2026",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "18 min read",
         intro: "Taxes on prop firm profits can be confusing. Are you an employee or independent contractor? How much will you actually keep? This complete guide answers all your questions about prop firm taxation in 2026.",
         disclaimer: "Disclaimer",
@@ -128,7 +128,7 @@ const translations = {
         backToHome: "Înapoi la Blog",
         title: "Taxe Prop Firm 2026: Ghid Complet pentru Traderi",
         date: "25 Noiembrie, 2026",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "18 min citire",
         intro: "Taxele pe profiturile prop firm pot fi confuze. Ești angajat sau contractor independent? Cât vei păstra de fapt? Acest ghid complet răspunde tuturor întrebărilor tale despre impozitarea prop firm în 2026.",
         disclaimer: "Declinarea Responsabilității",
@@ -199,7 +199,7 @@ const translations = {
         backToHome: "Volver al Blog",
         title: "Impuestos de Firmas Prop 2026: Guía Completa para Traders",
         date: "25 de Noviembre, 2026",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "18 min lectura",
         intro: "Los impuestos sobre las ganancias de firmas prop pueden ser confusos. ¿Eres empleado o contratista independiente? ¿Cuánto te quedarás realmente? Esta guía completa responde todas tus preguntas sobre la fiscalidad de firmas prop en 2026.",
         disclaimer: "Descargo de Responsabilidad",

@@ -8,14 +8,14 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentPath = `/${lang}/coupons`;
 
     const titles: Record<string, string> = {
-        en: 'Prop Firm Discount Codes & Coupons 2026 | PropFirmHub',
-        ro: 'Coduri de Reducere & Cupoane Prop Firm 2026 | PropFirmHub',
-        es: 'Códigos de Descuento & Cupones de Firmas Prop 2026 | PropFirmHub',
-        it: 'Codici Sconto & Coupon Prop Firm 2026 | PropFirmHub',
+        en: 'Prop Firm Discount Codes & Coupons 2026 | ProFirmsHub',
+        ro: 'Coduri de Reducere & Cupoane Prop Firm 2026 | ProFirmsHub',
+        es: 'Códigos de Descuento & Cupones de Firmas Prop 2026 | ProFirmsHub',
+        it: 'Codici Sconto & Coupon Prop Firm 2026 | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {

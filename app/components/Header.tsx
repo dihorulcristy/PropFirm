@@ -123,12 +123,12 @@ export default function Header({ lang = 'en' }: HeaderProps) {
                     <Link href={lang === 'en' ? '/' : `/${lang}`} className="flex items-center gap-3">
                         <Image
                             src="/logo.png"
-                            alt="PropFirmHub Logo"
+                            alt="ProFirmsHub Logo"
                             width={40}
                             height={40}
                             className="rounded-lg"
                         />
-                        <span className="text-xl font-bold text-white font-display">PropFirmHub</span>
+                        <span className="text-xl font-bold text-white font-display">ProFirmsHub</span>
                     </Link>
 
                     {/* Desktop Navigation */}

@@ -5,7 +5,7 @@ import { ArrowLeft, CheckCircle, TrendingUp, DollarSign, Shield, Users, Target, 
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'What Is a Prop Firm Account? Complete 2026 Guide for Traders | PropFirmHub',
+    title: 'What Is a Prop Firm Account? Complete 2026 Guide for Traders | ProFirmsHub',
     description: 'Learn everything about prop firm accounts: how they work, benefits, risks, and how to get one. Complete guide to proprietary trading accounts for forex and futures traders in 2026.',
     keywords: 'what is a prop firm account, prop firm trading account, proprietary trading account, prop trading explained, funded trading account, prop firm account benefits, how prop firms work',
     openGraph: {
@@ -36,7 +36,7 @@ export default function WhatIsPropFirmAccount() {
                         <div className="flex items-center gap-4 text-sm text-slate-400">
                             <span>December 2, 2026</span>
                             <span>•</span>
-                            <span>PropFirmHub Team</span>
+                            <span>ProFirmsHub Team</span>
                             <span>•</span>
                             <span>10 min read</span>
                         </div>

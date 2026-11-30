@@ -1,4 +1,4 @@
-# robots.txt for propfirms-hub.com
+# robots.txt for profirmshub.com
 # https://www.robotstxt.org/robotstxt.html
 
 User-agent: *
@@ -10,5 +10,5 @@ Disallow: /api/
 Disallow: /admin/
 
 # Sitemap location
-Sitemap: https://propfirms-hub.com/sitemap.xml
+Sitemap: https://profirmshub.com/sitemap.xml
 

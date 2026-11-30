@@ -1,7 +1,7 @@
 ---
 title: "10 Best Prop Firms for Beginners in 2026 (Easy to Pass)"
 date: "2026-01-31"
-author: "PropFirmHub Team"
+author: "ProFirmsHub Team"
 category: "Rankings"
 excerpt: "Discover the best prop trading firms for beginners. We've ranked 10 firms based on pass rates, pricing, rules, and beginner-friendliness."
 featured: false

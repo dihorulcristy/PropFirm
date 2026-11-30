@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (!firm) return { title: 'Not Found' };
 
     const t = pageTranslations[lang] || pageTranslations.en;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const path = `/${lang}/prop-firm/${slug}`;
 
     const titles = {
@@ -98,8 +98,8 @@ export default async function PropFirmPage({ params }: PageProps) {
             "@type": "Review",
             "author": {
                 "@type": "Organization",
-                "name": "PropFirmHub",
-                "url": "https://propfirms-hub.com"
+                "name": "ProFirmsHub",
+                "url": "https://profirmshub.com"
             },
             "datePublished": "2026-02-18",
             "reviewRating": {

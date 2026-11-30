@@ -21,16 +21,16 @@ export async function generateMetadata({
     const lang = resolvedParams.lang as Locale;
     const dict = await getDictionary(lang);
 
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentUrl = lang === 'en' ? baseUrl : `${baseUrl}/${lang}`;
 
     return {
         title: dict.seo.title,
         description: dict.seo.description,
         keywords: dict.seo.keywords.split(', '),
-        authors: [{ name: "PropFirmHub Team" }],
-        creator: "PropFirmHub",
-        publisher: "PropFirmHub",
+        authors: [{ name: "ProFirmsHub Team" }],
+        creator: "ProFirmsHub",
+        publisher: "ProFirmsHub",
         formatDetection: {
             email: false,
             address: false,
@@ -51,13 +51,13 @@ export async function generateMetadata({
             title: dict.seo.title,
             description: dict.seo.description,
             url: currentUrl,
-            siteName: 'PropFirmHub',
+            siteName: 'ProFirmsHub',
             images: [
                 {
                     url: '/og-image.jpg',
                     width: 1200,
                     height: 630,
-                    alt: 'PropFirmHub - Compare Top Prop Trading Firms',
+                    alt: 'ProFirmsHub - Compare Top Prop Trading Firms',
                 },
             ],
             locale: lang === 'ro' ? 'ro_RO' : lang === 'es' ? 'es_ES' : lang === 'it' ? 'it_IT' : 'en_US',

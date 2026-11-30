@@ -8,13 +8,13 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
 
     const titles: Record<string, string> = {
-        en: 'Prop Trading Blog — Guides, Tips & Reviews | PropFirmHub',
-        ro: 'Blog Prop Trading — Ghiduri, Sfaturi & Recenzii | PropFirmHub',
-        es: 'Blog de Prop Trading — Guías, Consejos y Reseñas | PropFirmHub',
-        it: 'Blog Prop Trading — Guide, Consigli e Recensioni | PropFirmHub',
+        en: 'Prop Trading Blog — Guides, Tips & Reviews | ProFirmsHub',
+        ro: 'Blog Prop Trading — Ghiduri, Sfaturi & Recenzii | ProFirmsHub',
+        es: 'Blog de Prop Trading — Guías, Consejos y Reseñas | ProFirmsHub',
+        it: 'Blog Prop Trading — Guide, Consigli e Recensioni | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {

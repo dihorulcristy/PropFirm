@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     openGraph: {
         title: "DNA Funded Discount Code 2026 | FREE 5K Account Offer",
         description: "Exclusive DNA Funded coupon code: Get a FREE 5K Two-Phase account with any $150+ purchase. Limited time offer valid until March 2026.",
-        url: "https://propfirms-hub.com/dnafunded",
-        siteName: "PropFirms Hub",
+        url: "https://profirmshub.com/dnafunded",
+        siteName: "ProFirmsHub",
         type: "website",
         locale: "en_US",
         images: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 
     // Canonical URL
     alternates: {
-        canonical: "https://propfirms-hub.com/dnafunded",
+        canonical: "https://profirmshub.com/dnafunded",
     },
 
     // Robots
@@ -69,34 +69,34 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "WebPage",
-            "@id": "https://propfirms-hub.com/dnafunded",
-            "url": "https://propfirms-hub.com/dnafunded",
+            "@id": "https://profirmshub.com/dnafunded",
+            "url": "https://profirmshub.com/dnafunded",
             "name": "DNA Funded Discount Code 2026 | FREE 5K Account Offer",
             "description": "Get the latest DNA Funded coupon code and promo code. Exclusive offer: FREE 5K Two-Phase account with $150+ purchase.",
             "isPartOf": {
-                "@id": "https://propfirms-hub.com/#website"
+                "@id": "https://profirmshub.com/#website"
             },
             "primaryImageOfPage": {
-                "@id": "https://propfirms-hub.com/logos/dnafunded.png"
+                "@id": "https://profirmshub.com/logos/dnafunded.png"
             },
             "datePublished": "2026-01-01",
             "dateModified": "2026-01-04"
         },
         {
             "@type": "Organization",
-            "@id": "https://propfirms-hub.com/#organization",
-            "name": "PropFirms Hub",
-            "url": "https://propfirms-hub.com",
+            "@id": "https://profirmshub.com/#organization",
+            "name": "ProFirmsHub",
+            "url": "https://profirmshub.com",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://propfirms-hub.com/logo.png"
+                "url": "https://profirmshub.com/logo.png"
             }
         },
         {
             "@type": "Offer",
             "name": "DNA Funded Free 5K Account Promotion",
             "description": "Get a FREE 5K Two-Phase account with any purchase of $150 or more at DNA Funded",
-            "url": "https://propfirms-hub.com/dnafunded",
+            "url": "https://profirmshub.com/dnafunded",
             "priceCurrency": "USD",
             "price": "0",
             "availability": "https://schema.org/InStock",
@@ -143,13 +143,13 @@ const jsonLd = {
                     "@type": "ListItem",
                     "position": 1,
                     "name": "Home",
-                    "item": "https://propfirms-hub.com"
+                    "item": "https://profirmshub.com"
                 },
                 {
                     "@type": "ListItem",
                     "position": 2,
                     "name": "DNA Funded Discount Code",
-                    "item": "https://propfirms-hub.com/dnafunded"
+                    "item": "https://profirmshub.com/dnafunded"
                 }
             ]
         }

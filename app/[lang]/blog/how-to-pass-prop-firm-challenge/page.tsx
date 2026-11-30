@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
 
     const m = meta[lang as keyof typeof meta] || meta.en;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const articlePath = '/blog/how-to-pass-prop-firm-challenge';
     const canonicalUrl = `${baseUrl}/${lang}${articlePath}`;
 
@@ -72,11 +72,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             description: m.description,
             type: 'article',
             url: canonicalUrl,
-            siteName: 'PropFirmHub',
+            siteName: 'ProFirmsHub',
             locale: localeMap[lang as keyof typeof localeMap] || 'en_US',
             publishedTime: '2025-12-30T12:00:00Z',
             modifiedTime: '2026-01-02T12:00:00Z',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
             section: 'Trading Education',
             tags: ['prop trading', 'prop firm challenge', 'funded trading', 'risk management', 'trading psychology'],
             images: [{
@@ -102,7 +102,7 @@ const translations = {
         title: "How to Pass a Prop Firm Challenge: 10 Proven Steps",
         subtitle: "The Complete 2025 Guide",
         date: "December 30, 2025",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "15 min read",
         intro: "Passing a prop firm challenge is the gateway to trading with professional capital. But with only 5-15% of traders succeeding, you need more than just trading skills—you need a strategic approach. This comprehensive guide reveals the exact steps successful funded traders use to pass their evaluations.",
         quickStats: "Quick Reality Check",
@@ -205,7 +205,7 @@ const translations = {
         title: "Cum să Treci un Challenge Prop Firm: 10 Pași Dovediți",
         subtitle: "Ghidul Complet 2025",
         date: "30 Decembrie, 2025",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "15 min citire",
         intro: "Trecerea unui challenge prop firm este poarta către tranzacționarea cu capital profesional. Dar cu doar 5-15% dintre traderi reușind, ai nevoie de mai mult decât abilități de trading—ai nevoie de o abordare strategică. Acest ghid complet dezvăluie pașii exacti pe care traderii finanțați de succes îi folosesc pentru a trece evaluările.",
         quickStats: "Verificare Rapidă a Realității",
@@ -308,7 +308,7 @@ const translations = {
         title: "Cómo Pasar un Desafío de Firma Prop: 10 Pasos Probados",
         subtitle: "La Guía Completa 2025",
         date: "30 de Diciembre, 2025",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "15 min lectura",
         intro: "Pasar un desafío de firma prop es la puerta de entrada para operar con capital profesional. Pero con solo el 5-15% de los traders teniendo éxito, necesitas más que solo habilidades de trading—necesitas un enfoque estratégico. Esta guía completa revela los pasos exactos que los traders financiados exitosos usan para pasar sus evaluaciones.",
         quickStats: "Verificación Rápida de la Realidad",
@@ -415,7 +415,7 @@ export default async function HowToPassPropFirmChallengePage({ params }: PagePro
     const blogLink = lang === 'en' ? '/blog' : `/${lang}/blog`;
 
     // Base URL for structured data
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const articleUrl = `${baseUrl}/${lang}/blog/how-to-pass-prop-firm-challenge`;
 
     // Article Schema (JSON-LD)
@@ -427,12 +427,12 @@ export default async function HowToPassPropFirmChallengePage({ params }: PagePro
         "image": `${baseUrl}/og-image.jpg`,
         "author": {
             "@type": "Organization",
-            "name": "PropFirmHub",
+            "name": "ProFirmsHub",
             "url": baseUrl
         },
         "publisher": {
             "@type": "Organization",
-            "name": "PropFirmHub",
+            "name": "ProFirmsHub",
             "logo": {
                 "@type": "ImageObject",
                 "url": `${baseUrl}/logo.png`

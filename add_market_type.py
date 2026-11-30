@@ -1,7 +1,7 @@
 import re
 
 # Read the file
-with open(r'c:\Users\hergh\Desktop\PropFirmHub\app\components\ComparisonTable.tsx', 'r', encoding='utf-8') as f:
+with open(r'c:\Users\hergh\Desktop\ProFirmsHub\app\components\ComparisonTable.tsx', 'r', encoding='utf-8') as f:
     content = f.read()
 
 # Step 1: Add marketType to interface
@@ -17,7 +17,7 @@ replacement = r"\1\r\n        marketType: 'forex',\r\n\2"
 content = re.sub(pattern, replacement, content)
 
 # Write back
-with open(r'c:\Users\hergh\Desktop\PropFirmHub\app\components\ComparisonTable.tsx', 'w', encoding='utf-8') as f:
+with open(r'c:\Users\hergh\Desktop\ProFirmsHub\app\components\ComparisonTable.tsx', 'w', encoding='utf-8') as f:
     f.write(content)
 
 print("✅ Successfully added marketType to Firm interface and all 9 firms!")

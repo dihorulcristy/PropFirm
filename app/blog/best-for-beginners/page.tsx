@@ -5,7 +5,7 @@ import { ArrowLeft, Star, DollarSign, Users, Clock, Award, CheckCircle } from 'l
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: '10 Best Prop Firms for Beginners in 2026 (Easy to Pass) | PropFirmHub',
+    title: '10 Best Prop Firms for Beginners in 2026 (Easy to Pass) | ProFirmsHub',
     description: 'Discover the best prop trading firms for beginners. We analyzed 15+ firms to rank the 10 easiest prop firms to pass based on pricing, rules, and beginner-friendliness.',
     keywords: 'best prop firms for beginners, easiest prop firms, prop firms beginners, best prop trading firms for beginners, beginner prop firms 2026',
     openGraph: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         publishedTime: '2026-01-31T00:00:00Z',
     },
     alternates: {
-        canonical: 'https://propfirms-hub.com/en/blog/best-for-beginners',
+        canonical: 'https://profirmshub.com/en/blog/best-for-beginners',
     },
 };
 

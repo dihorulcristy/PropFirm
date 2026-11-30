@@ -38,12 +38,12 @@ export default function Home() {
         "@graph": [
             {
                 "@type": "Organization",
-                "@id": "https://propfirms-hub.com/#organization",
-                "name": "PropFirmHub",
-                "url": "https://propfirms-hub.com",
+                "@id": "https://profirmshub.com/#organization",
+                "name": "ProFirmsHub",
+                "url": "https://profirmshub.com",
                 "logo": {
                     "@type": "ImageObject",
-                    "url": "https://propfirms-hub.com/og-image.jpg",
+                    "url": "https://profirmshub.com/og-image.jpg",
                     "width": 1200,
                     "height": 630
                 },
@@ -53,33 +53,33 @@ export default function Home() {
             },
             {
                 "@type": "WebSite",
-                "@id": "https://propfirms-hub.com/#website",
-                "name": "PropFirmHub",
-                "url": "https://propfirms-hub.com",
+                "@id": "https://profirmshub.com/#website",
+                "name": "ProFirmsHub",
+                "url": "https://profirmshub.com",
                 "description": "Compare top prop trading firms of 2026. Find exclusive discounts, compare evaluation rules, and choose the perfect firm for your trading style.",
                 "publisher": {
-                    "@id": "https://propfirms-hub.com/#organization"
+                    "@id": "https://profirmshub.com/#organization"
                 },
                 "potentialAction": {
                     "@type": "SearchAction",
                     "target": {
                         "@type": "EntryPoint",
-                        "urlTemplate": "https://propfirms-hub.com/?search={search_term_string}"
+                        "urlTemplate": "https://profirmshub.com/?search={search_term_string}"
                     },
                     "query-input": "required name=search_term_string"
                 }
             },
             {
                 "@type": "WebPage",
-                "@id": "https://propfirms-hub.com/#webpage",
-                "url": "https://propfirms-hub.com",
-                "name": "PropFirmHub - Compare Top Prop Trading Firms 2026",
+                "@id": "https://profirmshub.com/#webpage",
+                "url": "https://profirmshub.com",
+                "name": "ProFirmsHub - Compare Top Prop Trading Firms 2026",
                 "description": "Compare the best prop trading firms of 2026. Find exclusive discount codes, compare evaluation rules, pricing, and payout speeds.",
                 "isPartOf": {
-                    "@id": "https://propfirms-hub.com/#website"
+                    "@id": "https://profirmshub.com/#website"
                 },
                 "about": {
-                    "@id": "https://propfirms-hub.com/#organization"
+                    "@id": "https://profirmshub.com/#organization"
                 },
                 "datePublished": "2025-11-25",
                 "dateModified": "2026-02-18"
@@ -120,19 +120,19 @@ export default function Home() {
                         "@type": "ListItem",
                         "position": 1,
                         "name": "Home",
-                        "item": "https://propfirms-hub.com"
+                        "item": "https://profirmshub.com"
                     },
                     {
                         "@type": "ListItem",
                         "position": 2,
                         "name": "Compare Firms",
-                        "item": "https://propfirms-hub.com/#comparison"
+                        "item": "https://profirmshub.com/#comparison"
                     },
                     {
                         "@type": "ListItem",
                         "position": 3,
                         "name": "Blog",
-                        "item": "https://propfirms-hub.com/#blog"
+                        "item": "https://profirmshub.com/#blog"
                     }
                 ]
             }

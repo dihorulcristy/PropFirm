@@ -47,7 +47,7 @@ export default function DashboardPage() {
         <div className="min-h-screen bg-slate-950 text-slate-50 font-sans">
             <nav className="border-b border-slate-800 bg-slate-900/50 backdrop-blur-sm sticky top-0 z-50">
                 <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-                    <span className="font-bold text-xl">PropFirmHub Analytics</span>
+                    <span className="font-bold text-xl">ProFirmsHub Analytics</span>
                     <button
                         onClick={() => router.push('/')}
                         className="text-sm text-slate-400 hover:text-white flex items-center gap-2"

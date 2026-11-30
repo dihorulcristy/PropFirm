@@ -25,7 +25,7 @@ git init
 git add .
 
 # Creați primul commit
-git commit -m "Initial commit - PropFirmHub website"
+git commit -m "Initial commit - ProFirmsHub website"
 
 # Setați branch-ul principal
 git branch -M main

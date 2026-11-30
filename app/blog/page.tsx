@@ -5,15 +5,15 @@ import { Calendar, Clock, ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'PropFirmHub Blog - Latest Prop Trading Insights & Guides',
+    title: 'ProFirmsHub Blog - Latest Prop Trading Insights & Guides',
     description: 'Explore expert articles, guides, and insights about prop trading firms. Learn strategies, compare firms, and stay updated with the latest trends in proprietary trading.',
     keywords: 'prop trading blog, prop firm guides, funded trading articles, prop trading insights, trading education',
     alternates: {
-        canonical: 'https://propfirms-hub.com/en/blog',
+        canonical: 'https://profirmshub.com/en/blog',
         languages: {
-            'en': 'https://propfirms-hub.com/en/blog',
-            'ro': 'https://propfirms-hub.com/ro/blog',
-            'es': 'https://propfirms-hub.com/es/blog',
+            'en': 'https://profirmshub.com/en/blog',
+            'ro': 'https://profirmshub.com/ro/blog',
+            'es': 'https://profirmshub.com/es/blog',
         },
     },
 };
@@ -115,7 +115,7 @@ export default function BlogPage() {
                 <section className="container mx-auto px-4 py-16 md:py-24">
                     <div className="max-w-3xl mx-auto text-center">
                         <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
-                            PropFirmHub Blog
+                            ProFirmsHub Blog
                         </h1>
                         <p className="text-xl text-slate-300 leading-relaxed">
                             Expert insights, in-depth guides, and the latest trends in prop trading.

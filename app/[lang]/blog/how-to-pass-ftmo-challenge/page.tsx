@@ -32,7 +32,7 @@ const seoData = {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
     const seo = seoData[lang as keyof typeof seoData] || seoData.en;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const path = lang === 'en' ? '/blog/how-to-pass-ftmo-challenge' : `/${lang}/blog/how-to-pass-ftmo-challenge`;
 
     return {
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             type: 'article',
             publishedTime: '2025-01-10T00:00:00Z',
             modifiedTime: '2025-01-10T00:00:00Z',
-            authors: ['PropFirmHub Team']
+            authors: ['ProFirmsHub Team']
         }
     };
 }
@@ -65,7 +65,7 @@ const translations = {
         title: "How to Pass the FTMO Challenge",
         subtitle: "Why Most Traders Fail",
         date: "January 10, 2025",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "12 min read",
         intro: "8 out of 10 traders fail the FTMO challenge. Most fail within the first 5 days. Not because FTMO is a scam. Not because they lack a strategy. But because they don't understand the rules that matter most.",
         introHighlight: "This guide will show you exactly why traders fail and how to avoid the same mistakes.",
@@ -171,7 +171,7 @@ const translations = {
         title: "Cum să Treci Challenge-ul FTMO",
         subtitle: "De Ce Majoritatea Traderilor Pică",
         date: "10 Ianuarie, 2025",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "12 min citire",
         intro: "8 din 10 traderi pică challenge-ul FTMO. Majoritatea pică în primele 5 zile. Nu pentru că FTMO ar fi o țeapă. Nu pentru că le lipsește o strategie. Ci pentru că nu înțeleg regulile care contează cu adevărat.",
         introHighlight: "Acest ghid îți arată exact de ce pică traderii și cum să eviți aceleași greșeli.",
@@ -277,7 +277,7 @@ const translations = {
         title: "Cómo Pasar el Desafío FTMO",
         subtitle: "Por Qué la Mayoría de Traders Fallan",
         date: "10 de Enero, 2025",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "12 min lectura",
         intro: "8 de cada 10 traders fallan el desafío FTMO. La mayoría falla en los primeros 5 días. No porque FTMO sea una estafa. No porque les falte una estrategia. Sino porque no entienden las reglas que realmente importan.",
         introHighlight: "Esta guía te mostrará exactamente por qué fallan los traders y cómo evitar los mismos errores.",

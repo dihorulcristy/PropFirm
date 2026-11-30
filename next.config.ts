@@ -6,6 +6,13 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
+      // Old domain -> new domain (keeps SEO when propfirms-hub.com still points at this deployment)
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: '(www\\.)?propfirms-hub\\.com' }],
+        destination: 'https://profirmshub.com/:path*',
+        permanent: true,
+      },
       // Redirect /blog to /en/blog
       {
         source: '/blog',

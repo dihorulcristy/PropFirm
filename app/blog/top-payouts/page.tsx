@@ -5,7 +5,7 @@ import { ArrowLeft, DollarSign, Zap, Clock, AlertCircle, CheckCircle, TrendingUp
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Top 30 Fastest Prop Firm Payouts in 2026: Complete Ranking | PropFirmHub',
+    title: 'Top 30 Fastest Prop Firm Payouts in 2026: Complete Ranking | ProFirmsHub',
     description: 'Discover which prop firms pay the fastest in 2026. Complete ranking of 30 firms by payout speed, from lightning-fast 24-hour payments to standard 7-14 day processing times.',
     keywords: 'fastest paying prop firms, prop firm payout speed, quick payouts trading, best payout prop firms, prop firm payment ranking',
     openGraph: {
@@ -36,7 +36,7 @@ export default function TopPayouts() {
                         <div className="flex items-center gap-4 text-sm text-slate-400">
                             <span>November 25, 2026</span>
                             <span>•</span>
-                            <span>PropFirmHub Team</span>
+                            <span>ProFirmsHub Team</span>
                             <span>•</span>
                             <span>20 min read</span>
                         </div>

@@ -12,14 +12,14 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const slug = 'how-hard-is-it-to-get-funded-trading';
     const currentPath = `/${lang}/blog/${slug}`;
 
     const titles: Record<string, string> = {
-        en: 'How Hard Is It To Get Funded Trading? Success Rates & Tips | PropFirmHub',
-        ro: 'Cât de Greu Este să Fii Finanțat la Trading? Rate de Succes & Sfaturi | PropFirmHub',
-        es: '¿Qué tan difícil es conseguir financiación? Tasas de éxito y consejos | PropFirmHub',
+        en: 'How Hard Is It To Get Funded Trading? Success Rates & Tips | ProFirmsHub',
+        ro: 'Cât de Greu Este să Fii Finanțat la Trading? Rate de Succes & Sfaturi | ProFirmsHub',
+        es: '¿Qué tan difícil es conseguir financiación? Tasas de éxito y consejos | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             url: `${baseUrl}${currentPath}`,
             type: 'article',
             publishedTime: '2026-11-27',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
         },
     };
 }
@@ -57,7 +57,7 @@ const translations = {
         backToHome: "Back to Home",
         title: "How Hard Is It To Get Funded Trading?",
         date: "November 27, 2026",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "12 min read",
         intro: "Getting funded as a trader is a dream shared by thousands, but how hard is it really? The truth might surprise you. While prop firm evaluations are designed to be challenging, understanding what you're up against can dramatically improve your chances of success.",
         realityTitle: "The Reality of Prop Firm Funding",
@@ -151,7 +151,7 @@ const translations = {
         backToHome: "Înapoi la Acasă",
         title: "Cât de Greu Este să Fii Finanțat la Trading?",
         date: "27 Noiembrie, 2026",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "12 min citire",
         intro: "A fi finanțat ca trader este un vis împărtășit de mii de oameni, dar cât de greu este cu adevărat? Adevărul te-ar putea surprinde. Deși evaluările firmelor prop sunt concepute să fie provocatoare, înțelegerea a ceea ce ai de înfruntat îți poate îmbunătăți dramatic șansele de succes.",
         realityTitle: "Realitatea Finanțării Prop Firm",
@@ -245,7 +245,7 @@ const translations = {
         backToHome: "Volver al Inicio",
         title: "¿Qué tan difícil es conseguir financiación?",
         date: "27 de Noviembre, 2026",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "12 min lectura",
         intro: "Conseguir financiación como trader es un sueño compartido por miles, pero ¿qué tan difícil es realmente? La verdad podría sorprenderte. Aunque las evaluaciones de firmas prop están diseñadas para ser desafiantes, entender a qué te enfrentas puede mejorar drásticamente tus posibilidades de éxito.",
         realityTitle: "La Realidad de la Financiación en Firmas Prop",

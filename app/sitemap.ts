@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { getAllFirmSlugs } from '@/lib/firms-data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://propfirms-hub.com'
+    const baseUrl = 'https://profirmshub.com'
 
     // Base routes - use /en/, /ro/, /es/, /it/ prefixes for all languages
     // This avoids generating URLs that redirect (e.g., /blog -> /en/blog)

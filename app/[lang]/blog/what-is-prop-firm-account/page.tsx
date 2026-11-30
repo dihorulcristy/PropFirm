@@ -12,14 +12,14 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const slug = 'what-is-prop-firm-account';
     const currentPath = `/${lang}/blog/${slug}`;
 
     const titles: Record<string, string> = {
-        en: 'What Is a Prop Firm Account? Complete Guide 2026 | PropFirmHub',
-        ro: 'Ce Este un Cont la o Firmă Prop? Ghid Complet 2026 | PropFirmHub',
-        es: '¿Qué es una Cuenta de Firma Prop? Guía Completa 2026 | PropFirmHub',
+        en: 'What Is a Prop Firm Account? Complete Guide 2026 | ProFirmsHub',
+        ro: 'Ce Este un Cont la o Firmă Prop? Ghid Complet 2026 | ProFirmsHub',
+        es: '¿Qué es una Cuenta de Firma Prop? Guía Completa 2026 | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             url: `${baseUrl}${currentPath}`,
             type: 'article',
             publishedTime: '2026-12-02',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
         },
     };
 }
@@ -57,7 +57,7 @@ const translations = {
         backToHome: "Back to Home",
         title: "What Is a Prop Firm Account?",
         date: "December 2, 2026",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "10 min read",
         intro: "A prop firm account is your gateway to trading with professional capital instead of your own money. If you've ever wanted to trade forex or futures but lacked the capital to make meaningful profits, proprietary trading firms (prop firms) offer an attractive solution. But what exactly is a prop firm account, and how does it work?",
         quickAnswer: "Quick Answer",
@@ -175,7 +175,7 @@ const translations = {
         backToHome: "Înapoi la Acasă",
         title: "Ce Este un Cont la o Firmă Prop?",
         date: "2 Decembrie, 2026",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "10 min citire",
         intro: "Un cont prop firm este poarta ta de acces la tranzacționarea cu capital profesional în loc de proprii bani. Dacă ai vrut vreodată să tranzacționezi forex sau futures, dar ți-a lipsit capitalul pentru a face profituri semnificative, firmele de tranzacționare proprietar (prop firms) oferă o soluție atractivă. Dar ce este exact un cont prop firm și cum funcționează?",
         quickAnswer: "Răspuns Rapid",
@@ -293,7 +293,7 @@ const translations = {
         backToHome: "Volver al Inicio",
         title: "¿Qué es una Cuenta de Firma Prop?",
         date: "2 de Diciembre, 2026",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "10 min lectura",
         intro: "Una cuenta de firma prop es tu puerta de entrada para operar con capital profesional en lugar de tu propio dinero. Si alguna vez quisiste operar forex o futuros pero te faltó capital para obtener ganancias significativas, las firmas de trading propietario (firmas prop) ofrecen una solución atractiva. Pero, ¿qué es exactamente una cuenta de firma prop y cómo funciona?",
         quickAnswer: "Respuesta Rápida",

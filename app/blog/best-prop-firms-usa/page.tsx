@@ -5,7 +5,7 @@ import { ArrowLeft, Flag, DollarSign, Clock, CheckCircle, Award, Shield, Trendin
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Best Prop Firms for USA Traders in 2026 (10 Verified Options) | PropFirmHub',
+    title: 'Best Prop Firms for USA Traders in 2026 (10 Verified Options) | ProFirmsHub',
     description: 'Find prop trading firms that accept USA traders. We verified 10 prop firms accepting US residents with fast payouts, competitive pricing, and reliable track records.',
     keywords: 'prop firms for USA, prop firms accepting USA, US prop trading firms, American prop firms, prop firms USA traders 2026, usa prop trading',
     openGraph: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         publishedTime: '2026-01-31T00:00:00Z',
     },
     alternates: {
-        canonical: 'https://propfirms-hub.com/en/blog/best-prop-firms-usa',
+        canonical: 'https://profirmshub.com/en/blog/best-prop-firms-usa',
     },
 };
 

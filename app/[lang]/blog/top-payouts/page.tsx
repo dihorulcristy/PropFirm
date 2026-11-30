@@ -12,15 +12,15 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const slug = 'top-payouts';
     const currentPath = `/${lang}/blog/${slug}`;
 
     const titles: Record<string, string> = {
-        en: 'Top 30 Fastest Prop Firm Payouts in 2026 | PropFirmHub',
-        ro: 'Top 30 Cele Mai Rapide Plăți Prop Firm în 2026 | PropFirmHub',
-        es: 'Top 30 Pagos Más Rápidos de Firmas Prop en 2026 | PropFirmHub',
-        it: 'I 30 pagamenti delle prop firm più veloci nel 2026 | PropFirmHub',
+        en: 'Top 30 Fastest Prop Firm Payouts in 2026 | ProFirmsHub',
+        ro: 'Top 30 Cele Mai Rapide Plăți Prop Firm în 2026 | ProFirmsHub',
+        es: 'Top 30 Pagos Más Rápidos de Firmas Prop en 2026 | ProFirmsHub',
+        it: 'I 30 pagamenti delle prop firm più veloci nel 2026 | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             url: `${baseUrl}${currentPath}`,
             type: 'article',
             publishedTime: '2026-11-25',
-            authors: ['PropFirmHub Team'],
+            authors: ['ProFirmsHub Team'],
         },
     };
 }
@@ -61,7 +61,7 @@ const translations = {
         backToHome: "Back to Blog",
         title: "Top 30 Fastest Prop Firm Payouts in 2026",
         date: "November 25, 2026",
-        author: "PropFirmHub Team",
+        author: "ProFirmsHub Team",
         readTime: "20 min read",
         intro: "Getting paid quickly is crucial for funded traders. Some prop firms process payouts in 24 hours, while others take 60+ days. We've analyzed thousands of trader reports to rank the 30 fastest-paying prop firms in 2026.",
         methodology: "Methodology",
@@ -138,7 +138,7 @@ const translations = {
         backToHome: "Înapoi la Blog",
         title: "Top 30 Cele Mai Rapide Plăți Prop Firm în 2026",
         date: "25 Noiembrie, 2026",
-        author: "Echipa PropFirmHub",
+        author: "Echipa ProFirmsHub",
         readTime: "20 min citire",
         intro: "A fi plătit rapid este crucial pentru traderii finanțați. Unele firme prop procesează plățile în 24 ore, în timp ce altele durează 60+ zile. Am analizat mii de rapoarte de la traderi pentru a clasifica cele 30 de firme prop care plătesc cel mai rapid în 2026.",
         methodology: "Metodologie",
@@ -215,7 +215,7 @@ const translations = {
         backToHome: "Volver al Blog",
         title: "Top 30 Pagos Más Rápidos de Firmas Prop en 2026",
         date: "25 de Noviembre, 2026",
-        author: "Equipo PropFirmHub",
+        author: "Equipo ProFirmsHub",
         readTime: "20 min lectura",
         intro: "Cobrar rápido es crucial para los traders financiados. Algunas firmas prop procesan pagos en 24 horas, mientras que otras toman 60+ días. Hemos analizado miles de reportes de traders para clasificar las 30 firmas prop que pagan más rápido en 2026.",
         methodology: "Metodología",

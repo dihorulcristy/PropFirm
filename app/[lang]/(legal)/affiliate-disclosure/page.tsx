@@ -9,27 +9,27 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentPath = `/${lang}/affiliate-disclosure`;
 
     const titles: Record<string, string> = {
-        en: 'Affiliate Disclosure | PropFirmHub',
-        ro: 'Divulgare Afiliere | PropFirmHub',
-        es: 'Divulgación de Afiliados | PropFirmHub',
-        it: 'Divulgazione Affiliazione | PropFirmHub',
+        en: 'Affiliate Disclosure | ProFirmsHub',
+        ro: 'Divulgare Afiliere | ProFirmsHub',
+        es: 'Divulgación de Afiliados | ProFirmsHub',
+        it: 'Divulgazione Affiliazione | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
-        en: 'Read the affiliate marketing disclosure for PropFirmHub. Learn how we earn commissions on recommended services while maintaining unbiased reviews.',
-        ro: 'Citește declarația de divulgare a afilierii pentru PropFirmHub. Află cum câștigăm comisioane pentru serviciile recomandate menținând în același timp recenzii imparțiale.',
-        es: 'Lee la declaración de divulgación de afiliados de PropFirmHub. Conoce cómo ganamos comisiones por servicios recomendados manteniendo reseñas imparciales.',
-        it: 'Leggi l\'informativa sull\'affiliazione di PropFirmHub. Scopri come guadagniamo commissioni sui servizi consigliati mantenendo recensioni imparziali.',
+        en: 'Read the affiliate marketing disclosure for ProFirmsHub. Learn how we earn commissions on recommended services while maintaining unbiased reviews.',
+        ro: 'Citește declarația de divulgare a afilierii pentru ProFirmsHub. Află cum câștigăm comisioane pentru serviciile recomandate menținând în același timp recenzii imparțiale.',
+        es: 'Lee la declaración de divulgación de afiliados de ProFirmsHub. Conoce cómo ganamos comisiones por servicios recomendados manteniendo reseñas imparciales.',
+        it: 'Leggi l\'informativa sull\'affiliazione di ProFirmsHub. Scopri come guadagniamo commissioni sui servizi consigliati mantenendo recensioni imparziali.',
     };
 
     return {
         title: titles[lang] || titles.en,
         description: descriptions[lang] || descriptions.en,
-        keywords: ['affiliate disclosure', 'advertising disclosure', 'propfirmhub commission', 'partner disclosure'],
+        keywords: ['affiliate disclosure', 'advertising disclosure', 'profirmshub commission', 'partner disclosure'],
         alternates: {
             canonical: `${baseUrl}${currentPath}`,
             languages: {
@@ -57,7 +57,7 @@ const translations = {
         sections: [
             {
                 title: "Affiliate Relationships",
-                content: "PropFirmHub participates in affiliate marketing programs. This means that we may receive a commission when you click on links to products or services and make a purchase."
+                content: "ProFirmsHub participates in affiliate marketing programs. This means that we may receive a commission when you click on links to products or services and make a purchase."
             },
             {
                 title: "How It Works",
@@ -83,7 +83,7 @@ const translations = {
         sections: [
             {
                 title: "Relații de Afiliere",
-                content: "PropFirmHub participă la programe de marketing afiliat. Aceasta înseamnă că putem primi un comision atunci când faceți clic pe link-uri către produse sau servicii și efectuați o achiziție."
+                content: "ProFirmsHub participă la programe de marketing afiliat. Aceasta înseamnă că putem primi un comision atunci când faceți clic pe link-uri către produse sau servicii și efectuați o achiziție."
             },
             {
                 title: "Cum Funcționează",
@@ -109,7 +109,7 @@ const translations = {
         sections: [
             {
                 title: "Relaciones de Afiliados",
-                content: "PropFirmHub participa en programas de marketing de afiliados. Esto significa que podemos recibir una comisión cuando haces clic en enlaces a productos o servicios y realizas una compra."
+                content: "ProFirmsHub participa en programas de marketing de afiliados. Esto significa que podemos recibir una comisión cuando haces clic en enlaces a productos o servicios y realizas una compra."
             },
             {
                 title: "Cómo Funciona",
@@ -135,7 +135,7 @@ const translations = {
         sections: [
             {
                 title: "Relazioni di Affiliazione",
-                content: "PropFirmHub partecipa a programmi di marketing di affiliazione. Ciò significa che potremmo ricevere una commissione quando fai clic su link a prodotti o servizi ed effettui un acquisto."
+                content: "ProFirmsHub partecipa a programmi di marketing di affiliazione. Ciò significa che potremmo ricevere una commissione quando fai clic su link a prodotti o servizi ed effettui un acquisto."
             },
             {
                 title: "Come Funziona",

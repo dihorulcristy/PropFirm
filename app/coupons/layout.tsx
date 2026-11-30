@@ -20,10 +20,10 @@ export const metadata: Metadata = {
         description: 'Save up to 80% with our exclusive verified coupons for the best prop firms.',
         type: 'website',
         locale: 'en_US',
-        siteName: 'PropFirms Hub',
+        siteName: 'ProFirmsHub',
     },
     alternates: {
-        canonical: 'https://propfirms-hub.com/en/coupons'
+        canonical: 'https://profirmshub.com/en/coupons'
     },
     robots: {
         index: true,

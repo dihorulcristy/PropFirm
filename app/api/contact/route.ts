@@ -18,7 +18,7 @@ export async function POST(request: Request) {
 
     console.log('--- DEBUG START ---');
     console.log('API Key present:', !!process.env.RESEND_API_KEY);
-    console.log('Sending FROM:', 'PropFirmHub Support <support@propfirms-hub.com>');
+    console.log('Sending FROM:', 'ProFirmsHub Support <support@profirmshub.com>');
     console.log('Sending TO:', toAddress);
     console.log('Sending TO:', toAddress);
     console.log('--- DEBUG END ---');
@@ -26,7 +26,7 @@ export async function POST(request: Request) {
     const resend = new Resend(process.env.RESEND_API_KEY);
 
     const data = await resend.emails.send({
-      from: 'PropFirmHub Support <support@propfirms-hub.com>',
+      from: 'ProFirmsHub Support <support@profirmshub.com>',
       to: [toAddress],
       replyTo: email,
       subject: `New Contact Form Submission: ${subject}`,
@@ -46,7 +46,7 @@ export async function POST(request: Request) {
           </div>
           
           <p style="color: #71717a; font-size: 12px;">
-            This email was sent via the contact form on PropFirmHub.
+            This email was sent via the contact form on ProFirmsHub.
           </p>
         </div>
       `,

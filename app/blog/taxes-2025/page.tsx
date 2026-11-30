@@ -5,7 +5,7 @@ import { ArrowLeft, FileText, DollarSign, Calculator, AlertTriangle, CheckCircle
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Prop Firm Taxes 2026: Complete Guide for Funded Traders | PropFirmHub',
+    title: 'Prop Firm Taxes 2026: Complete Guide for Funded Traders | ProFirmsHub',
     description: 'Complete tax guide for prop firm traders. Learn about tax status, rates by country, deductions, quarterly payments, and optimization strategies to maximize your earnings in 2026.',
     keywords: 'prop firm taxes, funded trader taxes, prop trading taxation, self-employed trader taxes, prop firm tax deductions, trading taxes 2026',
     openGraph: {
@@ -36,7 +36,7 @@ export default function Taxes2025() {
                         <div className="flex items-center gap-4 text-sm text-slate-400">
                             <span>November 25, 2026</span>
                             <span>•</span>
-                            <span>PropFirmHub Team</span>
+                            <span>ProFirmsHub Team</span>
                             <span>•</span>
                             <span>18 min read</span>
                         </div>

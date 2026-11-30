@@ -8,27 +8,27 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentPath = `/${lang}/contact`;
 
     const titles: Record<string, string> = {
-        en: 'Contact Us | PropFirmHub',
-        ro: 'Contactați-ne | PropFirmHub',
-        es: 'Contáctanos | PropFirmHub',
-        it: 'Contattaci | PropFirmHub',
+        en: 'Contact Us | ProFirmsHub',
+        ro: 'Contactați-ne | ProFirmsHub',
+        es: 'Contáctanos | ProFirmsHub',
+        it: 'Contattaci | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
-        en: 'Get in touch with PropFirmHub. Have a question, suggestion, or feedback? Send us a message or email us directly.',
-        ro: 'Ia legătura cu PropFirmHub. Ai o întrebare, o sugestie sau un feedback? Trimite-ne un mesaj sau scrie-ne direct pe email.',
-        es: 'Ponte en contacto con PropFirmHub. ¿Tienes alguna pregunta, sugerencia o comentario? Envíanos un mensaje o un correo electrónico.',
-        it: 'Mettiti in contatto con PropFirmHub. Hai domande, suggerimenti o feedback? Inviaci un messaggio o inviaci un\'e-mail direttamente.',
+        en: 'Get in touch with ProFirmsHub. Have a question, suggestion, or feedback? Send us a message or email us directly.',
+        ro: 'Ia legătura cu ProFirmsHub. Ai o întrebare, o sugestie sau un feedback? Trimite-ne un mesaj sau scrie-ne direct pe email.',
+        es: 'Ponte en contacto con ProFirmsHub. ¿Tienes alguna pregunta, sugerencia o comentario? Envíanos un mensaje o un correo electrónico.',
+        it: 'Mettiti in contatto con ProFirmsHub. Hai domande, suggerimenti o feedback? Inviaci un messaggio o inviaci un\'e-mail direttamente.',
     };
 
     return {
         title: titles[lang] || titles.en,
         description: descriptions[lang] || descriptions.en,
-        keywords: ['contact propfirmhub', 'propfirmhub email', 'prop trading support', 'prop firm help'],
+        keywords: ['contact profirmshub', 'profirmshub email', 'prop trading support', 'prop firm help'],
         alternates: {
             canonical: `${baseUrl}${currentPath}`,
             languages: {

@@ -9,14 +9,14 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { lang } = await params;
-    const baseUrl = 'https://propfirms-hub.com';
+    const baseUrl = 'https://profirmshub.com';
     const currentPath = `/${lang}/how-to-get-funded-guide`;
 
     const titles: Record<string, string> = {
-        en: 'How to Become a Funded Trader in 2026 | PropFirmHub',
-        ro: 'Cum să Devii un Trader Finanțat în 2026 | PropFirmHub',
-        es: 'Cómo Convertirse en un Trader Financiado en 2026 | PropFirmHub',
-        it: 'Come diventare un trader finanziato nel 2026 | PropFirmHub',
+        en: 'How to Become a Funded Trader in 2026 | ProFirmsHub',
+        ro: 'Cum să Devii un Trader Finanțat în 2026 | ProFirmsHub',
+        es: 'Cómo Convertirse en un Trader Financiado en 2026 | ProFirmsHub',
+        it: 'Come diventare un trader finanziato nel 2026 | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
@@ -108,13 +108,13 @@ export default async function HowToGetFundedGuidePage({ params }: PageProps) {
         "@type": "Article",
         "headline": titles[lang] || titles.en,
         "description": descriptions[lang] || descriptions.en,
-        "author": { "@type": "Organization", "name": "PropFirmHub" },
+        "author": { "@type": "Organization", "name": "ProFirmsHub" },
         "publisher": {
             "@type": "Organization",
-            "name": "PropFirmHub",
+            "name": "ProFirmsHub",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://propfirms-hub.com/logo.png"
+                "url": "https://profirmshub.com/logo.png"
             }
         },
         "datePublished": "2026-01-01",
