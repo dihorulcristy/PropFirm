@@ -214,7 +214,7 @@ const relatedContent: Record<Locale, RelatedItem[]> = {
 
 // Affiliate links for deals
 const dealLinks: Record<string, string> = {
-    'ftmo': 'https://trader.ftmo.com/?affiliates=4354',
+    'ftmo': 'https://join.ftmo.com/4354',
     'fundednext': 'https://fundednext.com/?ref=propfirmhub',
     'the5ers': 'https://the5ers.com',
 };

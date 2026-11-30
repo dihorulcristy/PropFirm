@@ -160,6 +160,7 @@ interface DealFirm {
 const DEAL_ORDER = [
     'funded-futures-network',
     'ftmo',
+    'ftmo-futures',
     'funded-trader-markets',
     'myfundedperps',
     'funded-trader-markets-perps',

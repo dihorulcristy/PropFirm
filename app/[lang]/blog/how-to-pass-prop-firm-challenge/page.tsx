@@ -161,7 +161,7 @@ const translations = {
         bonusText: "Not all prop firms are created equal. Look for firms with realistic rules, good reputation, and fair profit splits. FTMO is one of the most trusted firms in the industry with transparent rules and consistent payouts.",
         bonusCtaText: "Start Your FTMO Challenge",
         bonusCta: "Get 19% OFF on FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354",
+        bonusLink: "https://join.ftmo.com/4354",
 
         commonMistakes: "5 Mistakes That Guarantee Failure",
         mistake1: "Risking more than 1% per trade",
@@ -264,7 +264,7 @@ const translations = {
         bonusText: "Nu toate firmele prop sunt create egale. Caută firme cu reguli realiste, reputație bună și împărțiri corecte ale profitului. FTMO este una dintre cele mai de încredere firme din industrie cu reguli transparente și plăți consistente.",
         bonusCtaText: "Începe Challenge-ul FTMO",
         bonusCta: "Obține 19% REDUCERE la FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354",
+        bonusLink: "https://join.ftmo.com/4354",
 
         commonMistakes: "5 Greșeli Care Garantează Eșecul",
         mistake1: "Să riști mai mult de 1% pe tranzacție",
@@ -367,7 +367,7 @@ const translations = {
         bonusText: "No todas las firmas prop son iguales. Busca firmas con reglas realistas, buena reputación y divisiones de ganancias justas. FTMO es una de las firmas más confiables de la industria con reglas transparentes y pagos consistentes.",
         bonusCtaText: "Comienza Tu Desafío FTMO",
         bonusCta: "Obtén 19% DESCUENTO en FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354",
+        bonusLink: "https://join.ftmo.com/4354",
 
         commonMistakes: "5 Errores Que Garantizan el Fracaso",
         mistake1: "Arriesgar más del 1% por operación",

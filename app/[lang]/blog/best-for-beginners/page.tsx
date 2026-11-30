@@ -97,7 +97,7 @@ const beginnerFirms = [
         usaAccepted: false,
         discount: '20% OFF',
         coupon: 'No Code',
-        link: 'https://trader.ftmo.com/?affiliates=4354',
+        link: 'https://join.ftmo.com/4354',
         bestFor: 'Beginners who prioritize safety and reputation over price',
         pros: ['Most trusted firm', 'Multiple platforms', 'Up to 90% split', 'No time limit'],
     },
@@ -392,7 +392,7 @@ export default function BestForBeginnersPage() {
                                 <h3 className="text-lg font-bold text-white mb-1">Best Reputation</h3>
                                 <div className="text-emerald-400 font-bold mb-2">FTMO</div>
                                 <a
-                                    href="https://trader.ftmo.com/?affiliates=4354"
+                                    href="https://join.ftmo.com/4354"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"

@@ -109,7 +109,7 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Frequency**: Bi-weekly
 - **Rating**: 4.9/5
 - **Discount**: 19% OFF (automatic)
-- [Get Funded →](https://trader.ftmo.com/?affiliates=4354)
+- [Get Funded →](https://join.ftmo.com/4354)
 
 **Note**: Industry leader, worth the wait for reliability.
 

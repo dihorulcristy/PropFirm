@@ -159,7 +159,7 @@ FTMO is the gold standard of prop trading. While pricier, it offers unmatched re
 
 **Best For**: Beginners who prioritize safety and reputation over price.
 
-[👉 Get Started with FTMO (20% OFF) →](https://trader.ftmo.com/?affiliates=4354)
+[👉 Get Started with FTMO (up to 30% OFF) →](https://join.ftmo.com/4354)
 
 ---
 
@@ -303,7 +303,7 @@ Forex is generally easier for beginners to learn. Futures can be more volatile b
 
 ### ⭐ Best Reputation: FTMO
 **20% OFF** - Industry's most trusted firm
-[→ Start Trading](https://trader.ftmo.com/?affiliates=4354)
+[→ Start Trading](https://join.ftmo.com/4354)
 
 ---
 

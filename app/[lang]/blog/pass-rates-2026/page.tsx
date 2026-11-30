@@ -156,7 +156,7 @@ const translations = {
 
         beginnerFirms: [
             { name: "The5%ers", highlight: "Instant funding option, no time limit", link: "https://the5ers.com" },
-            { name: "FTMO", highlight: "Best reputation, 19% OFF available", link: "https://trader.ftmo.com/?affiliates=4354" },
+            { name: "FTMO", highlight: "Best reputation, 19% OFF available", link: "https://join.ftmo.com/4354" },
             { name: "FundedNext", highlight: "15% profit share during challenge", link: "https://fundednext.com" }
         ],
 
@@ -188,7 +188,7 @@ const translations = {
         ctaText: "Compare the best prop firms and find one that matches your trading style and risk tolerance.",
         ctaButton: "Compare Prop Firms Now →",
         bonusCta: "Get 19% OFF FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354"
+        bonusLink: "https://join.ftmo.com/4354"
     },
     ro: {
         backToHome: "Înapoi la Acasă",
@@ -250,7 +250,7 @@ const translations = {
 
         beginnerFirms: [
             { name: "The5%ers", highlight: "Finanțare instantă, fără limită de timp", link: "https://the5ers.com" },
-            { name: "FTMO", highlight: "Cea mai bună reputație, 19% REDUCERE", link: "https://trader.ftmo.com/?affiliates=4354" },
+            { name: "FTMO", highlight: "Cea mai bună reputație, 19% REDUCERE", link: "https://join.ftmo.com/4354" },
             { name: "FundedNext", highlight: "15% profit share în timpul challenge-ului", link: "https://fundednext.com" }
         ],
 
@@ -282,7 +282,7 @@ const translations = {
         ctaText: "Compară cele mai bune firme prop și găsește-o pe cea care se potrivește stilului tău.",
         ctaButton: "Compară Firmele Prop Acum →",
         bonusCta: "Obține 19% REDUCERE FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354"
+        bonusLink: "https://join.ftmo.com/4354"
     },
     es: {
         backToHome: "Volver al Inicio",
@@ -344,7 +344,7 @@ const translations = {
 
         beginnerFirms: [
             { name: "The5%ers", highlight: "Financiación instantánea, sin límite de tiempo", link: "https://the5ers.com" },
-            { name: "FTMO", highlight: "Mejor reputación, 19% DESCUENTO disponible", link: "https://trader.ftmo.com/?affiliates=4354" },
+            { name: "FTMO", highlight: "Mejor reputación, 19% DESCUENTO disponible", link: "https://join.ftmo.com/4354" },
             { name: "FundedNext", highlight: "15% profit share durante el desafío", link: "https://fundednext.com" }
         ],
 
@@ -376,7 +376,7 @@ const translations = {
         ctaText: "Compara las mejores prop firms y encuentra una que coincida con tu estilo de trading.",
         ctaButton: "Comparar Prop Firms Ahora →",
         bonusCta: "Obtén 19% DESCUENTO FTMO →",
-        bonusLink: "https://trader.ftmo.com/?affiliates=4354"
+        bonusLink: "https://join.ftmo.com/4354"
     }
 };
 

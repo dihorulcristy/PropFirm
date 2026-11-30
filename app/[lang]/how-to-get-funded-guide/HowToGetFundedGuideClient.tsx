@@ -258,13 +258,13 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
     const topPicks: { [key: string]: any[] } = {
         cheapest: [
             { name: 'FundingPips', logo: 'https://logo.clearbit.com/fundingpips.com', rating: 4.8, price: '$399', advantage: lang === 'ro' ? 'Cel Mai Accesibil' : 'Most Affordable', link: 'https://app.fundingpips.com/register?ref=b5420489', coupon: 'b5420489', offer: '5% OFF' },
-            { name: 'FTMO', logo: 'https://logo.clearbit.com/ftmo.com', rating: 4.9, price: '$482', advantage: lang === 'ro' ? 'Brand De Încredere' : 'Most Trusted Brand', link: 'https://trader.ftmo.com/?affiliates=4354', coupon: '', offer: '19% OFF (100k)' },
+            { name: 'FTMO', logo: 'https://logo.clearbit.com/ftmo.com', rating: 4.9, price: '$482', advantage: lang === 'ro' ? 'Brand De Încredere' : 'Most Trusted Brand', link: 'https://join.ftmo.com/4354', coupon: '', offer: '19% OFF (100k)' },
             { name: 'TradingCult', logo: 'https://logo.clearbit.com/tradingcult.com', rating: 4.8, price: '$299', advantage: lang === 'ro' ? 'Valoare Excelentă' : 'Great Value', link: 'https://pro.tradingcult.com?ref=AFF370DC', coupon: 'AFF370DC', offer: 'Up to 62% OFF (Black Friday)' }
         ],
         'no-time-limit': [
             { name: 'TradingCult', logo: 'https://logo.clearbit.com/tradingcult.com', rating: 4.8, price: '$299', advantage: lang === 'ro' ? 'Fără Limită de Timp' : 'No Time Limit + Instant Funding', link: 'https://pro.tradingcult.com?ref=AFF370DC', coupon: 'AFF370DC', offer: 'Up to 62% OFF (Black Friday)' },
             { name: 'FundingPips', logo: 'https://logo.clearbit.com/fundingpips.com', rating: 4.8, price: '$399', advantage: lang === 'ro' ? 'Timp Nelimitat' : 'Unlimited Time', link: 'https://app.fundingpips.com/register?ref=b5420489', coupon: 'b5420489', offer: '5% OFF' },
-            { name: 'FTMO', logo: 'https://logo.clearbit.com/ftmo.com', rating: 4.9, price: '$482', advantage: lang === 'ro' ? 'Cel Mai De Încredere' : 'Most Trusted', link: 'https://trader.ftmo.com/?affiliates=4354', coupon: '', offer: '19% OFF (100k)' }
+            { name: 'FTMO', logo: 'https://logo.clearbit.com/ftmo.com', rating: 4.9, price: '$482', advantage: lang === 'ro' ? 'Cel Mai De Încredere' : 'Most Trusted', link: 'https://join.ftmo.com/4354', coupon: '', offer: '19% OFF (100k)' }
         ],
         instant: [
             { name: 'TradingCult', logo: 'https://logo.clearbit.com/tradingcult.com', rating: 4.8, price: '$299', advantage: lang === 'ro' ? 'Finanțare Instantă' : 'Instant Funding Available', link: 'https://pro.tradingcult.com?ref=AFF370DC', coupon: 'AFF370DC', offer: 'Up to 62% OFF (Black Friday)' },

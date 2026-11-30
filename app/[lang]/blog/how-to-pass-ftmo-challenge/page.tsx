@@ -384,7 +384,7 @@ export default async function HowToPassFTMOChallengePage({ params }: PageProps) 
     const { lang } = await params;
     const t = translations[lang as keyof typeof translations] || translations.en;
     const blogLink = lang === 'en' ? '/blog' : `/${lang}/blog`;
-    const ftmoLink = 'https://trader.ftmo.com/?affiliates=4354';
+    const ftmoLink = 'https://join.ftmo.com/4354';
 
     return (
         <div className="min-h-screen flex flex-col bg-[#050505] text-slate-50">
