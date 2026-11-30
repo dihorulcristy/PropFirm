@@ -149,7 +149,7 @@ export default function Footer({ lang = 'en' }: FooterProps) {
                     <div>
                         <h4 className="text-white font-semibold mb-4">{t.contact}</h4>
                         <ul className="space-y-2 text-sm text-slate-400">
-                            <li>Email: support@profirmshub.com</li>
+                            <li>Email: <a href="mailto:herghiligiu.cristian@profirmshub.com" className="text-emerald-400 hover:text-emerald-300 transition-colors">herghiligiu.cristian@profirmshub.com</a></li>
                             <li>Address: 123 Trading St, Suite 100</li>
                             <li>Dubai, UAE</li>
                             <li><Link href={`${basePath}/contact`} className="text-emerald-400 hover:text-emerald-300 transition-colors">{t.contactForm}</Link></li>

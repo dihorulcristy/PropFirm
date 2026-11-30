@@ -14,7 +14,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const toAddress = process.env.ADMIN_EMAIL || 'herghiligiu.cristian@yahoo.ro';
+    const toAddress = process.env.ADMIN_EMAIL || 'herghiligiu.cristian@profirmshub.com';
 
     console.log('--- DEBUG START ---');
     console.log('API Key present:', !!process.env.RESEND_API_KEY);

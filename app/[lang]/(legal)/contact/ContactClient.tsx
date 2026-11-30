@@ -262,7 +262,7 @@ export default function ContactClient({ lang }: ContactClientProps) {
                 <div className="mt-12 pt-8 border-t border-slate-800">
                     <h2 className="text-xl font-semibold text-white mb-4">{t.otherWays}</h2>
                     <p className="text-slate-300">
-                        {t.emailLabel} <a href="mailto:support@profirmshub.com" className="text-emerald-400 hover:text-emerald-300">support@profirmshub.com</a>
+                        {t.emailLabel} <a href="mailto:herghiligiu.cristian@profirmshub.com" className="text-emerald-400 hover:text-emerald-300 break-all">herghiligiu.cristian@profirmshub.com</a>
                     </p>
                 </div>
             </main>
