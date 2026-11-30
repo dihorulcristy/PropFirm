@@ -409,7 +409,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$549',
         oldPrice: '$549',
         coupon: 'PROPHUB',
-        offer: '5% OFF',
+        offer: '40% OFF (Black Friday)',
         link: 'https://dominionfunding.trade//?affId=06bqracaI4',
         logoUrl: '/logos/dominion-funding.png',
         platforms: ['cTrader', 'Match-Trader'],
