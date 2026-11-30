@@ -37,25 +37,35 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const titles = {
         en: `${firm.name} Review 2026 – ${firm.offer} Discount Code & Pricing`,
         ro: `${firm.name} Recenzie 2026 – ${firm.offer} Cod Reducere & Prețuri`,
-        es: `${firm.name} Reseña 2026 – ${firm.offer} Código Descuento & Precios`
+        es: `${firm.name} Reseña 2026 – ${firm.offer} Código Descuento & Precios`,
+        it: `${firm.name} Recensione 2026 – ${firm.offer} Codice Sconto & Prezzi`
     };
 
+    const hasCode = !!firm.coupon && !/^no code/i.test(firm.coupon);
+    const codeEn = hasCode ? ` with code ${firm.coupon}` : ' (no code needed)';
+    const codeRo = hasCode ? ` cu codul ${firm.coupon}` : ' (fără cod)';
+    const codeEs = hasCode ? ` con código ${firm.coupon}` : ' (sin código)';
+    const codeIt = hasCode ? ` con il codice ${firm.coupon}` : ' (nessun codice)';
+
     const descriptions = {
-        en: `${firm.name} review: ${firm.profitSplit} profit split, ${firm.maxDD} max drawdown. Get ${firm.offer} with code ${firm.coupon}. Full pricing, rules & trader reviews.`,
-        ro: `${firm.name} recenzie: ${firm.profitSplit} împărțire profit, ${firm.maxDD} drawdown maxim. Obține ${firm.offer} cu codul ${firm.coupon}. Prețuri, reguli și recenzii.`,
-        es: `${firm.name} reseña: ${firm.profitSplit} división de ganancias, ${firm.maxDD} drawdown máximo. Obtén ${firm.offer} con código ${firm.coupon}. Precios, reglas y reseñas.`
+        en: `${firm.name} review: ${firm.profitSplit} profit split, ${firm.maxDD} max drawdown. Get ${firm.offer}${codeEn}. Full pricing, rules & trader reviews.`,
+        ro: `${firm.name} recenzie: ${firm.profitSplit} împărțire profit, ${firm.maxDD} drawdown maxim. Obține ${firm.offer}${codeRo}. Prețuri, reguli și recenzii.`,
+        es: `${firm.name} reseña: ${firm.profitSplit} división de ganancias, ${firm.maxDD} drawdown máximo. Obtén ${firm.offer}${codeEs}. Precios, reglas y reseñas.`,
+        it: `${firm.name} recensione: ${firm.profitSplit} divisione dei profitti, ${firm.maxDD} drawdown massimo. Ottieni ${firm.offer}${codeIt}. Prezzi, regole e recensioni.`
     };
 
     return {
         title: titles[lang as keyof typeof titles] || titles.en,
         description: descriptions[lang as keyof typeof descriptions] || descriptions.en,
-        keywords: `${firm.name} review, ${firm.name} discount code, ${firm.name} coupon, ${firm.name} ${firm.coupon}, prop firm review, ${firm.name} pricing`,
+        keywords: `${firm.name} review, ${firm.name} discount code, ${firm.name} coupon, ${hasCode ? `${firm.name} ${firm.coupon}, ` : ''}prop firm review, ${firm.name} pricing`,
         alternates: {
             canonical: `${baseUrl}${path}`,
             languages: {
-                'en': `${baseUrl}/prop-firm/${slug}`,
+                'en': `${baseUrl}/en/prop-firm/${slug}`,
                 'ro': `${baseUrl}/ro/prop-firm/${slug}`,
-                'es': `${baseUrl}/es/prop-firm/${slug}`
+                'es': `${baseUrl}/es/prop-firm/${slug}`,
+                'it': `${baseUrl}/it/prop-firm/${slug}`,
+                'x-default': `${baseUrl}/en/prop-firm/${slug}`
             }
         },
         openGraph: {

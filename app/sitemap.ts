@@ -4,6 +4,11 @@ import { getAllFirmSlugs } from '@/lib/firms-data'
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://profirmshub.com'
 
+    // Real last-change dates (bump these when content/offers change).
+    // Using new Date() on every request makes Google ignore <lastmod> entirely.
+    const OFFERS_UPDATED = new Date('2026-11-30')
+    const LEGAL_UPDATED = new Date('2026-11-30')
+
     // Base routes - use /en/, /ro/, /es/, /it/ prefixes for all languages
     // This avoids generating URLs that redirect (e.g., /blog -> /en/blog)
     const routes = [
@@ -16,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Blog posts that exist in all 3 languages under /[lang]/blog/
     const localizedBlogPosts = [
         { slug: 'how-to-pass-prop-firm-challenge', lastMod: '2026-01-02', priority: 0.9 },
+        { slug: 'how-to-pass-ftmo-challenge', lastMod: '2026-02-18', priority: 0.85 },
         { slug: 'pass-rates-2026', lastMod: '2026-01-07', priority: 0.9 },
         { slug: 'how-hard-is-it-to-get-funded-trading', lastMod: '2026-02-18', priority: 0.85 },
         { slug: 'what-is-prop-firm-account', lastMod: '2026-02-18', priority: 0.85 },
@@ -34,8 +40,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Other landing pages (English only - no redirect issues)
     const landingPages = [
         { path: '/dominion-funding', lastMod: '2026-02-18', priority: 0.7 },
-        { path: '/funderprofutures', lastMod: new Date(), priority: 0.8 },
-        { path: '/dnafunded', lastMod: new Date(), priority: 0.8 },
+        { path: '/funderprofutures', lastMod: OFFERS_UPDATED, priority: 0.8 },
+        { path: '/dnafunded', lastMod: OFFERS_UPDATED, priority: 0.8 },
     ]
 
     // Legal Pages - exist under /[lang]/(legal)/
@@ -53,28 +59,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
         const isHome = route.path === '';
         sitemapEntries.push({
             url: isHome ? baseUrl : `${baseUrl}/en${route.path}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: route.changeFreq as any,
             priority: route.priority,
         })
         // Romanian
         sitemapEntries.push({
             url: `${baseUrl}/ro${route.path}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: route.changeFreq as any,
             priority: route.priority,
         })
         // Spanish
         sitemapEntries.push({
             url: `${baseUrl}/es${route.path}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: route.changeFreq as any,
             priority: route.priority,
         })
         // Italian
         sitemapEntries.push({
             url: `${baseUrl}/it${route.path}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: route.changeFreq as any,
             priority: route.priority,
         })
@@ -137,28 +143,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
         // English - use /en/ prefix to match actual page location
         sitemapEntries.push({
             url: `${baseUrl}/en/${page}`,
-            lastModified: new Date(),
+            lastModified: LEGAL_UPDATED,
             changeFrequency: 'monthly',
             priority: 0.5,
         })
         // Romanian
         sitemapEntries.push({
             url: `${baseUrl}/ro/${page}`,
-            lastModified: new Date(),
+            lastModified: LEGAL_UPDATED,
             changeFrequency: 'monthly',
             priority: 0.5,
         })
         // Spanish
         sitemapEntries.push({
             url: `${baseUrl}/es/${page}`,
-            lastModified: new Date(),
+            lastModified: LEGAL_UPDATED,
             changeFrequency: 'monthly',
             priority: 0.5,
         })
         // Italian
         sitemapEntries.push({
             url: `${baseUrl}/it/${page}`,
-            lastModified: new Date(),
+            lastModified: LEGAL_UPDATED,
             changeFrequency: 'monthly',
             priority: 0.5,
         })
@@ -169,28 +175,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
         // English
         sitemapEntries.push({
             url: `${baseUrl}/en/prop-firm/${slug}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: 'weekly',
             priority: 0.9,
         })
         // Romanian
         sitemapEntries.push({
             url: `${baseUrl}/ro/prop-firm/${slug}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: 'weekly',
             priority: 0.9,
         })
         // Spanish
         sitemapEntries.push({
             url: `${baseUrl}/es/prop-firm/${slug}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: 'weekly',
             priority: 0.9,
         })
         // Italian
         sitemapEntries.push({
             url: `${baseUrl}/it/prop-firm/${slug}`,
-            lastModified: new Date(),
+            lastModified: OFFERS_UPDATED,
             changeFrequency: 'weekly',
             priority: 0.9,
         })

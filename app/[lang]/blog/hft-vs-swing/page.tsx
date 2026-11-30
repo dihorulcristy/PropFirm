@@ -1,5 +1,5 @@
-import Header from '../../components/Header';
-import Footer from '../../components/Footer';
+import Header from '../../../components/Header';
+import Footer from '../../../components/Footer';
 import Link from 'next/link';
 import { ArrowLeft, TrendingUp, Zap, Clock, DollarSign, AlertCircle, CheckCircle, BarChart } from 'lucide-react';
 import type { Metadata } from 'next';
@@ -13,6 +13,9 @@ export const metadata: Metadata = {
         description: 'Compare HFT and swing trading strategies for prop firm success. Real examples, success rates, and detailed cost analysis.',
         type: 'article',
         publishedTime: '2025-11-25T00:00:00Z',
+    },
+    alternates: {
+        canonical: 'https://profirmshub.com/en/blog/hft-vs-swing',
     },
 };
 

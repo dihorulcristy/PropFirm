@@ -11,6 +11,10 @@ const publicPaths = [
     '/og-image.jpg',
     '/logos',
     '/admin',
+    // English-only landing pages (no /[lang] version exists)
+    '/dominion-funding',
+    '/dnafunded',
+    '/funderprofutures',
 ];
 
 function getLocaleFromPath(pathname: string): Locale | null {
