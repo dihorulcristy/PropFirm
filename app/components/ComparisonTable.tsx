@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Star, ShieldCheck, Check, Copy, ChevronDown, Zap, Trophy, ThumbsUp, ThumbsDown } from 'lucide-react';
 import { clsx } from 'clsx';
 import type { Locale } from '@/lib/i18n/config';
+import { allPropFirms } from '@/lib/firms-data';
 
 // Helper to generate slug from firm name
 const generateSlug = (name: string): string => {
@@ -340,7 +341,9 @@ interface Firm {
     };
 }
 
-const allFirms: Firm[] = [
+// Table-specific fields (filters, rules, platforms). Offer, coupon, link, logo and
+// prices are overridden below from lib/firms-data.ts, the single source of truth.
+const baseFirms: Firm[] = [
     {
         id: 1,
         name: 'FTMO',
@@ -985,6 +988,24 @@ const allFirms: Firm[] = [
         }
     }
 ];
+
+// Keep the table in sync with lib/firms-data.ts so offers only need updating in one place.
+// Variants like "InstantFunding (Instant)" take offer/code/link from their parent firm but keep their own prices.
+const firmsByName = new Map(allPropFirms.map((f) => [f.name, f]));
+const allFirms: Firm[] = baseFirms.map((firm) => {
+    const isVariant = / \(.+\)$/.test(firm.name);
+    const source = firmsByName.get(firm.name.replace(/ \(.+\)$/, ''));
+    if (!source) return firm;
+    return {
+        ...firm,
+        coupon: /^no code/i.test(source.coupon) ? 'No Code' : source.coupon,
+        offer: source.offer,
+        link: source.link,
+        logoUrl: source.logoUrl,
+        rating: source.rating,
+        ...(isVariant ? {} : { price: source.price, oldPrice: source.oldPrice, capitalPricing: source.capitalPricing }),
+    };
+});
 
 type SortOption = 'recommended' | 'bestValue' | 'cheapest' | 'fastestPayout';
 
