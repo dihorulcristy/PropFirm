@@ -80,9 +80,7 @@ export async function generateMetadata({
                 'max-snippet': -1,
             },
         },
-        verification: {
-            google: 'your-google-verification-code',
-        },
+
     };
 }
 

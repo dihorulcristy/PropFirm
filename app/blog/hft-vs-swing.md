@@ -304,7 +304,7 @@ Friday: Close swing positions or hold over weekend
 ## Recommended Firms by Strategy
 
 ### Best for HFT/Scalping:
-1. **TradingCult** - Unlimited trades, 40% OFF + Free Account (code: NEWYEAR)
+1. **TradingCult** - Unlimited trades, up to 62% OFF (code: BLACKFRIDAY62)
 2. **FundingPips** - HFT friendly, 5% OFF (code: b5420489)
 3. **FunderPro** - Moderate limits, 20% OFF (code: hgc)
 
@@ -315,7 +315,7 @@ Friday: Close swing positions or hold over weekend
 
 ### Best for Hybrid:
 1. **FunderPro** - Balanced approach, 20% OFF (code: hgc)
-2. **TradingCult** - Maximum flexibility, 40% OFF + Free Account (code: NEWYEAR)
+2. **TradingCult** - Maximum flexibility, up to 62% OFF (code: BLACKFRIDAY62)
 3. **FundingPips** - All strategies welcome, 5% OFF (code: b5420489)
 
 ---

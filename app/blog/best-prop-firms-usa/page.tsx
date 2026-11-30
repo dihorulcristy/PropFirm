@@ -31,8 +31,8 @@ const usaFirms = [
         profitSplit: 'Up to 95%',
         maxDD: '10%',
         payoutDays: 7,
-        discount: '40% OFF + Free Account',
-        coupon: 'NEWYEAR',
+        discount: 'Up to 62% OFF (Black Friday)',
+        coupon: 'BLACKFRIDAY62',
         link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
         platforms: 'MT4',
         pros: ['Up to 95% profit split', 'Instant funding option', 'No time limit', 'Competitive pricing'],
@@ -40,23 +40,6 @@ const usaFirms = [
     },
     {
         rank: 2,
-        name: 'YRM Prop',
-        badge: '🥈 Best Futures Value',
-        marketType: 'Futures',
-        price: '$69',
-        accountSize: '50K',
-        profitSplit: '90%',
-        maxDD: '10%',
-        payoutDays: 14,
-        discount: 'Extra 5% OFF',
-        coupon: 'HGC',
-        link: 'https://yrmprop.com/ref/dihorulcristy/',
-        platforms: 'NinjaTrader, Rithmic',
-        pros: ['Lowest prices in industry', '90% profit split', 'Weekly payouts', '$69 for 50K account'],
-        whyUSA: 'Incredible value for US futures traders. $69 gets you a 50K account.',
-    },
-    {
-        rank: 3,
         name: 'InstantFunding',
         badge: '🥉 Best Forex Entry',
         marketType: 'Forex',
@@ -65,15 +48,15 @@ const usaFirms = [
         profitSplit: '80-90%',
         maxDD: '10%',
         payoutDays: 14,
-        discount: '35% OFF + 90% Split',
-        coupon: 'TRADER2026',
+        discount: '30% OFF (Pro & Lite)',
+        coupon: 'IF30',
         link: 'https://instantfunding.com/?partner=419',
         platforms: 'MT5, cTrader, Match-Trader',
         pros: ['Cheapest forex option', 'Multiple platforms', 'No time limit', 'Up to 90% split'],
         whyUSA: 'Lowest entry price for US forex traders. Start with just $39.',
     },
     {
-        rank: 4,
+        rank: 3,
         name: 'The Concept Trading',
         badge: 'Instant Funding',
         marketType: 'Forex',
@@ -90,7 +73,7 @@ const usaFirms = [
         whyUSA: 'Skip the evaluation with instant funding. 2-day payouts are great for US traders.',
     },
     {
-        rank: 5,
+        rank: 4,
         name: 'FunderPro Futures',
         badge: 'Same-Day Payouts',
         marketType: 'Futures',
@@ -107,7 +90,7 @@ const usaFirms = [
         whyUSA: 'Same-day payouts mean US traders get their money fast. Professional service.',
     },
     {
-        rank: 6,
+        rank: 5,
         name: 'Funded Futures Network',
         badge: '50% OFF',
         marketType: 'Futures',
@@ -118,13 +101,13 @@ const usaFirms = [
         payoutDays: 14,
         discount: '50% OFF',
         coupon: 'T2ISFNWP',
-        link: 'https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian',
+        link: 'https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN',
         platforms: 'NinjaTrader, Rithmic, TradingView',
         pros: ['50% discount', 'TradingView integration', 'No time limit', 'Multiple platforms'],
         whyUSA: 'Excellent value with 50% off. TradingView integration is popular with US traders.',
     },
     {
-        rank: 9,
+        rank: 8,
         name: 'Apex Trader Funding',
         badge: 'Popular Choice',
         marketType: 'Futures',
@@ -141,7 +124,7 @@ const usaFirms = [
         whyUSA: 'US-based company. Very popular among American futures traders.',
     },
     {
-        rank: 10,
+        rank: 9,
         name: 'TopStep',
         badge: 'Established',
         marketType: 'Futures',
@@ -391,7 +374,7 @@ export default function BestPropFirmsUSAPage() {
                                 <div className="text-4xl mb-2">📈</div>
                                 <h3 className="text-lg font-bold text-white mb-1">Best Forex</h3>
                                 <div className="text-blue-400 font-bold mb-1">TradingCult</div>
-                                <div className="text-xs text-slate-400 mb-2">Up to 95% split + 40% OFF</div>
+                                <div className="text-xs text-slate-400 mb-2">Up to 95% split + 62% OFF</div>
                                 <a
                                     href="https://my.tradingcult.com//challenges?affiliateId=hgc"
                                     target="_blank"
@@ -404,10 +387,10 @@ export default function BestPropFirmsUSAPage() {
                             <div className="text-center">
                                 <div className="text-4xl mb-2">📊</div>
                                 <h3 className="text-lg font-bold text-white mb-1">Best Futures</h3>
-                                <div className="text-emerald-400 font-bold mb-1">YRM Prop</div>
-                                <div className="text-xs text-slate-400 mb-2">$45 for 50K + 90% split</div>
+                                <div className="text-emerald-400 font-bold mb-1">Funded Futures Network</div>
+                                <div className="text-xs text-slate-400 mb-2">70% OFF with code NEXUS</div>
                                 <a
-                                    href="https://yrmprop.com/ref/dihorulcristy/"
+                                    href="https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"

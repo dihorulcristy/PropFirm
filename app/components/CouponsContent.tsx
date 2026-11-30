@@ -6,6 +6,7 @@ import Link from 'next/link';
 import Header from './Header';
 import Footer from './Footer';
 import type { Locale } from '@/lib/i18n/config';
+import { allPropFirms } from '@/lib/firms-data';
 
 // Translations for the coupons page
 const translations = {
@@ -142,128 +143,75 @@ const translations = {
 // Firm interface for deals page
 interface DealFirm {
     id: number;
+    slug: string;
     name: string;
     logoUrl: string;
     discount: string;
     coupon: string;
-    offer: string;
+    hasCode: boolean;
+    profitSplit: string;
+    challengeType: string;
+    marketType: 'forex' | 'futures';
     link: string;
     verified: boolean;
-    priority: number;
-    hasActiveCoupon: boolean;
 }
 
-// All firms with deals - ordered by priority
-const allDeals: DealFirm[] = [
-    {
-        id: 1,
-        name: 'FTMO',
-        logoUrl: '/logos/ftmo.png',
-        discount: '20% OFF',
-        coupon: 'No Code Used',
-        offer: '20% OFF (New Year Sale)',
-        link: 'https://trader.ftmo.com/?affiliates=4354',
-        verified: true,
-        priority: 1,
-        hasActiveCoupon: true
-    },
-    {
-        id: 25,
-        name: 'InstantFunding',
-        logoUrl: '/logos/instantfunding.png',
-        discount: '35% OFF + 90% Split',
-        coupon: 'TRADER2026',
-        offer: '35% OFF + Free 90% Profit Split',
-        link: 'https://instantfunding.com/?partner=419',
-        verified: true,
-        priority: 2,
-        hasActiveCoupon: true
-    },
-    {
-        id: 23,
-        name: 'SpiceProp',
-        logoUrl: '/logos/spiceprop.png',
-        discount: '10% OFF + 5% Profit',
-        coupon: 'SANTANEXT',
-        offer: '10% OFF + 5% Extra Profit Split + Free Reset',
-        link: 'https://my.spiceprop.com/agent_pp.html?agent_pp=28203897',
-        verified: true,
-        priority: 2,
-        hasActiveCoupon: true
-    },
-    {
-        id: 6,
-        name: 'FunderPro',
-        logoUrl: '/logos/funderpro.png',
-        discount: '20% OFF',
-        coupon: 'hgc',
-        offer: '20% OFF',
-        link: 'https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian',
-        verified: true,
-        priority: 3,
-        hasActiveCoupon: true
-    },
-    {
-        id: 5,
-        name: 'FundingPips',
-        logoUrl: '/logos/fundingpips.png',
-        discount: '5% OFF',
-        coupon: 'b5420489',
-        offer: '5% OFF',
-        link: 'https://app.fundingpips.com/register?ref=b5420489',
-        verified: true,
-        priority: 4,
-        hasActiveCoupon: true
-    },
-    {
-        id: 2,
-        name: 'TradingCult',
-        logoUrl: '/logos/tradingcult.png',
-        discount: '40% OFF + Free Account',
-        coupon: 'NEWYEAR',
-        offer: '40% OFF + Free Account on Payout',
-        link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
-        verified: true,
-        priority: 5,
-        hasActiveCoupon: true
-    },
-    {
-        id: 4,
-        name: 'FundedNext',
-        logoUrl: '/logos/fundednext.png',
-        discount: '5% OFF',
-        coupon: 'REFER7DVQ',
-        offer: '5% OFF',
-        link: 'https://fundednext.com/',
-        verified: true,
-        priority: 7,
-        hasActiveCoupon: true
-    },
-    {
-        id: 24,
-        name: 'QTFunded',
-        logoUrl: '/logos/qtfunded.png',
-        discount: '40% OFF + FREE Account',
-        coupon: 'QTINSTANT40',
-        offer: '40% OFF + FREE QT Instant',
-        link: 'https://qtfunded.quanttekel.com/ref/5570/',
-        verified: true,
-        priority: 4,
-        hasActiveCoupon: true
-    },
-    {
-        id: 26,
-        name: 'Legacy Funded Futures',
-        logoUrl: '/logos/legacy-funded-futures.png',
-        discount: '20% OFF',
-        coupon: 'OG20',
-        offer: '20% OFF (Pre-Sale)',
-        link: 'https://legacyfundedfutures.com?ref=290',
-        verified: true,
-        priority: 5,
-        hasActiveCoupon: true
-    }
+// Display order on the coupons page (firms not listed here are appended after, by rating)
+const DEAL_ORDER = [
+    'funded-futures-network',
+    'ftmo',
+    'nexgen-protrader-funding',
+    'fundedelite',
+    'tradingcult',
+    'the-concept-trading',
+    'spiceprop',
+    'qtfunded',
+    'fundingpips',
+    'funderpro',
+    'fundednext',
+    'instantfunding',
+    'funderpro-futures',
+    'dominion-funding',
+    'dnafunded',
+    'legacy-funded-futures',
 ];
+
+// Firms highlighted in the "Flash Sales" sidebar
+const FLASH_SALE_SLUGS = ['funded-futures-network', 'nexgen-protrader-funding', 'the-concept-trading', 'fundedelite', 'ftmo'];
+const FLASH_SALE_STYLES = [
+    { box: 'from-yellow-900/60 to-yellow-950/60 border-yellow-500/30', text: 'text-yellow-400' },
+    { box: 'from-orange-900/60 to-orange-950/60 border-orange-500/30', text: 'text-orange-400' },
+    { box: 'from-red-900/60 to-red-950/60 border-red-500/30', text: 'text-red-400' },
+    { box: 'from-emerald-900/60 to-emerald-950/60 border-emerald-500/30', text: 'text-emerald-400' },
+    { box: 'from-blue-900/60 to-blue-950/60 border-blue-500/30', text: 'text-blue-400' },
+];
+
+const orderIndex = (slug: string) => {
+    const i = DEAL_ORDER.indexOf(slug);
+    return i === -1 ? DEAL_ORDER.length : i;
+};
+
+// All deals come from lib/firms-data.ts so the coupons page always matches the rest of the site
+const allDeals: DealFirm[] = [...allPropFirms]
+    .sort((a, b) => orderIndex(a.slug) - orderIndex(b.slug) || b.rating - a.rating)
+    .map((firm) => ({
+        id: firm.id,
+        slug: firm.slug,
+        name: firm.name,
+        logoUrl: firm.logoUrl,
+        discount: firm.offer,
+        coupon: firm.coupon,
+        hasCode: !!firm.coupon && !/^no code/i.test(firm.coupon),
+        profitSplit: firm.profitSplit,
+        challengeType: firm.challengeType,
+        marketType: firm.marketType,
+        link: firm.link,
+        verified: firm.verified,
+    }));
+
+const flashSales = FLASH_SALE_SLUGS
+    .map((slug) => allDeals.find((d) => d.slug === slug))
+    .filter((d): d is DealFirm => !!d);
 
 interface CouponsPageProps {
     lang?: Locale;
@@ -271,7 +219,7 @@ interface CouponsPageProps {
 
 export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) {
     const [searchQuery, setSearchQuery] = useState('');
-    const [copiedId, setCopiedId] = useState<number | null>(null);
+    const [copiedId, setCopiedId] = useState<string | null>(null);
 
     const t = translations[lang] || translations.en;
 
@@ -283,9 +231,9 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
     }, [searchQuery]);
 
     const handleCopyAndRedirect = (deal: DealFirm) => {
-        if (deal.hasActiveCoupon && deal.coupon !== 'No Code Used') {
+        if (deal.hasCode) {
             navigator.clipboard.writeText(deal.coupon);
-            setCopiedId(deal.id);
+            setCopiedId(deal.slug);
             setTimeout(() => setCopiedId(null), 3000);
         }
         window.open(deal.link, '_blank', 'noopener,noreferrer');
@@ -340,77 +288,28 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                             </div>
 
                                             <div className="space-y-4">
-
-                                                {/* Flash Sale - Funded Futures Network */}
-                                                <div className="bg-gradient-to-br from-yellow-900/60 to-yellow-950/60 border border-yellow-500/30 rounded-xl p-4">
-                                                    <div className="flex items-start gap-3 mb-3">
-                                                        <Zap className="h-5 w-5 text-yellow-400 flex-shrink-0 mt-0.5 animate-pulse" />
-                                                        <div>
-                                                            <p className="text-sm font-bold text-yellow-400 mb-1">🎁 BOGO + NO ACTIVATION FEE!</p>
-                                                            <p className="text-white font-semibold">Funded Futures Network</p>
-                                                            <p className="text-sm text-slate-300">50% OFF + BOGO with code <span className="text-yellow-400 font-mono">NEWYEAR50</span></p>
+                                                {flashSales.map((deal, i) => {
+                                                    const style = FLASH_SALE_STYLES[i % FLASH_SALE_STYLES.length];
+                                                    return (
+                                                        <div key={deal.slug} className={`bg-gradient-to-br border rounded-xl p-4 ${style.box}`}>
+                                                            <div className="flex items-start gap-3 mb-3">
+                                                                <Zap className={`h-5 w-5 flex-shrink-0 mt-0.5 animate-pulse ${style.text}`} />
+                                                                <div>
+                                                                    <p className={`text-sm font-bold mb-1 ${style.text}`}>🔥 {deal.discount}</p>
+                                                                    <p className="text-white font-semibold">{deal.name}</p>
+                                                                    <p className="text-sm text-slate-300">
+                                                                        {deal.hasCode ? (
+                                                                            <>{t.withCode} <span className={`font-mono ${style.text}`}>{deal.coupon}</span></>
+                                                                        ) : (
+                                                                            <span className={`font-mono ${style.text}`}>{t.discountOnLink}</span>
+                                                                        )}
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                            <a href={deal.link} target="_blank" rel="noopener noreferrer" className={`text-xs font-medium underline hover:opacity-80 ${style.text}`}>{t.viewOffer}</a>
                                                         </div>
-                                                    </div>
-                                                    <Link
-                                                        href="https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian"
-                                                        target="_blank"
-                                                        className="text-xs text-yellow-400 hover:text-yellow-300 font-medium underline"
-                                                    >
-                                                        Get 50% OFF + BOGO →
-                                                    </Link>
-                                                </div>
-
-                                                {/* Flash Sale 1 - FTMO New Year Sale */}
-                                                <div className="bg-gradient-to-br from-emerald-900/60 to-emerald-950/60 border border-emerald-500/30 rounded-xl p-4">
-                                                    <div className="flex items-start gap-3 mb-3">
-                                                        <Clock className="h-5 w-5 text-emerald-400 flex-shrink-0 mt-0.5" />
-                                                        <div>
-                                                            <p className="text-sm font-bold text-emerald-400 mb-1">🔥 {t.kickstart}</p>
-                                                            <p className="text-white font-semibold">FTMO - {t.newYearSale}</p>
-                                                            <p className="text-sm text-slate-300">20% {t.off} <span className="text-emerald-400 font-mono">{t.discountOnLink}</span></p>
-                                                        </div>
-                                                    </div>
-                                                    <a href="https://trader.ftmo.com/?affiliates=4354" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:text-emerald-300 font-medium underline">{t.claimOffer}</a>
-                                                </div>
-
-                                                {/* SpiceProp */}
-                                                <div className="bg-gradient-to-br from-red-900/60 to-red-950/60 border border-red-500/30 rounded-xl p-4">
-                                                    <div className="flex items-start gap-3 mb-3">
-                                                        <Zap className="h-5 w-5 text-red-400 flex-shrink-0 mt-0.5 animate-pulse" />
-                                                        <div>
-                                                            <p className="text-sm font-bold text-red-400 mb-1">🌶️ {t.freeReset}</p>
-                                                            <p className="text-white font-semibold">SpiceProp</p>
-                                                            <p className="text-sm text-slate-300">Free Reset + 10% {t.off} <span className="text-red-400 font-mono">SANTARESET</span></p>
-                                                        </div>
-                                                    </div>
-                                                    <a href="https://my.spiceprop.com/agent_pp.html?agent_pp=28203897" target="_blank" rel="noopener noreferrer" className="text-xs text-red-400 hover:text-red-300 font-medium underline">{t.viewOffer}</a>
-                                                </div>
-
-                                                {/* FundedNext */}
-                                                <div className="bg-black/40 border border-white/10 rounded-xl p-4">
-                                                    <div className="flex items-start gap-3 mb-3">
-                                                        <Clock className="h-5 w-5 text-red-400 flex-shrink-0 mt-0.5" />
-                                                        <div>
-                                                            <p className="text-sm font-bold text-red-400 mb-1">🔥 {t.newOffer}</p>
-                                                            <p className="text-white font-semibold">FundedNext</p>
-                                                            <p className="text-sm text-slate-300">5% {t.off} <span className="text-emerald-400 font-mono">REFER7DVQ</span></p>
-                                                        </div>
-                                                    </div>
-                                                    <a href="https://fundednext.com/" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:text-emerald-300 font-medium underline">{t.viewOffer}</a>
-                                                </div>
-
-                                                {/* FunderPro */}
-                                                <div className="bg-black/40 border border-white/10 rounded-xl p-4">
-                                                    <div className="flex items-start gap-3 mb-3">
-                                                        <Zap className="h-5 w-5 text-yellow-400 flex-shrink-0 mt-0.5 animate-pulse" />
-                                                        <div>
-                                                            <p className="text-sm font-bold text-yellow-400 mb-1">{t.weekendSpecial}</p>
-                                                            <p className="text-white font-semibold">FunderPro</p>
-                                                            <p className="text-sm text-slate-300">20% {t.off} <span className="text-emerald-400 font-mono">hgc</span></p>
-                                                        </div>
-                                                    </div>
-                                                    <a href="https://funderpro.cxclick.com/visit/?bta=35241&nci=5350" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:text-emerald-300 font-medium underline">{t.viewOffer}</a>
-                                                </div>
+                                                    );
+                                                })}
                                             </div>
 
                                             <div className="mt-6 pt-6 border-t border-white/10">
@@ -424,12 +323,12 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                 <div className="lg:col-span-2 order-last lg:order-first">
                                     <div className="grid gap-6">
                                         {filteredDeals.map((deal) => (
-                                            <div key={deal.id} className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-emerald-500/50 transition-all">
+                                            <div key={deal.slug} className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-emerald-500/50 transition-all">
                                                 <div className="flex items-center gap-4 mb-4">
                                                     <div className="w-12 h-12 rounded-xl bg-black overflow-hidden">
                                                         <img src={deal.logoUrl} alt={deal.name} className="w-full h-full object-cover" />
                                                     </div>
-                                                    <div>
+                                                    <div className="flex-1">
                                                         <h3 className="font-bold text-white text-lg">{deal.name}</h3>
                                                         {deal.verified && (
                                                             <div className="flex items-center gap-1 text-xs text-blue-400">
@@ -437,16 +336,19 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                                             </div>
                                                         )}
                                                     </div>
+                                                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-300 bg-white/5 border border-white/10 px-2 py-1 rounded-md">
+                                                        {deal.marketType}
+                                                    </span>
                                                 </div>
 
                                                 <div className="mb-4">
                                                     <div className="text-2xl font-bold text-emerald-400">{deal.discount}</div>
-                                                    <div className="text-sm text-slate-400">{deal.offer}</div>
+                                                    <div className="text-sm text-slate-400">{deal.profitSplit} profit split · {deal.challengeType}</div>
                                                 </div>
 
                                                 <div className="flex items-center gap-2 mb-4">
                                                     <code className="flex-1 bg-black/50 border border-dashed border-emerald-500/40 px-3 py-2 rounded-lg text-emerald-400 font-mono">
-                                                        {deal.coupon}
+                                                        {deal.hasCode ? deal.coupon : t.discountOnLink}
                                                     </code>
                                                 </div>
 
@@ -454,12 +356,12 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                                     onClick={() => handleCopyAndRedirect(deal)}
                                                     className="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition"
                                                 >
-                                                    {copiedId === deal.id ? (
+                                                    {copiedId === deal.slug ? (
                                                         <>
                                                             <Check className="h-5 w-5" />
                                                             {t.copied}
                                                         </>
-                                                    ) : deal.coupon !== 'No Code Used' ? (
+                                                    ) : deal.hasCode ? (
                                                         <>
                                                             <Copy className="h-5 w-5" />
                                                             {t.copyCoupon}

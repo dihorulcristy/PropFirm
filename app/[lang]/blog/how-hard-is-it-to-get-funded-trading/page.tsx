@@ -4,9 +4,52 @@ import RelatedArticles from '../../../components/RelatedArticles';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle, AlertCircle, TrendingUp, Clock, Target, Award } from 'lucide-react';
 import type { Locale } from '@/lib/i18n/config';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const slug = 'how-hard-is-it-to-get-funded-trading';
+    const currentPath = `/${lang}/blog/${slug}`;
+
+    const titles: Record<string, string> = {
+        en: 'How Hard Is It To Get Funded Trading? Success Rates & Tips | PropFirmHub',
+        ro: 'Cât de Greu Este să Fii Finanțat la Trading? Rate de Succes & Sfaturi | PropFirmHub',
+        es: '¿Qué tan difícil es conseguir financiación? Tasas de éxito y consejos | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Discover real prop firm pass rates (5-85%), the 5 biggest challenges traders face, and 7 proven strategies to pass evaluations. Data-backed guide for 2026.',
+        ro: 'Descoperă ratele reale de promovare prop firm (5-85%), cele 5 mari provocări și 7 strategii dovedite pentru a trece evaluările. Ghid bazat pe date pentru 2026.',
+        es: 'Descubre las tasas reales de aprobación de firmas prop (5-85%), los 5 mayores desafíos y 7 estrategias probadas para pasar evaluaciones. Guía 2026.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['prop firm pass rate', 'how hard to get funded', 'prop firm evaluation tips', 'funded trading success rate', 'prop firm challenge difficulty'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/blog/${slug}`,
+                'ro': `${baseUrl}/ro/blog/${slug}`,
+                'es': `${baseUrl}/es/blog/${slug}`,
+                'x-default': `${baseUrl}/en/blog/${slug}`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'article',
+            publishedTime: '2026-11-27',
+            authors: ['PropFirmHub Team'],
+        },
+    };
 }
 
 const translations = {

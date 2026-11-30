@@ -4,9 +4,52 @@ import RelatedArticles from '../../../components/RelatedArticles';
 import Link from 'next/link';
 import { ArrowLeft, FileText, DollarSign, Calculator, AlertTriangle, CheckCircle, Globe } from 'lucide-react';
 import type { Locale } from '@/lib/i18n/config';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const slug = 'taxes-2025';
+    const currentPath = `/${lang}/blog/${slug}`;
+
+    const titles: Record<string, string> = {
+        en: 'Prop Firm Taxes 2026: Complete Guide for Traders | PropFirmHub',
+        ro: 'Taxe Prop Firm 2026: Ghid Complet pentru Traderi | PropFirmHub',
+        es: 'Impuestos de Firmas Prop 2026: Guía Completa para Traders | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Complete guide to prop firm taxes in 2026. Learn about tax status, deductions, quarterly payments, and optimization strategies for prop firm traders.',
+        ro: 'Ghid complet despre taxele prop firm în 2026. Află despre statutul fiscal, deduceri, plăți trimestriale și strategii de optimizare fiscală pentru traderi.',
+        es: 'Guía completa de impuestos de firmas prop en 2026. Aprende sobre estatus fiscal, deducciones, pagos trimestrales y estrategias de optimización fiscal.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['prop firm taxes', 'prop trading taxes 2026', 'funded trader tax guide', 'self-employed trader taxes', 'prop firm deductions'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/blog/${slug}`,
+                'ro': `${baseUrl}/ro/blog/${slug}`,
+                'es': `${baseUrl}/es/blog/${slug}`,
+                'x-default': `${baseUrl}/en/blog/${slug}`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'article',
+            publishedTime: '2026-11-25',
+            authors: ['PropFirmHub Team'],
+        },
+    };
 }
 
 const translations = {

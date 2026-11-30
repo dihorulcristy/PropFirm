@@ -30,6 +30,13 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://propfirms-hub.com'),
   alternates: {
     canonical: '/',
+    languages: {
+      'en': 'https://propfirms-hub.com',
+      'ro': 'https://propfirms-hub.com/ro',
+      'es': 'https://propfirms-hub.com/es',
+      'it': 'https://propfirms-hub.com/it',
+      'x-default': 'https://propfirms-hub.com',
+    },
   },
   openGraph: {
     title: 'PropFirmHub - Compare Top Prop Trading Firms 2026',
@@ -64,9 +71,7 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'your-google-verification-code',
-  },
+
 };
 
 export default function RootLayout({

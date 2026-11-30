@@ -4,9 +4,52 @@ import RelatedArticles from '../../../components/RelatedArticles';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle, TrendingUp, DollarSign, Shield, Users, Target, Briefcase, AlertTriangle, Award } from 'lucide-react';
 import type { Locale } from '@/lib/i18n/config';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const slug = 'what-is-prop-firm-account';
+    const currentPath = `/${lang}/blog/${slug}`;
+
+    const titles: Record<string, string> = {
+        en: 'What Is a Prop Firm Account? Complete Guide 2026 | PropFirmHub',
+        ro: 'Ce Este un Cont la o Firmă Prop? Ghid Complet 2026 | PropFirmHub',
+        es: '¿Qué es una Cuenta de Firma Prop? Guía Completa 2026 | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Learn what a prop firm account is, how it works, types of accounts, benefits, risks, and how to choose the right firm. Complete guide with FAQs.',
+        ro: 'Află ce este un cont prop firm, cum funcționează, tipurile de conturi, beneficii, riscuri și cum să alegi firma potrivită. Ghid complet cu FAQ.',
+        es: 'Aprende qué es una cuenta de firma prop, cómo funciona, tipos de cuentas, beneficios, riesgos y cómo elegir la firma correcta. Guía completa con FAQ.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['prop firm account', 'what is prop firm', 'funded trading account', 'proprietary trading account', 'prop firm explained'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/blog/${slug}`,
+                'ro': `${baseUrl}/ro/blog/${slug}`,
+                'es': `${baseUrl}/es/blog/${slug}`,
+                'x-default': `${baseUrl}/en/blog/${slug}`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'article',
+            publishedTime: '2026-12-02',
+            authors: ['PropFirmHub Team'],
+        },
+    };
 }
 
 const translations = {

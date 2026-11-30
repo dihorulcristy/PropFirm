@@ -95,7 +95,7 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Minimum**: $100
 - **Frequency**: Bi-weekly
 - **Rating**: 4.8/5
-- **Discount**: 40% OFF + Free Account (code: NEWYEAR)
+- **Discount**: up to 62% OFF (code: BLACKFRIDAY62)
 - [Get Funded →](https://my.tradingcult.com//challenges?affiliateId=hgc)
 
 ---
@@ -129,7 +129,7 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Frequency**: Bi-weekly
 - **Rating**: 4.6/5
 - **Discount**: 50% OFF (code: T2ISFNWP)
-- [Get Funded →](https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian)
+- [Get Funded →](https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN)
 
 ---
 
@@ -465,7 +465,7 @@ Result: Income every week!
 
 ### Best Value + Speed:
 1. **FunderPro** - 1 day + 20% OFF
-2. **TradingCult** - 7 days + 40% OFF + Free Account
+2. **TradingCult** - 7 days + up to 62% OFF
 3. **The Concept Trading** - 2 days + 35% OFF
 
 ---

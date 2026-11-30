@@ -4,10 +4,57 @@ import RelatedArticles from '../../../components/RelatedArticles';
 import Link from 'next/link';
 import { ArrowLeft, DollarSign, Zap, Clock, AlertCircle, CheckCircle, TrendingUp, Award } from 'lucide-react';
 import type { Locale } from '@/lib/i18n/config';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
 }
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const slug = 'top-payouts';
+    const currentPath = `/${lang}/blog/${slug}`;
+
+    const titles: Record<string, string> = {
+        en: 'Top 30 Fastest Prop Firm Payouts in 2026 | PropFirmHub',
+        ro: 'Top 30 Cele Mai Rapide Plăți Prop Firm în 2026 | PropFirmHub',
+        es: 'Top 30 Pagos Más Rápidos de Firmas Prop en 2026 | PropFirmHub',
+        it: 'I 30 pagamenti delle prop firm più veloci nel 2026 | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Discover the top 30 fastest-paying prop firms in 2026. Compare payout processing times, withdrawal methods, fees, and rules based on real trader data.',
+        ro: 'Descoperă cele mai rapide 30 de firme prop în 2026. Compară timpii de procesare a plăților, metodele de retragere, taxele și regulile pe baza datelor reale.',
+        es: 'Descubre las 30 firmas prop que pagan más rápido en 2026. Compara tiempos de procesamiento, métodos de retiro, tarifas y reglas según datos reales.',
+        it: 'Scopri le 30 prop firm con i pagamenti più veloci nel 2026. Confronta tempi di elaborazione, metodi di prelievo, commissioni e regole.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['fastest prop firm payouts', 'prop firm payout speed 2026', 'prop firm withdrawal time', 'fundingpips payout', 'tradingcult payout'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/blog/${slug}`,
+                'ro': `${baseUrl}/ro/blog/${slug}`,
+                'es': `${baseUrl}/es/blog/${slug}`,
+                'it': `${baseUrl}/it/blog/${slug}`,
+                'x-default': `${baseUrl}/en/blog/${slug}`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'article',
+            publishedTime: '2026-11-25',
+            authors: ['PropFirmHub Team'],
+        },
+    };
+}
+
 
 const translations = {
     en: {

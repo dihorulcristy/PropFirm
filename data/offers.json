@@ -12,9 +12,9 @@
             "promoText": ""
         },
         "tradingcult": {
-            "discount": "40% OFF",
-            "coupon": "NEWYEAR",
-            "promoText": "40% OFF + Free Account"
+            "discount": "62% OFF",
+            "coupon": "BLACKFRIDAY62",
+            "promoText": "Black Friday: up to 62% OFF - BLACKFRIDAY62 (1-Step & 2-Step), BLACKFRIDAY55 (Instant)"
         },
         "fundingpips": {
             "discount": "5% OFF",
@@ -24,11 +24,6 @@
         "funderpro": {
             "discount": "20% OFF",
             "coupon": "hgc",
-            "promoText": ""
-        },
-        "yrmprop": {
-            "discount": "EXTRA 5% OFF",
-            "coupon": "HGC",
             "promoText": ""
         },
         "funderprofutures": {
@@ -42,19 +37,19 @@
             "promoText": "Your code offers 5% discount"
         },
         "fundedfuturesnetwork": {
-            "discount": "50% OFF",
-            "coupon": "T2ISFNWP",
-            "promoText": "Your code offers 50% discount"
+            "discount": "70% OFF (Nexus)",
+            "coupon": "NEXUS",
+            "promoText": "70% off Nexus Connect or 50% OFF + BOGO on MAX Accounts"
         },
         "instantfunding": {
-            "discount": "10% OFF",
-            "coupon": "AFF011I4E8CIH8",
-            "promoText": "Your code offers 10% discount"
+            "discount": "30% OFF (Pro & Lite)",
+            "coupon": "IF30",
+            "promoText": "30% OFF Pro & Lite with code IF30 (not valid on Evolve)"
         },
         "spiceprop": {
-            "discount": "30% OFF",
+            "discount": "Up to 40% OFF",
             "coupon": "",
-            "promoText": "Get 2 Free Resetsor 30% OFF With Promo Codes: 30RESET Code copied 30OFF Code copied See Details *App"
+            "promoText": "Black November: 30%, 35% & 40% OFF (Nov 30 only)"
         },
         "legacyfundedfutures": {
             "discount": "20% OFF",

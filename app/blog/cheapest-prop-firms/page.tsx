@@ -44,8 +44,8 @@ const cheapestFirms = [
         maxDD: '10%',
         platforms: 'MT5, cTrader',
         usaAccepted: true,
-        discount: '10% OFF',
-        coupon: 'AFF011I4E8CIH8',
+        discount: '30% OFF (Pro & Lite)',
+        coupon: 'IF30',
         link: 'https://instantfunding.com/?partner=419',
         highlight: 'USA accepted + multiple platforms',
     },
@@ -65,20 +65,6 @@ const cheapestFirms = [
     },
     {
         rank: 4,
-        name: 'YRM Prop',
-        price: 69,
-        accountSize: '50K',
-        profitSplit: '90%',
-        maxDD: '10%',
-        platforms: 'NinjaTrader, Rithmic',
-        usaAccepted: true,
-        discount: 'Extra 5% OFF',
-        coupon: 'HGC',
-        link: 'https://yrmprop.com/ref/dihorulcristy/',
-        highlight: '$69 for 50K account! Best value',
-    },
-    {
-        rank: 5,
         name: 'SpiceProp',
         price: 45,
         accountSize: '6K',
@@ -86,13 +72,13 @@ const cheapestFirms = [
         maxDD: '11%',
         platforms: 'MT5',
         usaAccepted: false,
-        discount: '10% OFF + 5% Split',
-        coupon: 'SANTANEXT',
+        discount: 'Up to 40% OFF (Black November)',
+        coupon: 'No Code',
         link: 'https://my.spiceprop.com/agent_pp.html?agent_pp=28203897',
         highlight: 'Higher 11% drawdown limit',
     },
     {
-        rank: 6,
+        rank: 5,
         name: 'FundedNext',
         price: 59,
         accountSize: '6K',
@@ -106,7 +92,7 @@ const cheapestFirms = [
         highlight: 'Earn 15% during challenge',
     },
     {
-        rank: 7,
+        rank: 6,
         name: 'TradingCult',
         price: 59,
         accountSize: '10K',
@@ -114,13 +100,13 @@ const cheapestFirms = [
         maxDD: '10%',
         platforms: 'MT4',
         usaAccepted: true,
-        discount: '40% OFF + Free Account',
-        coupon: 'NEWYEAR',
+        discount: 'Up to 62% OFF (Black Friday)',
+        coupon: 'BLACKFRIDAY62',
         link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
         highlight: 'USA accepted + 95% profit split',
     },
     {
-        rank: 8,
+        rank: 7,
         name: 'The Concept Trading',
         price: 65,
         accountSize: '5K',
@@ -134,7 +120,7 @@ const cheapestFirms = [
         highlight: 'Instant funding available',
     },
     {
-        rank: 11,
+        rank: 10,
         name: 'Dominion Funding',
         price: 62,
         accountSize: '7.5K',
@@ -148,7 +134,7 @@ const cheapestFirms = [
         highlight: '30% permanent discount',
     },
     {
-        rank: 13,
+        rank: 12,
         name: 'SpiceProp',
         price: 89,
         accountSize: '10K',
@@ -156,8 +142,8 @@ const cheapestFirms = [
         maxDD: '11%',
         platforms: 'MT5',
         usaAccepted: false,
-        discount: '10% OFF + 5% Split',
-        coupon: 'SANTANEXT',
+        discount: 'Up to 40% OFF (Black November)',
+        coupon: 'No Code',
         link: 'https://my.spiceprop.com/agent_pp.html?agent_pp=28203897',
         highlight: 'Higher 11% drawdown',
     },
@@ -352,10 +338,10 @@ export default function CheapestPropFirmsPage() {
                             <div className="text-center">
                                 <div className="text-4xl mb-2">🏆</div>
                                 <h3 className="text-lg font-bold text-white mb-1">Best Value</h3>
-                                <div className="text-amber-400 font-bold mb-1">YRM Prop - $45</div>
-                                <div className="text-xs text-slate-400 mb-2">50K account for just $45!</div>
+                                <div className="text-amber-400 font-bold mb-1">Funded Futures Network - $44</div>
+                                <div className="text-xs text-slate-400 mb-2">25K account for $44.40 with code NEXUS</div>
                                 <a
-                                    href="https://yrmprop.com/ref/dihorulcristy/"
+                                    href="https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-amber-600 px-4 py-2 text-sm font-bold text-white hover:bg-amber-500 transition"

@@ -31,30 +31,14 @@ const beginnerFirms = [
         maxDD: '10%',
         payoutDays: 7,
         usaAccepted: true,
-        discount: '40% OFF + Free Account',
-        coupon: 'NEWYEAR',
+        discount: 'Up to 62% OFF (Black Friday)',
+        coupon: 'BLACKFRIDAY62',
         link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
         bestFor: 'Complete beginners who want affordable pricing with high profit splits',
         pros: ['Up to 95% profit split', 'USA traders accepted', 'Instant funding option', 'No time limit'],
     },
     {
         rank: 2,
-        name: 'YRM Prop',
-        badge: '🥈 Cheapest Futures',
-        price: '$45',
-        accountSize: '50K',
-        profitSplit: '90%',
-        maxDD: '10%',
-        payoutDays: 14,
-        usaAccepted: true,
-        discount: 'Extra 5% OFF',
-        coupon: 'HGC',
-        link: 'https://yrmprop.com/ref/dihorulcristy/',
-        bestFor: 'Beginners interested in futures trading on a tight budget',
-        pros: ['Lowest prices in industry', '90% profit split', 'Weekly payouts', 'USA accepted'],
-    },
-    {
-        rank: 3,
         name: 'InstantFunding',
         badge: '🥉 Best Forex Entry',
         price: '$39',
@@ -63,14 +47,14 @@ const beginnerFirms = [
         maxDD: '10%',
         payoutDays: 14,
         usaAccepted: true,
-        discount: '35% OFF + 90% Split',
-        coupon: 'TRADER2026',
+        discount: '30% OFF (Pro & Lite)',
+        coupon: 'IF30',
         link: 'https://instantfunding.com/?partner=419',
         bestFor: 'Forex beginners looking for the cheapest entry point',
         pros: ['Cheapest starting price', 'USA accepted', 'Multiple platforms', 'No time limit'],
     },
     {
-        rank: 4,
+        rank: 3,
         name: 'FundingPips',
         badge: 'Best Rules',
         price: '$32',
@@ -86,7 +70,7 @@ const beginnerFirms = [
         pros: ['Up to 100% profit split', 'Weekly payouts', 'Modern platforms', 'No time limit'],
     },
     {
-        rank: 5,
+        rank: 4,
         name: 'The Concept Trading',
         badge: 'Instant Funding',
         price: '$65',
@@ -102,7 +86,7 @@ const beginnerFirms = [
         pros: ['Instant funding available', 'USA accepted', '2-day payouts', 'Static drawdown'],
     },
     {
-        rank: 6,
+        rank: 5,
         name: 'FTMO',
         badge: '⭐ Industry Leader',
         price: '$170',
@@ -118,7 +102,7 @@ const beginnerFirms = [
         pros: ['Most trusted firm', 'Multiple platforms', 'Up to 90% split', 'No time limit'],
     },
     {
-        rank: 7,
+        rank: 6,
         name: 'FundedNext',
         badge: 'Earn While Learning',
         price: '$59',
@@ -134,7 +118,7 @@ const beginnerFirms = [
         pros: ['Earn 15% during challenge', 'Same-day payouts', 'Up to 95% split', 'Weekly payouts'],
     },
     {
-        rank: 8,
+        rank: 7,
         name: 'Funded Futures Network',
         badge: 'USA Futures',
         price: '$149',
@@ -145,12 +129,12 @@ const beginnerFirms = [
         usaAccepted: true,
         discount: '50% OFF',
         coupon: 'T2ISFNWP',
-        link: 'https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian',
+        link: 'https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN',
         bestFor: 'USA traders wanting to start with futures',
         pros: ['50% discount', 'TradingView integration', 'USA accepted', 'Multiple platforms'],
     },
     {
-        rank: 9,
+        rank: 8,
         name: 'FunderPro',
         badge: 'Fastest Payouts',
         price: '$249',
@@ -387,15 +371,15 @@ export default function BestForBeginnersPage() {
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"
                                 >
-                                    40% OFF →
+                                    Up to 62% OFF →
                                 </a>
                             </div>
                             <div className="text-center">
                                 <div className="text-4xl mb-2">💰</div>
                                 <h3 className="text-lg font-bold text-white mb-1">Best Budget</h3>
-                                <div className="text-emerald-400 font-bold mb-2">YRM Prop</div>
+                                <div className="text-emerald-400 font-bold mb-2">Funded Futures Network</div>
                                 <a
-                                    href="https://yrmprop.com/ref/dihorulcristy/"
+                                    href="https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"

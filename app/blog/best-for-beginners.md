@@ -43,7 +43,7 @@ Before diving into our rankings, here's what beginners should look for:
 TradingCult offers the perfect combination of low prices, high profit splits, and beginner-friendly rules.
 
 **Why It's Great for Beginners:**
-- ✅ **40% OFF + Free Account** with code `NEWYEAR`
+- ✅ **Up to 62% OFF (Black Friday)** with code `BLACKFRIDAY62`
 - ✅ Up to 95% profit split
 - ✅ No time limit on challenges
 - ✅ USA traders accepted
@@ -59,42 +59,17 @@ TradingCult offers the perfect combination of low prices, high profit splits, an
 
 **Best For**: Complete beginners who want affordable pricing with potential for high profit splits.
 
-[👉 Get Started with TradingCult (40% OFF) →](https://my.tradingcult.com//challenges?affiliateId=hgc)
+[👉 Get Started with TradingCult (up to 62% OFF) →](https://my.tradingcult.com//challenges?affiliateId=hgc)
 
 ---
 
-### 🥈 2. YRM Prop - Cheapest Futures Option
-
-YRM Prop offers the **lowest prices in the industry** making it perfect for beginners who want to start futures trading without risking much capital.
-
-**Why It's Great for Beginners:**
-- ✅ Accounts starting at just **$59**
-- ✅ 90% profit split
-- ✅ USA traders accepted
-- ✅ Weekly payouts
-- ✅ Extra 5% OFF with code `HGC`
-
-| Feature | Details |
-|---------|---------|
-| Starting Price | $69 (50K account!) |
-| Max Drawdown | 10% |
-| Profit Split | 90% |
-| Platforms | NinjaTrader, Rithmic |
-| Payout Speed | 14 days |
-
-**Best For**: Beginners interested in futures trading on a tight budget.
-
-[👉 Get Started with YRM Prop (Extra 5% OFF with code HGC) →](https://yrmprop.com/ref/dihorulcristy/)
-
----
-
-### 🥉 3. InstantFunding - Best for Forex Beginners
+### 🥈 2. InstantFunding - Best for Forex Beginners
 
 InstantFunding offers low starting prices and accepts USA traders, making it accessible for most beginners.
 
 **Why It's Great for Beginners:**
 - ✅ Accounts starting at **$39**
-- ✅ 35% OFF + 90% profit split with code `TRADER2026`
+- ✅ 30% OFF Pro & Lite with code `IF30`
 - ✅ USA traders accepted
 - ✅ Multiple platforms (MT5, cTrader, Match-Trader)
 - ✅ No time limit
@@ -109,11 +84,11 @@ InstantFunding offers low starting prices and accepts USA traders, making it acc
 
 **Best For**: Forex beginners looking for the cheapest entry point.
 
-[👉 Get Started with InstantFunding (35% OFF) →](https://instantfunding.com/?partner=419)
+[👉 Get Started with InstantFunding (30% OFF) →](https://instantfunding.com/?partner=419)
 
 ---
 
-### 4. FundingPips - Best Rules for Beginners
+### 🥉 3. FundingPips - Best Rules for Beginners
 
 FundingPips stands out with up to **100% profit split** and some of the fairest rules in the industry.
 
@@ -138,7 +113,7 @@ FundingPips stands out with up to **100% profit split** and some of the fairest 
 
 ---
 
-### 5. The Concept Trading - Best Instant Funding
+### 4. The Concept Trading - Best Instant Funding
 
 The Concept Trading offers instant funding options, perfect for beginners who want to skip evaluations.
 
@@ -163,7 +138,7 @@ The Concept Trading offers instant funding options, perfect for beginners who wa
 
 ---
 
-### 6. FTMO - Best Reputation (Industry Leader)
+### 5. FTMO - Best Reputation (Industry Leader)
 
 FTMO is the gold standard of prop trading. While pricier, it offers unmatched reliability and reputation.
 
@@ -188,7 +163,7 @@ FTMO is the gold standard of prop trading. While pricier, it offers unmatched re
 
 ---
 
-### 7. FundedNext - Best for Learning Traders
+### 6. FundedNext - Best for Learning Traders
 
 FundedNext allows you to **earn 15% profit share during the challenge phase**, so you start earning while still learning!
 
@@ -213,7 +188,7 @@ FundedNext allows you to **earn 15% profit share during the challenge phase**, s
 
 ---
 
-### 8. Funded Futures Network - Best Futures for USA
+### 7. Funded Futures Network - Best Futures for USA
 
 For USA traders interested in futures, Funded Futures Network offers excellent value with **50% OFF**.
 
@@ -234,11 +209,11 @@ For USA traders interested in futures, Funded Futures Network offers excellent v
 
 **Best For**: USA traders wanting to start with futures.
 
-[👉 Get Started with FFN (50% OFF) →](https://www.fundedfuturesnetwork.com/?via=herghiligiu-cristian)
+[👉 Get Started with FFN (50% OFF) →](https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN)
 
 ---
 
-### 9. FunderPro - Best Fast Payouts
+### 8. FunderPro - Best Fast Payouts
 
 FunderPro offers **same-day payouts**, so you see your profits quickly. Great for motivation!
 
@@ -268,7 +243,6 @@ FunderPro offers **same-day payouts**, so you see your profits quickly. Great fo
 | Firm | Price (10K) | Profit Split | USA | Payout | Best For |
 |------|-------------|--------------|-----|--------|----------|
 | TradingCult | $59 | 95% | ✅ | 7 days | Overall best |
-| YRM Prop | $45 | 90% | ✅ | 14 days | Cheapest futures |
 | InstantFunding | $39 | 90% | ✅ | 14 days | Cheapest forex |
 | FundingPips | $32 | 100% | ❌ | 7 days | Best rules |
 | The Concept Trading | $65 | 90% | ✅ | 2 days | Instant funding |
@@ -307,10 +281,10 @@ Based on pass rates and rules, **TradingCult** and **FundingPips** are among the
 Yes! Many beginners pass on their first or second try. The key is proper risk management and patience.
 
 ### How much money do I need to start?
-You can start with as little as **$32-$45** with firms like FundingPips or YRM Prop.
+You can start with as little as **$32-$45** with firms like FundingPips or Funded Futures Network.
 
 ### Which prop firm is best for USA traders?
-For USA traders, **TradingCult**, **YRM Prop**, **The Concept Trading**, and **Funded Futures Network** are excellent options.
+For USA traders, **TradingCult**, **The Concept Trading**, and **Funded Futures Network** are excellent options.
 
 ### Should I start with forex or futures?
 Forex is generally easier for beginners to learn. Futures can be more volatile but offer different opportunities.
@@ -320,12 +294,12 @@ Forex is generally easier for beginners to learn. Futures can be more volatile b
 ## Summary: Our Top 3 Recommendations for Beginners
 
 ### 🏆 Best Overall: TradingCult
-**40% OFF + Free Account** with code `NEWYEAR`
+**Up to 62% OFF (Black Friday)** with code `BLACKFRIDAY62`
 [→ Start Trading](https://my.tradingcult.com//challenges?affiliateId=hgc)
 
-### 💰 Best Budget: YRM Prop
-**Accounts from $45** + Extra 5% OFF with code `HGC`
-[→ Start Trading](https://yrmprop.com/ref/dihorulcristy/)
+### 💰 Best Budget: Funded Futures Network
+**70% OFF** with code `NEXUS`
+[→ Start Trading](https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN)
 
 ### ⭐ Best Reputation: FTMO
 **20% OFF** - Industry's most trusted firm

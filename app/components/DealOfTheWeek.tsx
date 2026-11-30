@@ -28,7 +28,9 @@ const translations = {
         upTo95: "UP TO 95% PROFIT SPLIT",
         discount5: "5% DISCOUNT",
         challengeAccounts: "CHALLENGE ACCOUNTS",
-        nowJust: "now just"
+        nowJust: "now just",
+        ffnOff: "70% OFF Nexus Connect",
+        ffnBogo: "or 50% OFF + Buy 1 Get 1 FREE on MAX accounts"
     },
     ro: {
         forex: "FOREX",
@@ -51,7 +53,9 @@ const translations = {
         upTo95: "PÂNĂ LA 95% PROFIT SPLIT",
         discount5: "5% REDUCERE",
         challengeAccounts: "CONTURI CHALLENGE",
-        nowJust: "acum doar"
+        nowJust: "acum doar",
+        ffnOff: "70% REDUCERE Nexus Connect",
+        ffnBogo: "sau 50% REDUCERE + 1+1 GRATIS la conturile MAX"
     },
     es: {
         forex: "FOREX",
@@ -74,7 +78,9 @@ const translations = {
         upTo95: "HASTA 95% DIVISIÓN GANANCIAS",
         discount5: "5% DESCUENTO",
         challengeAccounts: "CUENTAS DESAFÍO",
-        nowJust: "ahora solo"
+        nowJust: "ahora solo",
+        ffnOff: "70% DTO Nexus Connect",
+        ffnBogo: "o 50% DTO + 2x1 en cuentas MAX"
     },
     it: {
         forex: "FOREX",
@@ -97,7 +103,9 @@ const translations = {
         upTo95: "FINO AL 95% PROFIT SPLIT",
         discount5: "5% DI SCONTO",
         challengeAccounts: "CONTI CHALLENGE",
-        nowJust: "ora solo"
+        nowJust: "ora solo",
+        ffnOff: "70% DI SCONTO Nexus Connect",
+        ffnBogo: "o 50% DI SCONTO + 1+1 GRATIS sui conti MAX"
     }
 };
 
@@ -211,7 +219,7 @@ export default function DealOfTheWeek({ lang = 'en' }: DealOfTheWeekProps) {
                         </div>
                     </motion.div>
 
-                    {/* FUTURES DEAL - YRM Prop */}
+                    {/* FUTURES DEAL - Funded Futures Network */}
                     <motion.div
                         className="group relative overflow-hidden rounded-xl sm:rounded-2xl border border-orange-500/20 bg-gradient-to-br from-orange-950/90 via-slate-900/90 to-red-950/90 backdrop-blur-sm shadow-lg hover:shadow-orange-500/20 transition-all duration-300"
                         initial={{ opacity: 0, y: 20 }}
@@ -250,29 +258,32 @@ export default function DealOfTheWeek({ lang = 'en' }: DealOfTheWeekProps) {
                             <div className="mb-3 sm:mb-4">
                                 <div className="flex items-center gap-2 sm:gap-3 mb-1.5 sm:mb-2">
                                     <Image
-                                        src="/yrm-prop.png"
-                                        alt="YRM Prop"
+                                        src="/logos/funded-futures-network.png"
+                                        alt="Funded Futures Network Logo"
                                         width={40}
                                         height={40}
                                         className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg object-contain bg-white/10 p-1"
                                     />
                                     <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-white italic leading-none drop-shadow-lg">
-                                        YRM <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">PROP</span>
+                                        Funded Futures <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">Network</span>
                                     </h3>
                                 </div>
                                 <div className="space-y-1">
                                     <p className="text-white text-lg sm:text-xl font-black leading-tight">
-                                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">$50K Challenge</span> {t.nowJust} $69
+                                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">{t.ffnOff}</span>
+                                    </p>
+                                    <p className="text-slate-300 text-xs sm:text-sm font-semibold leading-snug">
+                                        {t.ffnBogo}
                                     </p>
                                     <p className="text-slate-200 text-xs sm:text-sm leading-relaxed mt-2">
-                                        {t.useCode} <span className="inline-flex items-center font-mono text-white bg-gradient-to-r from-orange-600 to-red-600 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold shadow-md">HGC</span> for EXTRA 5% OFF
+                                        {t.useCode} <span className="inline-flex items-center font-mono text-white bg-gradient-to-r from-orange-600 to-red-600 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold shadow-md">NEXUS</span>
                                     </p>
                                 </div>
                             </div>
 
                             {/* CTA Button */}
                             <motion.a
-                                href={`/api/analytics/track?dest=${encodeURIComponent('https://yrmprop.com/ref/dihorulcristy/')}&firm=${encodeURIComponent('YRM Prop')}`}
+                                href={`/api/analytics/track?dest=${encodeURIComponent('https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN')}&firm=${encodeURIComponent('Funded Futures Network')}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="block w-full bg-gradient-to-r from-orange-600 via-red-500 to-orange-500 hover:from-orange-500 hover:via-red-400 hover:to-orange-400 text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-2.5 rounded-lg sm:rounded-xl shadow-lg hover:shadow-orange-500/50 text-center transition-all duration-300"

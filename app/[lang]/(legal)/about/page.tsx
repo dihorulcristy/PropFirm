@@ -4,10 +4,54 @@ import Link from 'next/link';
 import Script from 'next/script';
 import type { Locale } from '@/lib/i18n/config';
 import { Shield, Target, Eye, Users, BarChart3, Award, CheckCircle } from 'lucide-react';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
 }
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const currentPath = `/${lang}/about`;
+
+    const titles: Record<string, string> = {
+        en: 'About Us | PropFirmHub',
+        ro: 'Despre Noi | PropFirmHub',
+        es: 'Sobre Nosotros | PropFirmHub',
+        it: 'Chi Siamo | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Learn more about PropFirmHub. Our mission is to provide unbiased, data-driven comparisons of the top proprietary trading firms worldwide.',
+        ro: 'Află mai multe despre PropFirmHub. Misiunea noastră este de a oferi comparații imparțiale și bazate pe date ale celor mai bune firme de prop trading.',
+        es: 'Saber más sobre PropFirmHub. Nuestra misión es proporcionar comparaciones imparciales basadas en datos de las principales firmas de trading propietario.',
+        it: 'Scopri di più su PropFirmHub. La nostra missione è fornire confronti imparziali e basati sui dati delle migliori società di trading proprietario.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['about propfirmhub', 'prop firm reviews team', 'prop trading experts', 'independent prop firm comparisons'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/about`,
+                'ro': `${baseUrl}/ro/about`,
+                'es': `${baseUrl}/es/about`,
+                'it': `${baseUrl}/it/about`,
+                'x-default': `${baseUrl}/en/about`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'website',
+        },
+    };
+}
+
 
 const translations = {
     en: {

@@ -1,10 +1,54 @@
 import Header from '../../../components/Header';
 import Footer from '../../../components/Footer';
 import type { Locale } from '@/lib/i18n/config';
+import type { Metadata } from 'next';
 
 interface PageProps {
     params: Promise<{ lang: Locale }>;
 }
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { lang } = await params;
+    const baseUrl = 'https://propfirms-hub.com';
+    const currentPath = `/${lang}/affiliate-disclosure`;
+
+    const titles: Record<string, string> = {
+        en: 'Affiliate Disclosure | PropFirmHub',
+        ro: 'Divulgare Afiliere | PropFirmHub',
+        es: 'Divulgación de Afiliados | PropFirmHub',
+        it: 'Divulgazione Affiliazione | PropFirmHub',
+    };
+
+    const descriptions: Record<string, string> = {
+        en: 'Read the affiliate marketing disclosure for PropFirmHub. Learn how we earn commissions on recommended services while maintaining unbiased reviews.',
+        ro: 'Citește declarația de divulgare a afilierii pentru PropFirmHub. Află cum câștigăm comisioane pentru serviciile recomandate menținând în același timp recenzii imparțiale.',
+        es: 'Lee la declaración de divulgación de afiliados de PropFirmHub. Conoce cómo ganamos comisiones por servicios recomendados manteniendo reseñas imparciales.',
+        it: 'Leggi l\'informativa sull\'affiliazione di PropFirmHub. Scopri come guadagniamo commissioni sui servizi consigliati mantenendo recensioni imparziali.',
+    };
+
+    return {
+        title: titles[lang] || titles.en,
+        description: descriptions[lang] || descriptions.en,
+        keywords: ['affiliate disclosure', 'advertising disclosure', 'propfirmhub commission', 'partner disclosure'],
+        alternates: {
+            canonical: `${baseUrl}${currentPath}`,
+            languages: {
+                'en': `${baseUrl}/en/affiliate-disclosure`,
+                'ro': `${baseUrl}/ro/affiliate-disclosure`,
+                'es': `${baseUrl}/es/affiliate-disclosure`,
+                'it': `${baseUrl}/it/affiliate-disclosure`,
+                'x-default': `${baseUrl}/en/affiliate-disclosure`,
+            },
+        },
+        openGraph: {
+            title: titles[lang] || titles.en,
+            description: descriptions[lang] || descriptions.en,
+            url: `${baseUrl}${currentPath}`,
+            type: 'website',
+        },
+    };
+}
+
 
 const translations = {
     en: {

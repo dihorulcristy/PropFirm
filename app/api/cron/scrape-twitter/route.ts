@@ -23,7 +23,6 @@ const TRACKED_ACCOUNTS = [
 
     // Futures Firms
     { id: 'PLACEHOLDER_FUNDERPRO_FUTURES', handle: 'FunderProFutures', name: 'FunderPro Futures' },
-    { id: 'PLACEHOLDER_YRM', handle: 'yrmprop', name: 'YRM Prop' },
     { id: 'PLACEHOLDER_FFN', handle: 'FundedFuturesNet', name: 'Funded Futures Network' },
 ];
 
