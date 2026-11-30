@@ -13,8 +13,8 @@
         },
         "tradingcult": {
             "discount": "62% OFF",
-            "coupon": "BLACKFRIDAY62",
-            "promoText": "Black Friday: up to 62% OFF - BLACKFRIDAY62 (1-Step & 2-Step), BLACKFRIDAY55 (Instant)"
+            "coupon": "AFF370DC",
+            "promoText": "Black Friday: up to 62% OFF with code AFF370DC"
         },
         "fundingpips": {
             "discount": "5% OFF",
@@ -45,11 +45,6 @@
             "discount": "30% OFF (Pro & Lite)",
             "coupon": "IF30",
             "promoText": "30% OFF Pro & Lite with code IF30 (not valid on Evolve)"
-        },
-        "spiceprop": {
-            "discount": "Up to 40% OFF",
-            "coupon": "",
-            "promoText": "Black November: 30%, 35% & 40% OFF (Nov 30 only)"
         },
         "legacyfundedfutures": {
             "discount": "20% OFF",

@@ -95,8 +95,8 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Minimum**: $100
 - **Frequency**: Bi-weekly
 - **Rating**: 4.8/5
-- **Discount**: up to 62% OFF (code: BLACKFRIDAY62)
-- [Get Funded →](https://my.tradingcult.com//challenges?affiliateId=hgc)
+- **Discount**: up to 62% OFF (code: AFF370DC)
+- [Get Funded →](https://pro.tradingcult.com?ref=AFF370DC)
 
 ---
 

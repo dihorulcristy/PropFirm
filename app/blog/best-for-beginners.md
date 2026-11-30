@@ -43,7 +43,7 @@ Before diving into our rankings, here's what beginners should look for:
 TradingCult offers the perfect combination of low prices, high profit splits, and beginner-friendly rules.
 
 **Why It's Great for Beginners:**
-- ✅ **Up to 62% OFF (Black Friday)** with code `BLACKFRIDAY62`
+- ✅ **Up to 62% OFF (Black Friday)** with code `AFF370DC`
 - ✅ Up to 95% profit split
 - ✅ No time limit on challenges
 - ✅ USA traders accepted
@@ -59,7 +59,7 @@ TradingCult offers the perfect combination of low prices, high profit splits, an
 
 **Best For**: Complete beginners who want affordable pricing with potential for high profit splits.
 
-[👉 Get Started with TradingCult (up to 62% OFF) →](https://my.tradingcult.com//challenges?affiliateId=hgc)
+[👉 Get Started with TradingCult (up to 62% OFF) →](https://pro.tradingcult.com?ref=AFF370DC)
 
 ---
 
@@ -294,8 +294,8 @@ Forex is generally easier for beginners to learn. Futures can be more volatile b
 ## Summary: Our Top 3 Recommendations for Beginners
 
 ### 🏆 Best Overall: TradingCult
-**Up to 62% OFF (Black Friday)** with code `BLACKFRIDAY62`
-[→ Start Trading](https://my.tradingcult.com//challenges?affiliateId=hgc)
+**Up to 62% OFF (Black Friday)** with code `AFF370DC`
+[→ Start Trading](https://pro.tradingcult.com?ref=AFF370DC)
 
 ### 💰 Best Budget: Funded Futures Network
 **70% OFF** with code `NEXUS`

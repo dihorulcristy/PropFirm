@@ -151,7 +151,7 @@ interface DealFirm {
     hasCode: boolean;
     profitSplit: string;
     challengeType: string;
-    marketType: 'forex' | 'futures';
+    marketType: 'forex' | 'futures' | 'perpetuals';
     link: string;
     verified: boolean;
 }
@@ -160,24 +160,24 @@ interface DealFirm {
 const DEAL_ORDER = [
     'funded-futures-network',
     'ftmo',
+    'funded-trader-markets',
+    'myfundedperps',
+    'funded-trader-markets-perps',
+    'vest-markets',
     'nexgen-protrader-funding',
-    'fundedelite',
     'tradingcult',
     'the-concept-trading',
-    'spiceprop',
-    'qtfunded',
     'fundingpips',
     'funderpro',
     'fundednext',
     'instantfunding',
     'funderpro-futures',
     'dominion-funding',
-    'dnafunded',
     'legacy-funded-futures',
 ];
 
 // Firms highlighted in the "Flash Sales" sidebar
-const FLASH_SALE_SLUGS = ['funded-futures-network', 'nexgen-protrader-funding', 'the-concept-trading', 'fundedelite', 'ftmo'];
+const FLASH_SALE_SLUGS = ['funded-futures-network', 'nexgen-protrader-funding', 'the-concept-trading', 'ftmo'];
 const FLASH_SALE_STYLES = [
     { box: 'from-yellow-900/60 to-yellow-950/60 border-yellow-500/30', text: 'text-yellow-400' },
     { box: 'from-orange-900/60 to-orange-950/60 border-orange-500/30', text: 'text-orange-400' },

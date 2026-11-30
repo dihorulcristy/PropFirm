@@ -32,8 +32,8 @@ const beginnerFirms = [
         payoutDays: 7,
         usaAccepted: true,
         discount: 'Up to 62% OFF (Black Friday)',
-        coupon: 'BLACKFRIDAY62',
-        link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
+        coupon: 'AFF370DC',
+        link: 'https://pro.tradingcult.com?ref=AFF370DC',
         bestFor: 'Complete beginners who want affordable pricing with high profit splits',
         pros: ['Up to 95% profit split', 'USA traders accepted', 'Instant funding option', 'No time limit'],
     },
@@ -366,7 +366,7 @@ export default function BestForBeginnersPage() {
                                 <h3 className="text-lg font-bold text-white mb-1">Best Overall</h3>
                                 <div className="text-emerald-400 font-bold mb-2">TradingCult</div>
                                 <a
-                                    href="https://my.tradingcult.com//challenges?affiliateId=hgc"
+                                    href="https://pro.tradingcult.com?ref=AFF370DC"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"

@@ -41,7 +41,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const landingPages = [
         { path: '/dominion-funding', lastMod: '2026-02-18', priority: 0.7 },
         { path: '/funderprofutures', lastMod: OFFERS_UPDATED, priority: 0.8 },
-        { path: '/dnafunded', lastMod: OFFERS_UPDATED, priority: 0.8 },
     ]
 
     // Legal Pages - exist under /[lang]/(legal)/

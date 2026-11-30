@@ -24,6 +24,7 @@ const translations = {
         allMarkets: "All Markets",
         forex: "Forex",
         futures: "Futures",
+        perpetuals: "Perpetuals",
         all: "All",
         allSizes: "All Sizes",
         platform: "Platform",
@@ -94,6 +95,7 @@ const translations = {
         allMarkets: "Toate Piețele",
         forex: "Forex",
         futures: "Futures",
+        perpetuals: "Perpetuals",
         all: "Toate",
         allSizes: "Toate Dimensiunile",
         platform: "Platformă",
@@ -164,6 +166,7 @@ const translations = {
         allMarkets: "Todos los Mercados",
         forex: "Forex",
         futures: "Futuros",
+        perpetuals: "Perpetuos",
         all: "Todo",
         allSizes: "Todos los Tamaños",
         platform: "Plataforma",
@@ -234,6 +237,7 @@ const translations = {
         allMarkets: "Tutti i Mercati",
         forex: "Forex",
         futures: "Futures",
+        perpetuals: "Perpetui",
         all: "Tutti",
         allSizes: "Tutte le Dimensioni",
         platform: "Piattaforma",
@@ -317,7 +321,7 @@ interface Firm {
     capital: number;
     platform: string[];
     challengeType: '2-Step' | '1-Step' | 'Instant';
-    marketType: 'forex' | 'futures';
+    marketType: 'forex' | 'futures' | 'perpetuals';
     instantFunding: boolean;
     hftAllowed: boolean;
     balanceBasedDD: boolean;
@@ -379,10 +383,10 @@ const allFirms: Firm[] = [
         rules: { maxDD: '10%', profit: 'Up to 95%' },
         price: '$499',
         oldPrice: '$499',
-        coupon: 'BLACKFRIDAY62',
+        coupon: 'AFF370DC',
         offer: 'Up to 62% OFF (Black Friday)',
         action: 'Get Funded',
-        link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
+        link: 'https://pro.tradingcult.com?ref=AFF370DC',
         logoUrl: '/logos/tradingcult.png',
         capital: 100000,
         platform: ['MT4'],
@@ -641,41 +645,6 @@ const allFirms: Firm[] = [
             250000: { price: '$197.40', oldPrice: '$658' },
         }
     },
-    {
-        id: 21,
-        name: 'FundedElite',
-        rating: 4.8,
-        verified: true,
-        rules: { maxDD: '14%', profit: '80%' },
-        price: '$16.8',
-        oldPrice: '$24',
-        coupon: 'No Code (Auto-Applied)',
-        offer: '30% OFF',
-        action: 'Get Funded',
-        link: 'https://app.fundedelite.com?aff=AFF1115772',
-        logoUrl: '/logos/fundedelite.png',
-        capital: 100000,
-        platform: ['MT5', 'Match-Trader'],
-        challengeType: '1-Step',
-        marketType: 'forex',
-        instantFunding: true,
-        hftAllowed: false,
-        balanceBasedDD: true,
-        newsTrading: true,
-        cryptoPayout: true,
-        usaAccepted: false,
-        noTimeLimit: true,
-        weeklyPayouts: false,
-        payoutDays: 21,
-        capitalPricing: {
-            5000: { price: '$16.8', oldPrice: '$24' },
-            10000: { price: '$27.3', oldPrice: '$39' },
-            25000: { price: '$76.3', oldPrice: '$109' },
-            50000: { price: '$160.3', oldPrice: '$229' },
-            100000: { price: '$258.3', oldPrice: '$369' },
-            200000: { price: '$510.3', oldPrice: '$729' },
-        }
-    },
 
     {
         id: 18,
@@ -784,111 +753,6 @@ const allFirms: Firm[] = [
     },
 
     {
-        id: 22,
-        name: 'DnaFunded',
-        rating: 4.6,
-        verified: true,
-        rules: { maxDD: '10%', profit: '10% / 5%' },
-        price: '$49',
-        oldPrice: '$49',
-        coupon: 'DNAFUNDED15',
-        offer: '15% OFF (All)',
-        action: 'Get Funded',
-        link: 'https://partners.dnafunded.com/click?campaign_id=1&ref_id=259',
-        logoUrl: '/logos/dnafunded.png',
-        capital: 5000,
-        platform: ['TradeLocker'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        instantFunding: false,
-        hftAllowed: false,
-        balanceBasedDD: true,
-        newsTrading: true,
-        cryptoPayout: true,
-        usaAccepted: false,
-        noTimeLimit: true,
-        weeklyPayouts: false,
-        payoutDays: 14,
-        capitalPricing: {
-            5000: { price: '$49', oldPrice: '$49' },
-            10000: { price: '$99', oldPrice: '$99' },
-            25000: { price: '$189', oldPrice: '$189' },
-            50000: { price: '$349', oldPrice: '$349' },
-            100000: { price: '$619', oldPrice: '$619' },
-            200000: { price: '$1049', oldPrice: '$1049' },
-        }
-    },
-    {
-        id: 23,
-        name: 'SpiceProp',
-        rating: 4.8,
-        verified: true,
-        rules: { maxDD: '11%', profit: '80-85%' },
-        price: '€479',
-        oldPrice: '€479',
-        coupon: 'No Code',
-        offer: 'Up to 40% OFF (Black November)',
-        action: 'Get Funded',
-        link: 'https://my.spiceprop.com/agent_pp.html?agent_pp=28203897',
-        logoUrl: '/logos/spiceprop.png',
-        capital: 100000,
-        platform: ['MT5'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        instantFunding: false,
-        hftAllowed: false,
-        balanceBasedDD: true,
-        newsTrading: true,
-        cryptoPayout: true,
-        usaAccepted: false,
-        noTimeLimit: true,
-        weeklyPayouts: true,
-        payoutDays: 14,
-        capitalPricing: {
-            6000: { price: '€45', oldPrice: '€45' },
-            10000: { price: '€99', oldPrice: '€99' },
-            25000: { price: '€159', oldPrice: '€159' },
-            50000: { price: '€295', oldPrice: '€295' },
-            100000: { price: '€479', oldPrice: '€479' },
-            150000: { price: '€689', oldPrice: '€689' },
-            300000: { price: '€1499', oldPrice: '€1499' },
-        }
-    },
-    {
-        id: 24,
-        name: 'QTFunded',
-        rating: 4.7,
-        verified: true,
-        rules: { maxDD: '10%', profit: '80%' },
-        price: '$499',
-        oldPrice: '$499',
-        coupon: 'QTINSTANT40',
-        offer: '40% OFF + FREE Account',
-        action: 'Get Funded',
-        link: 'https://qtfunded.quanttekel.com/ref/5570/',
-        logoUrl: '/logos/qtfunded.png',
-        capital: 100000,
-        platform: ['MT4', 'MT5'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        instantFunding: false,
-        hftAllowed: false,
-        balanceBasedDD: true,
-        newsTrading: true,
-        cryptoPayout: true,
-        usaAccepted: true,
-        noTimeLimit: true,
-        weeklyPayouts: false,
-        payoutDays: 14,
-        capitalPricing: {
-            10000: { price: '$99', oldPrice: '$99' },
-            25000: { price: '$199', oldPrice: '$199' },
-            50000: { price: '$299', oldPrice: '$299' },
-            100000: { price: '$499', oldPrice: '$499' },
-            200000: { price: '$999', oldPrice: '$999' },
-        }
-    },
-    {
         id: 25,
         name: 'Nexgen ProTrader Funding',
         rating: 4.7,
@@ -953,6 +817,140 @@ const allFirms: Firm[] = [
             100000: { price: '$149/mo', oldPrice: '$149/mo' },
             150000: { price: '$179/mo', oldPrice: '$179/mo' },
         }
+    },
+    {
+        id: 22,
+        name: 'Vest Markets',
+        rating: 4.5,
+        verified: true,
+        rules: { maxDD: '4%', profit: '95%' },
+        price: '$380',
+        oldPrice: '$400',
+        coupon: 'R2PROPFIRMSHUB',
+        offer: '5% OFF',
+        action: 'Get Funded',
+        link: 'https://next.vestmarkets.com/r/r2propfirmshub',
+        logoUrl: '/logos/vest-markets.png',
+        capital: 10000,
+        platform: ['Vest Web Terminal'],
+        challengeType: 'Instant',
+        marketType: 'perpetuals',
+        instantFunding: true,
+        hftAllowed: false,
+        balanceBasedDD: true,
+        newsTrading: true,
+        cryptoPayout: true,
+        usaAccepted: false,
+        noTimeLimit: true,
+        weeklyPayouts: true,
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$190', oldPrice: '$200' },
+            10000: { price: '$380', oldPrice: '$400' },
+            25000: { price: '$950', oldPrice: '$1,000' },
+            50000: { price: '$1,900', oldPrice: '$2,000' },
+        }
+    },
+    {
+        id: 23,
+        name: 'MyFundedPerps',
+        rating: 4.6,
+        verified: true,
+        rules: { maxDD: '5% Static', profit: '80-95%' },
+        price: '$57',
+        oldPrice: '$95',
+        coupon: 'HGC',
+        offer: '40% OFF',
+        action: 'Get Funded',
+        link: 'https://myfundedperpetuals.com/@HGC',
+        logoUrl: '/logos/myfundedperps.png',
+        capital: 10000,
+        platform: ['MFP Web Terminal'],
+        challengeType: '1-Step',
+        marketType: 'perpetuals',
+        instantFunding: true,
+        hftAllowed: false,
+        balanceBasedDD: true,
+        newsTrading: true,
+        cryptoPayout: false,
+        usaAccepted: false,
+        noTimeLimit: true,
+        weeklyPayouts: true,
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$29', oldPrice: '$49' },
+            10000: { price: '$57', oldPrice: '$95' },
+            25000: { price: '$149', oldPrice: '$249' },
+            50000: { price: '$297', oldPrice: '$495' },
+        }
+    },
+    {
+        id: 24,
+        name: 'Funded Trader Markets',
+        rating: 4.6,
+        verified: true,
+        rules: { maxDD: '6%', profit: '90%' },
+        price: '$249',
+        oldPrice: '$622',
+        coupon: 'No Code',
+        offer: 'Up to 75% OFF',
+        action: 'Get Funded',
+        link: 'https://fundedtradermarkets.com/ref/dihorulcristy',
+        logoUrl: '/logos/funded-trader-markets.svg',
+        capital: 100000,
+        platform: ['MT5', 'cTrader', 'TradeLocker', 'Match-Trader'],
+        challengeType: '1-Step',
+        marketType: 'forex',
+        instantFunding: true,
+        hftAllowed: false,
+        balanceBasedDD: true,
+        newsTrading: true,
+        cryptoPayout: true,
+        usaAccepted: false,
+        noTimeLimit: true,
+        weeklyPayouts: true,
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$20', oldPrice: '$80' },
+            10000: { price: '$29', oldPrice: '$116' },
+            25000: { price: '$59', oldPrice: '$236' },
+            50000: { price: '$99', oldPrice: '$480' },
+            100000: { price: '$249', oldPrice: '$622' },
+            200000: { price: '$439', oldPrice: '$1,096' },
+            300000: { price: '$649', oldPrice: '$1,622' },
+        }
+    },
+    {
+        id: 25,
+        name: 'FTM Perps',
+        rating: 4.7,
+        verified: true,
+        rules: { maxDD: '5% Static', profit: '80-90%' },
+        price: '$79',
+        oldPrice: '$158',
+        coupon: 'No Code',
+        offer: '50% OFF',
+        action: 'Get Funded',
+        link: 'https://fundedtradermarkets.com/ref/dihorulcristy',
+        logoUrl: '/logos/funded-trader-markets.svg',
+        capital: 10000,
+        platform: ['FTM Terminal'],
+        challengeType: '1-Step',
+        marketType: 'perpetuals',
+        instantFunding: false,
+        hftAllowed: false,
+        balanceBasedDD: true,
+        newsTrading: true,
+        cryptoPayout: true,
+        usaAccepted: false,
+        noTimeLimit: true,
+        weeklyPayouts: true,
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$39', oldPrice: '$78' },
+            10000: { price: '$79', oldPrice: '$158' },
+            20000: { price: '$149', oldPrice: '$298' },
+        }
     }
 ];
 
@@ -970,7 +968,7 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
     const [selectedCapital, setSelectedCapital] = useState<number | 'all'>(100000);
     const [selectedPlatform, setSelectedPlatform] = useState<string>('all');
     const [selectedChallengeType, setSelectedChallengeType] = useState<string>('all');
-    const [selectedMarketType, setSelectedMarketType] = useState<'all' | 'forex' | 'futures'>('all');
+    const [selectedMarketType, setSelectedMarketType] = useState<'all' | 'forex' | 'futures' | 'perpetuals'>('all');
 
     // Level 1: Quick Pills
     const [quickFilters, setQuickFilters] = useState({
@@ -1154,11 +1152,11 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
 
                 {/* Mobile Filter Bar - Row 1: Market Type */}
                 <div className="md:hidden w-full mb-3">
-                    <div className="flex justify-center gap-2 px-4">
+                    <div className="flex justify-center gap-2 px-2">
                         <button
                             onClick={() => setSelectedMarketType('all')}
                             className={clsx(
-                                "flex-1 text-sm py-2.5 px-4 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
+                                "flex-1 text-sm py-2.5 px-3 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
                                 selectedMarketType === 'all'
                                     ? "bg-emerald-500/10 border-emerald-500/50 text-emerald-400"
                                     : "bg-slate-900/80 border-white/10 text-slate-200"
@@ -1169,7 +1167,7 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
                         <button
                             onClick={() => setSelectedMarketType('forex')}
                             className={clsx(
-                                "flex-1 text-sm py-2.5 px-4 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
+                                "flex-1 text-sm py-2.5 px-3 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
                                 selectedMarketType === 'forex'
                                     ? "bg-emerald-500/10 border-emerald-500/50 text-emerald-400"
                                     : "bg-slate-900/80 border-white/10 text-slate-200"
@@ -1180,13 +1178,24 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
                         <button
                             onClick={() => setSelectedMarketType('futures')}
                             className={clsx(
-                                "flex-1 text-sm py-2.5 px-4 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
+                                "flex-1 text-sm py-2.5 px-3 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
                                 selectedMarketType === 'futures'
                                     ? "bg-emerald-500/10 border-emerald-500/50 text-emerald-400"
                                     : "bg-slate-900/80 border-white/10 text-slate-200"
                             )}
                         >
                             📈 {t.futures}
+                        </button>
+                        <button
+                            onClick={() => { setSelectedMarketType('perpetuals'); setSelectedCapital('all'); }}
+                            className={clsx(
+                                "flex-1 text-sm py-2.5 px-3 rounded-full border transition-all duration-300 backdrop-blur-md shadow-lg shadow-black/20 font-medium outline-none",
+                                selectedMarketType === 'perpetuals'
+                                    ? "bg-emerald-500/10 border-emerald-500/50 text-emerald-400"
+                                    : "bg-slate-900/80 border-white/10 text-slate-200"
+                            )}
+                        >
+                            ♾️ Perps
                         </button>
                     </div>
                 </div>
@@ -1368,6 +1377,17 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
                                 )}
                             >
                                 📈 {t.futures}
+                            </button>
+                            <button
+                                onClick={() => { setSelectedMarketType('perpetuals'); setSelectedCapital('all'); }}
+                                className={clsx(
+                                    "px-6 py-3 rounded-xl border text-sm font-bold transition-all flex items-center gap-2",
+                                    selectedMarketType === 'perpetuals'
+                                        ? "border-emerald-500 bg-emerald-500/10 text-emerald-400 shadow-lg shadow-emerald-500/20"
+                                        : "border-white/10 bg-black/40 text-slate-300 hover:border-white/30 hover:text-white"
+                                )}
+                            >
+                                ♾️ {t.perpetuals}
                             </button>
                         </div>
                     </div>

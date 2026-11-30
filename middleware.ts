@@ -13,7 +13,6 @@ const publicPaths = [
     '/admin',
     // English-only landing pages (no /[lang] version exists)
     '/dominion-funding',
-    '/dnafunded',
     '/funderprofutures',
 ];
 

@@ -22,9 +22,6 @@ const FIRMS_TO_SCRAPE = [
     { slug: 'tradingcult', name: 'TradingCult', url: 'https://tradingcult.com' },
     { slug: 'funderpro', name: 'FunderPro', url: 'https://funderpro.com' },
     { slug: 'theconcepttrading', name: 'The Concept Trading', url: 'https://theconcepttrading.com' },
-    { slug: 'dnafunded', name: 'DnaFunded', url: 'https://dnafunded.com/promotions/' },
-    { slug: 'spiceprop', name: 'SpiceProp', url: 'https://spiceprop.com' },
-    { slug: 'qtfunded', name: 'QTFunded', url: 'https://qtfunded.com' },
     { slug: 'e8funding', name: 'E8 Funding', url: 'https://e8funding.com' },
 ];
 

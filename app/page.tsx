@@ -10,6 +10,7 @@ import ComparisonTable from './components/ComparisonTable';
 import FAQ from './components/FAQ';
 import DealOfTheWeek from './components/DealOfTheWeek';
 import BlogSection from './components/BlogSection';
+import PerpetualsSection from './components/PerpetualsSection';
 import TelegramAnnouncement from './components/TelegramAnnouncement';
 import Script from 'next/script';
 
@@ -152,6 +153,9 @@ export default function Home() {
         <DealOfTheWeek lang="en" />
         <div id="comparison">
           <ComparisonTable lang="en" />
+        </div>
+        <div id="perpetuals">
+          <PerpetualsSection lang="en" />
         </div>
         <div id="faq">
           <FAQ lang="en" />

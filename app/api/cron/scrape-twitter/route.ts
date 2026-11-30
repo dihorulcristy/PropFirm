@@ -18,8 +18,6 @@ const TRACKED_ACCOUNTS = [
     { id: 'PLACEHOLDER_DOMINION', handle: 'DominionFunding', name: 'Dominion Funding' },
     { id: 'PLACEHOLDER_CONCEPT', handle: 'TheConceptTrade', name: 'The Concept Trading' },
     { id: 'PLACEHOLDER_INSTANTFUNDING', handle: 'InstantFunding', name: 'InstantFunding' },
-    { id: 'PLACEHOLDER_DNAFUNDED', handle: 'dnafunded', name: 'DnaFunded' },
-    { id: 'PLACEHOLDER_SPICEPROP', handle: 'SpiceProp_', name: 'SpiceProp' },
 
     // Futures Firms
     { id: 'PLACEHOLDER_FUNDERPRO_FUTURES', handle: 'FunderProFutures', name: 'FunderPro Futures' },

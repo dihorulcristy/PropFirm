@@ -32,8 +32,8 @@ const usaFirms = [
         maxDD: '10%',
         payoutDays: 7,
         discount: 'Up to 62% OFF (Black Friday)',
-        coupon: 'BLACKFRIDAY62',
-        link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
+        coupon: 'AFF370DC',
+        link: 'https://pro.tradingcult.com?ref=AFF370DC',
         platforms: 'MT4',
         pros: ['Up to 95% profit split', 'Instant funding option', 'No time limit', 'Competitive pricing'],
         whyUSA: 'One of the few forex prop firms fully accepting US traders with high profit splits.',
@@ -376,7 +376,7 @@ export default function BestPropFirmsUSAPage() {
                                 <div className="text-blue-400 font-bold mb-1">TradingCult</div>
                                 <div className="text-xs text-slate-400 mb-2">Up to 95% split + 62% OFF</div>
                                 <a
-                                    href="https://my.tradingcult.com//challenges?affiliateId=hgc"
+                                    href="https://pro.tradingcult.com?ref=AFF370DC"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-bold text-white hover:bg-blue-500 transition"

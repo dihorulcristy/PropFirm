@@ -10,10 +10,6 @@ const translations = {
     en: {
         forex: "FOREX",
         futures: "FUTURES",
-        freeReset: "FREE RESET",
-        exclusive: "SpiceProp Exclusive",
-        freeResetOn1stStep: "FREE RESET ON 1ST STEP",
-        extraBonus: "+ 10% OFF & EXTRA 5% PROFIT SPLIT",
         useCode: "Use code",
         getStarted: "Get Started",
         hugeSavings: "HUGE SAVINGS",
@@ -35,10 +31,6 @@ const translations = {
     ro: {
         forex: "FOREX",
         futures: "FUTURES",
-        freeReset: "RESETARE GRATUITĂ",
-        exclusive: "Exclusiv SpiceProp",
-        freeResetOn1stStep: "RESETARE GRATUITĂ LA PASUL 1",
-        extraBonus: "+ 10% REDUCERE & 5% PROFIT EXTRA",
         useCode: "Folosește codul",
         getStarted: "Începe Acum",
         hugeSavings: "REDUCERI MARI",
@@ -60,10 +52,6 @@ const translations = {
     es: {
         forex: "FOREX",
         futures: "FUTUROS",
-        freeReset: "REINICIO GRATIS",
-        exclusive: "Exclusivo SpiceProp",
-        freeResetOn1stStep: "REINICIO GRATIS EN EL PASO 1",
-        extraBonus: "+ 10% DTO & 5% DIVISION DE GANANCIAS EXTRA",
         useCode: "Usa el código",
         getStarted: "Empieza Ahora",
         hugeSavings: "AHORROS MASIVOS",
@@ -85,10 +73,6 @@ const translations = {
     it: {
         forex: "FOREX",
         futures: "FUTURES",
-        freeReset: "RESET GRATUITO",
-        exclusive: "Esclusiva SpiceProp",
-        freeResetOn1stStep: "RESET GRATUITO AL 1° STEP",
-        extraBonus: "+ 10% SCONTO & 5% PROFIT SPLIT EXTRA",
         useCode: "Usa il codice",
         getStarted: "Inizia Ora",
         hugeSavings: "GRANDI RISPARMI",

@@ -13,6 +13,17 @@ const nextConfig: NextConfig = {
         destination: 'https://profirmshub.com/:path*',
         permanent: true,
       },
+      // Removed firms -> coupons page (keeps any SEO value / old links working)
+      {
+        source: '/dnafunded',
+        destination: '/en/coupons',
+        permanent: true,
+      },
+      {
+        source: '/:lang(en|ro|es|it)/prop-firm/:slug(dnafunded|spiceprop|qtfunded|fundedelite)',
+        destination: '/:lang/coupons',
+        permanent: true,
+      },
       // Redirect /blog to /en/blog
       {
         source: '/blog',

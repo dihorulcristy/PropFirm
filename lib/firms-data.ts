@@ -17,7 +17,7 @@ export interface PropFirm {
     logoUrl: string;
     platforms: string[];
     challengeType: '2-Step' | '1-Step' | 'Instant';
-    marketType: 'forex' | 'futures';
+    marketType: 'forex' | 'futures' | 'perpetuals';
     features: {
         instantFunding: boolean;
         hftAllowed: boolean;
@@ -110,9 +110,9 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: 'Up to 95%',
         price: '$499',
         oldPrice: '$499',
-        coupon: 'BLACKFRIDAY62',
+        coupon: 'AFF370DC',
         offer: 'Up to 62% OFF (Black Friday)',
-        link: 'https://my.tradingcult.com//challenges?affiliateId=hgc',
+        link: 'https://pro.tradingcult.com?ref=AFF370DC',
         logoUrl: '/logos/tradingcult.png',
         platforms: ['MT4'],
         challengeType: '2-Step',
@@ -551,159 +551,6 @@ export const allPropFirms: PropFirm[] = [
         }
     },
     {
-        id: 16,
-        slug: 'dnafunded',
-        name: 'DnaFunded',
-        rating: 4.6,
-        verified: true,
-        maxDD: '10%',
-        profitSplit: '80%',
-        price: '$49',
-        oldPrice: '$49',
-        coupon: 'DNAFUNDED15',
-        offer: '15% OFF',
-        link: 'https://partners.dnafunded.com/click?campaign_id=1&ref_id=259',
-        logoUrl: '/logos/dnafunded.png',
-        platforms: ['TradeLocker'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        features: {
-            instantFunding: false,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: true,
-            usaAccepted: false,
-            noTimeLimit: true,
-            weeklyPayouts: false,
-        },
-        payoutDays: 14,
-        capitalPricing: {
-            5000: { price: '$49', oldPrice: '$49' },
-            10000: { price: '$99', oldPrice: '$99' },
-            25000: { price: '$189', oldPrice: '$189' },
-            50000: { price: '$349', oldPrice: '$349' },
-            100000: { price: '$619', oldPrice: '$619' },
-            200000: { price: '$1049', oldPrice: '$1049' },
-        },
-        description: {
-            en: 'DnaFunded offers affordable entry points with TradeLocker platform. Good for traders on a budget.',
-            ro: 'DnaFunded oferă puncte de intrare accesibile cu platforma TradeLocker. Bun pentru traderii cu buget limitat.',
-            es: 'DnaFunded ofrece puntos de entrada asequibles con la plataforma TradeLocker. Bueno para traders con presupuesto limitado.'
-        },
-        pros: {
-            en: ['Affordable pricing', '15% discount available', 'No time limit', 'TradeLocker platform', 'Crypto payouts'],
-            ro: ['Prețuri accesibile', '15% reducere disponibilă', 'Fără limită de timp', 'Platforma TradeLocker', 'Plăți crypto'],
-            es: ['Precios asequibles', '15% descuento disponible', 'Sin límite de tiempo', 'Plataforma TradeLocker', 'Pagos crypto']
-        },
-        cons: {
-            en: ['Not available in USA', 'Single platform only', 'Only 80% profit split'],
-            ro: ['Nu este disponibil în SUA', 'O singură platformă', 'Doar 80% împărțire profit'],
-            es: ['No disponible en EE.UU.', 'Solo una plataforma', 'Solo 80% división de ganancias']
-        }
-    },
-    {
-        id: 17,
-        slug: 'spiceprop',
-        name: 'SpiceProp',
-        rating: 4.8,
-        verified: true,
-        maxDD: '11%',
-        profitSplit: '80-85%',
-        price: '€479',
-        oldPrice: '€479',
-        coupon: 'No Code',
-        offer: 'Up to 40% OFF (Black November)',
-        link: 'https://my.spiceprop.com/agent_pp.html?agent_pp=28203897',
-        logoUrl: '/logos/spiceprop.png',
-        platforms: ['MT5'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        features: {
-            instantFunding: false,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: true,
-            usaAccepted: false,
-            noTimeLimit: true,
-            weeklyPayouts: true,
-        },
-        payoutDays: 14,
-        capitalPricing: {
-            6000: { price: '€45', oldPrice: '€45' },
-            10000: { price: '€99', oldPrice: '€99' },
-            25000: { price: '€159', oldPrice: '€159' },
-            50000: { price: '€295', oldPrice: '€295' },
-            100000: { price: '€479', oldPrice: '€479' },
-            150000: { price: '€689', oldPrice: '€689' },
-            300000: { price: '€1499', oldPrice: '€1499' },
-        },
-        description: {
-            en: 'SpiceProp offers higher 11% drawdown limit and weekly payouts with competitive Euro-based pricing.',
-            ro: 'SpiceProp oferă o limită de drawdown mai mare de 11% și plăți săptămânale cu prețuri competitive în Euro.',
-            es: 'SpiceProp ofrece un límite de drawdown más alto del 11% y pagos semanales con precios competitivos en Euro.'
-        },
-        pros: {
-            en: ['Higher 11% drawdown', 'Weekly payouts', 'Euro pricing', 'Extra profit split bonus', 'Up to €300k accounts'],
-            ro: ['Drawdown mai mare de 11%', 'Plăți săptămânale', 'Prețuri în Euro', 'Bonus profit split extra', 'Conturi până la €300k'],
-            es: ['Drawdown más alto del 11%', 'Pagos semanales', 'Precios en Euro', 'Bono extra de profit split', 'Cuentas hasta €300k']
-        },
-        cons: {
-            en: ['Not available in USA', 'MT5 only', 'Only 80-85% profit split'],
-            ro: ['Nu este disponibil în SUA', 'Doar MT5', 'Doar 80-85% împărțire profit'],
-            es: ['No disponible en EE.UU.', 'Solo MT5', 'Solo 80-85% división de ganancias']
-        }
-    },
-    {
-        id: 18,
-        slug: 'qtfunded',
-        name: 'QTFunded',
-        rating: 4.7,
-        verified: true,
-        maxDD: '10%',
-        profitSplit: '80%',
-        price: '$499',
-        oldPrice: '$499',
-        coupon: 'QTINSTANT40',
-        offer: '40% OFF + FREE Account',
-        link: 'https://qtfunded.quanttekel.com/ref/5570/',
-        logoUrl: '/logos/qtfunded.png',
-        platforms: ['MT4', 'MT5'],
-        challengeType: '2-Step',
-        marketType: 'forex',
-        features: {
-            instantFunding: false,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: true,
-            usaAccepted: true,
-            noTimeLimit: true,
-            weeklyPayouts: false,
-        },
-        payoutDays: 14,
-        capitalPricing: {
-            10000: { price: '$99', oldPrice: '$99' },
-            25000: { price: '$199', oldPrice: '$199' },
-            50000: { price: '$299', oldPrice: '$299' },
-            100000: { price: '$499', oldPrice: '$499' },
-            200000: { price: '$999', oldPrice: '$999' },
-        },
-        description: {
-            en: 'QTFunded offers a massive 40% discount for January plus a FREE QT Instant account of equal size. They accept USA traders and offer MT4/MT5 platforms, including the new QT Ultra evaluation.',
-            ro: 'QTFunded oferă o reducere masivă de 40% pentru ianuarie plus un cont QT Instant GRATUIT de aceeași dimensiune. Acceptă traderi din SUA și oferă platformele MT4/MT5, inclusiv noua evaluare QT Ultra.',
-            es: 'QTFunded ofrece un descuento masivo del 40% para enero más una cuenta QT Instant GRATUITA del mismo tamaño. Aceptan traders de EE.UU. y ofrecen plataformas MT4/MT5, incluida la nueva evaluación QT Ultra.'
-        },
-        pros: {
-            en: ['40% discount + FREE Account', '15% OFF new QT Ultra', 'USA traders accepted', 'MT4/MT5 platforms', 'No time limit'],
-            ro: ['40% reducere + Cont GRATUIT', '15% reducere la noul QT Ultra', 'Traderi din SUA acceptați', 'Platforme MT4/MT5', 'Fără limită de timp'],
-            es: ['40% descuento + Cuenta GRATIS', '15% OFF en el nuevo QT Ultra', 'Traders de EE.UU. aceptados', 'Plataformas MT4/MT5', 'Sin límite de tiempo']
-        },
-        cons: {
-            en: ['Only 80% profit split', '14-day payout cycle', 'No weekly payouts'],
-            ro: ['Doar 80% împărțire profit', 'Ciclu de plată de 14 zile', 'Fără plăți săptămânale'],
-            es: ['Solo 80% división de ganancias', 'Ciclo de pago de 14 días', 'Sin pagos semanales']
-        }
-    },
-    {
         id: 19,
         slug: 'nexgen-protrader-funding',
         name: 'Nexgen ProTrader Funding',
@@ -754,57 +601,6 @@ export const allPropFirms: PropFirm[] = [
         }
     },
     {
-        id: 20,
-        slug: 'fundedelite',
-        name: 'FundedElite',
-        rating: 4.8,
-        verified: true,
-        maxDD: '14%',
-        profitSplit: '80%',
-        price: '$16.8',
-        oldPrice: '$24',
-        coupon: 'No Code (Auto-Applied)',
-        offer: '30% OFF',
-        link: 'https://app.fundedelite.com?aff=AFF1115772',
-        logoUrl: '/logos/fundedelite.png',
-        platforms: ['MT5', 'Match-Trader'],
-        challengeType: '1-Step',
-        marketType: 'forex',
-        features: {
-            instantFunding: true,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: true,
-            usaAccepted: false,
-            noTimeLimit: true,
-            weeklyPayouts: false,
-        },
-        payoutDays: 21,
-        capitalPricing: {
-            5000: { price: '$16.8', oldPrice: '$24' },
-            10000: { price: '$27.3', oldPrice: '$39' },
-            25000: { price: '$76.3', oldPrice: '$109' },
-            50000: { price: '$160.3', oldPrice: '$229' },
-            100000: { price: '$258.3', oldPrice: '$369' },
-            200000: { price: '$510.3', oldPrice: '$729' },
-        },
-        description: {
-            en: 'FundedElite offers flexible funding up to $400K with up to 80% profit splits for their Lite 1-Step accounts. Features include 14% max drawdown, no time limits, and news trading allowed.',
-            ro: 'FundedElite oferă finanțare flexibilă de până la $400K cu împărțire a profitului de până la 80% pentru conturile Lite 1-Step. Caracteristicile includ drawdown maxim de 14%, fără limite de timp și tranzacționare la știri permisă.',
-            es: 'FundedElite ofrece financiación flexible de hasta $400K con una división de beneficios de hasta el 80% para sus cuentas Lite 1-Step. Las características incluyen un drawdown máximo del 14%, sin límites de tiempo y comercio de noticias permitido.'
-        },
-        pros: {
-            en: ['High 14% max drawdown', '30% discount auto-applied', 'Instant funding available', 'No time limits', 'News trading allowed'],
-            ro: ['Drawdown maxim mare de 14%', '30% reducere aplicată automat', 'Finanțare instantă disponibilă', 'Fără limite de timp', 'Tranzacționarea la știri permisă'],
-            es: ['Alto drawdown máximo del 14%', '30% de descuento aplicado automáticamente', 'Financiación instantánea disponible', 'Sin límites de tiempo', 'Permitido operar con noticias']
-        },
-        cons: {
-            en: ['First payout after 21 days', 'Newer in the market', 'Profit split drops to 70% on Instant accounts'],
-            ro: ['Primul payout după 21 de zile', 'Mai nou pe piață', 'Profit split scade la 70% pe conturile Instant'],
-            es: ['Primer pago después de 21 días', 'Más nuevo en el mercado', 'La división de beneficios cae al 70% en cuentas Instant']
-        }
-    },
-    {
         id: 21,
         slug: 'legacy-funded-futures',
         name: 'Legacy Funded Futures',
@@ -850,6 +646,205 @@ export const allPropFirms: PropFirm[] = [
             en: ['Futures only', 'Newer firm (fewer reviews)', 'Subscription-based pricing', '60-day max evaluation duration'],
             ro: ['Doar futures', 'Firmă mai nouă (mai puține recenzii)', 'Prețuri bazate pe abonament', 'Durată maximă de evaluare de 60 de zile'],
             es: ['Solo futuros', 'Firma más nueva (menos reseñas)', 'Precios basados en suscripción', 'Duración máxima de evaluación de 60 días']
+        }
+    },
+    {
+        id: 22,
+        slug: 'vest-markets',
+        name: 'Vest Markets',
+        rating: 4.5,
+        verified: true,
+        maxDD: '4% (no daily limit)',
+        profitSplit: 'Up to 95%',
+        price: '$380',
+        oldPrice: '$400',
+        coupon: 'R2PROPFIRMSHUB',
+        offer: '5% OFF',
+        link: 'https://next.vestmarkets.com/r/r2propfirmshub',
+        logoUrl: '/logos/vest-markets.png',
+        platforms: ['Vest Web Terminal'],
+        challengeType: 'Instant',
+        marketType: 'perpetuals',
+        features: {
+            instantFunding: true,
+            hftAllowed: false,
+            newsTrading: true,
+            cryptoPayout: true,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            500: { price: '$9.50', oldPrice: '$10' },
+            5000: { price: '$190', oldPrice: '$200' },
+            10000: { price: '$380', oldPrice: '$400' },
+            25000: { price: '$950', oldPrice: '$1,000' },
+            50000: { price: '$1,900', oldPrice: '$2,000' },
+        },
+        description: {
+            en: 'Vest Markets is a perpetuals prop firm from Vest Labs (backed by Coinbase, Jane Street and Portal Ventures) offering instant funded accounts from $500 up to $50,000 with no evaluation. Trade crypto, stock and commodity perpetuals 24/7 with up to 100x leverage, no daily loss limit and up to 95% profit split. Profits are settled instantly in USDC directly to your wallet. Accounts are simulated. Use code R2PROPFIRMSHUB for 5% OFF.',
+            ro: 'Vest Markets este o firmă prop pentru perpetuals de la Vest Labs (susținută de Coinbase, Jane Street și Portal Ventures) care oferă conturi finanțate instant de la $500 până la $50.000, fără evaluare. Tranzacționezi perpetuals pe crypto, acțiuni și mărfuri 24/7, cu levier de până la 100x, fără limită de pierdere zilnică și până la 95% împărțire profit. Profiturile sunt plătite instant în USDC direct în wallet. Conturile sunt simulate. Folosește codul R2PROPFIRMSHUB pentru 5% reducere.',
+            es: 'Vest Markets es una firma prop de perpetuos de Vest Labs (respaldada por Coinbase, Jane Street y Portal Ventures) que ofrece cuentas financiadas al instante desde $500 hasta $50,000 sin evaluación. Opera perpetuos de cripto, acciones y materias primas 24/7 con apalancamiento de hasta 100x, sin límite de pérdida diaria y hasta 95% de división de ganancias. Las ganancias se liquidan al instante en USDC directamente en tu wallet. Las cuentas son simuladas. Usa el código R2PROPFIRMSHUB para un 5% de descuento.'
+        },
+        pros: {
+            en: ['Instant funding - no evaluation', 'Up to 95% profit split', 'Instant USDC payouts to your wallet', 'No daily loss limit', 'Up to 100x leverage', 'Crypto, stocks & commodities 24/7', '5% OFF with code R2PROPFIRMSHUB'],
+            ro: ['Finanțare instant - fără evaluare', 'Până la 95% împărțire profit', 'Plăți instant în USDC în wallet', 'Fără limită de pierdere zilnică', 'Levier de până la 100x', 'Crypto, acțiuni și mărfuri 24/7', '5% reducere cu codul R2PROPFIRMSHUB'],
+            es: ['Financiación instantánea - sin evaluación', 'Hasta 95% de división de ganancias', 'Pagos instantáneos en USDC a tu wallet', 'Sin límite de pérdida diaria', 'Apalancamiento de hasta 100x', 'Cripto, acciones y materias primas 24/7', '5% de descuento con el código R2PROPFIRMSHUB']
+        },
+        cons: {
+            en: ['Max account size $50K', 'Fee equals the max drawdown amount', 'Simulated accounts (no live capital)', '1-Step evaluation not launched yet'],
+            ro: ['Cont maxim de $50K', 'Taxa este egală cu drawdown-ul maxim', 'Conturi simulate (fără capital real)', 'Evaluarea 1-Step nu este lansată încă'],
+            es: ['Tamaño máximo de cuenta $50K', 'La tarifa es igual al drawdown máximo', 'Cuentas simuladas (sin capital real)', 'Evaluación 1-Step aún no lanzada']
+        }
+    },
+    {
+        id: 23,
+        slug: 'myfundedperps',
+        name: 'MyFundedPerps',
+        rating: 4.6,
+        verified: true,
+        maxDD: '3-6% Static',
+        profitSplit: '80-95%',
+        price: '$57',
+        oldPrice: '$95',
+        coupon: 'HGC',
+        offer: '40% OFF',
+        link: 'https://myfundedperpetuals.com/@HGC',
+        logoUrl: '/logos/myfundedperps.png',
+        platforms: ['MFP Web Terminal', 'API / MCP'],
+        challengeType: '1-Step',
+        marketType: 'perpetuals',
+        features: {
+            instantFunding: true,
+            hftAllowed: false,
+            newsTrading: true,
+            cryptoPayout: false,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$29', oldPrice: '$49' },
+            10000: { price: '$57', oldPrice: '$95' },
+            25000: { price: '$149', oldPrice: '$249' },
+            50000: { price: '$297', oldPrice: '$495' },
+        },
+        description: {
+            en: 'MyFundedPerps is a perpetual-futures prop firm built by the team behind My Funded Futures. Choose a 1-Step evaluation (Select, Signature or Elite) or a Direct funded account, and trade crypto, stock, commodity, index and forex perpetuals on a web terminal with prices from Hyperliquid and Binance. Static drawdown, no minimum trading days, no time limit, no consistency rule and up to 90% profit split (95% on Direct). Use code HGC for 40% OFF.',
+            ro: 'MyFundedPerps este o firmă prop pentru perpetual futures construită de echipa din spatele My Funded Futures. Alegi o evaluare 1-Step (Select, Signature sau Elite) sau un cont Direct finanțat și tranzacționezi perpetuals pe crypto, acțiuni, mărfuri, indici și forex într-un terminal web cu prețuri de la Hyperliquid și Binance. Drawdown static, fără zile minime, fără limită de timp, fără regulă de consistență și până la 90% împărțire profit (95% pe Direct). Folosește codul HGC pentru 40% reducere.',
+            es: 'MyFundedPerps es una firma prop de futuros perpetuos creada por el equipo de My Funded Futures. Elige una evaluación 1-Step (Select, Signature o Elite) o una cuenta Direct financiada y opera perpetuos de cripto, acciones, materias primas, índices y forex en una terminal web con precios de Hyperliquid y Binance. Drawdown estático, sin días mínimos, sin límite de tiempo, sin regla de consistencia y hasta 90% de división de ganancias (95% en Direct). Usa el código HGC para un 40% de descuento.'
+        },
+        pros: {
+            en: ['40% OFF with code HGC', 'Built by the My Funded Futures team', 'Static drawdown (does not trail)', 'No consistency rule', 'No minimum days or time limit', 'Elite: withdraw anytime', 'Up to 95% split on Direct accounts', 'API / MCP access for algo traders'],
+            ro: ['40% reducere cu codul HGC', 'Construită de echipa My Funded Futures', 'Drawdown static (nu urmărește profitul)', 'Fără regulă de consistență', 'Fără zile minime sau limită de timp', 'Elite: retragi oricând', 'Până la 95% split pe conturile Direct', 'Acces API / MCP pentru algo traderi'],
+            es: ['40% de descuento con el código HGC', 'Creada por el equipo de My Funded Futures', 'Drawdown estático (no sigue las ganancias)', 'Sin regla de consistencia', 'Sin días mínimos ni límite de tiempo', 'Elite: retira cuando quieras', 'Hasta 95% en cuentas Direct', 'Acceso API / MCP para traders algorítmicos']
+        },
+        cons: {
+            en: ['Simulated trading (real payouts)', '80% default split (90% is a paid add-on)', 'Trading fees + hourly swaps', 'Funded accounts must trade every 7 days'],
+            ro: ['Tranzacționare simulată (plăți reale)', 'Split implicit 80% (90% este add-on plătit)', 'Comisioane + swap orar', 'Conturile finanțate trebuie tranzacționate la 7 zile'],
+            es: ['Trading simulado (pagos reales)', 'División por defecto 80% (90% es un extra de pago)', 'Comisiones + swaps por hora', 'Las cuentas financiadas deben operar cada 7 días']
+        }
+    },
+    {
+        id: 24,
+        slug: 'funded-trader-markets',
+        name: 'Funded Trader Markets',
+        rating: 4.6,
+        verified: true,
+        maxDD: '6%',
+        profitSplit: 'Up to 90%',
+        price: '$249',
+        oldPrice: '$622',
+        coupon: 'No Code (Auto-Applied)',
+        offer: 'Up to 75% OFF (Black Friday)',
+        link: 'https://fundedtradermarkets.com/ref/dihorulcristy',
+        logoUrl: '/logos/funded-trader-markets.svg',
+        platforms: ['MT5', 'cTrader', 'TradeLocker', 'Match-Trader'],
+        challengeType: '1-Step',
+        marketType: 'forex',
+        features: {
+            instantFunding: true,
+            hftAllowed: false,
+            newsTrading: true,
+            cryptoPayout: true,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$20', oldPrice: '$80' },
+            10000: { price: '$29', oldPrice: '$116' },
+            25000: { price: '$59', oldPrice: '$236' },
+            50000: { price: '$99', oldPrice: '$480' },
+            100000: { price: '$249', oldPrice: '$622' },
+            200000: { price: '$439', oldPrice: '$1,096' },
+            300000: { price: '$649', oldPrice: '$1,622' },
+        },
+        description: {
+            en: 'Funded Trader Markets (FTM) is a forex prop firm offering 1-Step (Nitro), 2-Step (Plus) and Instant funding programs from $5K up to $300K. Trade forex, commodities, indices and crypto on MT5, cTrader, TradeLocker or Match-Trader with up to 1:100 leverage, swap-free accounts, news trading allowed and no time limits. Payouts are on-demand, paid in crypto or via Rise, with up to 90% profit split. Black Friday: up to 75% OFF, applied automatically at checkout.',
+            ro: 'Funded Trader Markets (FTM) este o firmă prop de forex cu programe 1-Step (Nitro), 2-Step (Plus) și Instant, de la $5K până la $300K. Tranzacționezi forex, mărfuri, indici și crypto pe MT5, cTrader, TradeLocker sau Match-Trader, cu levier de până la 1:100, conturi swap-free, știri permise și fără limită de timp. Plățile sunt la cerere, în crypto sau prin Rise, cu până la 90% împărțire profit. Black Friday: până la 75% reducere, aplicată automat la checkout.',
+            es: 'Funded Trader Markets (FTM) es una firma prop de forex con programas 1-Step (Nitro), 2-Step (Plus) e Instant desde $5K hasta $300K. Opera forex, materias primas, índices y cripto en MT5, cTrader, TradeLocker o Match-Trader con apalancamiento de hasta 1:100, cuentas swap-free, trading de noticias permitido y sin límite de tiempo. Pagos bajo demanda en cripto o vía Rise, con hasta 90% de división de ganancias. Black Friday: hasta 75% de descuento, aplicado automáticamente al pagar.'
+        },
+        pros: {
+            en: ['Up to 75% OFF (Black Friday, auto-applied)', '1-Step from $20 ($5K)', 'On-demand payouts (crypto or Rise)', 'Up to 90% profit split', 'News trading allowed', 'No time limits, swap-free', 'MT5, cTrader, TradeLocker & Match-Trader'],
+            ro: ['Până la 75% reducere (Black Friday, automat)', '1-Step de la $20 ($5K)', 'Plăți la cerere (crypto sau Rise)', 'Până la 90% împărțire profit', 'Tranzacționare pe știri permisă', 'Fără limită de timp, swap-free', 'MT5, cTrader, TradeLocker și Match-Trader'],
+            es: ['Hasta 75% de descuento (Black Friday, automático)', '1-Step desde $20 ($5K)', 'Pagos bajo demanda (cripto o Rise)', 'Hasta 90% de división de ganancias', 'Trading de noticias permitido', 'Sin límite de tiempo, swap-free', 'MT5, cTrader, TradeLocker y Match-Trader']
+        },
+        cons: {
+            en: ['Trailing 6% max drawdown on 1-Step Nitro', 'Consistency rule on 1-Step Nitro', 'Split drops to 80% after first $10K profit (Nitro)', 'MT5 & cTrader not available to US residents'],
+            ro: ['Drawdown maxim 6% trailing pe 1-Step Nitro', 'Regulă de consistență pe 1-Step Nitro', 'Split-ul scade la 80% după primii $10K profit (Nitro)', 'MT5 și cTrader nu sunt disponibile rezidenților SUA'],
+            es: ['Drawdown máximo 6% trailing en 1-Step Nitro', 'Regla de consistencia en 1-Step Nitro', 'La división baja a 80% tras los primeros $10K (Nitro)', 'MT5 y cTrader no disponibles para residentes de EE.UU.']
+        }
+    },
+    {
+        id: 25,
+        slug: 'funded-trader-markets-perps',
+        name: 'FTM Perps',
+        rating: 4.7,
+        verified: true,
+        maxDD: '5% Static',
+        profitSplit: '80-90%',
+        price: '$79',
+        oldPrice: '$158',
+        coupon: 'No Code (Auto-Applied)',
+        offer: '50% OFF',
+        link: 'https://fundedtradermarkets.com/ref/dihorulcristy',
+        logoUrl: '/logos/funded-trader-markets.svg',
+        platforms: ['FTM Terminal'],
+        challengeType: '1-Step',
+        marketType: 'perpetuals',
+        features: {
+            instantFunding: false,
+            hftAllowed: false,
+            newsTrading: true,
+            cryptoPayout: true,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$39', oldPrice: '$78' },
+            10000: { price: '$79', oldPrice: '$158' },
+            20000: { price: '$149', oldPrice: '$298' },
+        },
+        description: {
+            en: 'FTM Perps (FTM ∞) is the perpetuals program from Funded Trader Markets. One-step evaluations from $5K to $20K let you trade 293 crypto, stock, commodity, index and FX perps 24/7 on FTM Terminal, with prices from Hyperliquid, Binance, Bybit and OKX. 10% profit target, 3% daily loss, 5% static max loss, no time limit, no consistency rule, news trading allowed and daily payouts with a split rising from 80% to 90%. 50% OFF the Infinity Plus challenge, applied automatically.',
+            ro: 'FTM Perps (FTM ∞) este programul de perpetuals de la Funded Trader Markets. Evaluări într-un singur pas de la $5K la $20K, cu 293 de perps pe crypto, acțiuni, mărfuri, indici și FX, tranzacționate 24/7 pe FTM Terminal, cu prețuri de la Hyperliquid, Binance, Bybit și OKX. Țintă de profit 10%, pierdere zilnică 3%, pierdere maximă statică 5%, fără limită de timp, fără regulă de consistență, știri permise și plăți zilnice, cu split care crește de la 80% la 90%. 50% reducere la challenge-ul Infinity Plus, aplicată automat.',
+            es: 'FTM Perps (FTM ∞) es el programa de perpetuos de Funded Trader Markets. Evaluaciones de una fase de $5K a $20K para operar 293 perpetuos de cripto, acciones, materias primas, índices y FX 24/7 en FTM Terminal, con precios de Hyperliquid, Binance, Bybit y OKX. Objetivo de 10%, pérdida diaria de 3%, pérdida máxima estática de 5%, sin límite de tiempo, sin regla de consistencia, trading de noticias permitido y pagos diarios con una división que sube del 80% al 90%. 50% de descuento en el challenge Infinity Plus, aplicado automáticamente.'
+        },
+        pros: {
+            en: ['50% OFF (auto-applied)', 'Daily payouts, weekends included', 'No consistency rule', 'No min. trading days or time limit', 'News trading allowed (CPI, NFP, FOMC)', '293 markets 24/7, up to 50x leverage', 'Static 5% max loss'],
+            ro: ['50% reducere (aplicată automat)', 'Plăți zilnice, inclusiv în weekend', 'Fără regulă de consistență', 'Fără zile minime sau limită de timp', 'Știri permise (CPI, NFP, FOMC)', '293 de piețe 24/7, levier până la 50x', 'Pierdere maximă statică 5%'],
+            es: ['50% de descuento (automático)', 'Pagos diarios, fines de semana incluidos', 'Sin regla de consistencia', 'Sin días mínimos ni límite de tiempo', 'Trading de noticias permitido (CPI, NFP, FOMC)', '293 mercados 24/7, apalancamiento hasta 50x', 'Pérdida máxima estática del 5%']
+        },
+        cons: {
+            en: ['Max account size $20K', 'Split starts at 80% (90% from 6th payout)', 'Trading commissions on every trade', 'Simulated accounts; API trading not live yet'],
+            ro: ['Cont maxim de $20K', 'Split-ul începe de la 80% (90% de la a 6-a plată)', 'Comisioane la fiecare tranzacție', 'Conturi simulate; tranzacționarea prin API nu e activă încă'],
+            es: ['Tamaño máximo de cuenta $20K', 'La división empieza en 80% (90% desde el 6.º pago)', 'Comisiones en cada operación', 'Cuentas simuladas; el trading por API aún no está activo']
         }
     }
 ];
