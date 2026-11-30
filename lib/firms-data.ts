@@ -408,7 +408,7 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: '80%',
         price: '$549',
         oldPrice: '$549',
-        coupon: 'PROPHUB',
+        coupon: 'BF2026',
         offer: '40% OFF (Black Friday)',
         link: 'https://dominionfunding.trade//?affId=06bqracaI4',
         logoUrl: '/logos/dominion-funding.png',
@@ -893,6 +893,57 @@ export const allPropFirms: PropFirm[] = [
             en: ['Monthly subscription pricing', '40% consistency rule during evaluation', 'Payout caps per request (Growth from $2,500)', 'Max 3 Sim-Funded accounts'],
             ro: ['Preț pe abonament lunar', 'Regulă de consistență 40% în evaluare', 'Plafon pe fiecare plată (Growth de la $2.500)', 'Maxim 3 conturi Sim-Funded'],
             es: ['Precio por suscripción mensual', 'Regla de consistencia del 40% en la evaluación', 'Límite por solicitud de pago (Growth desde $2,500)', 'Máximo 3 cuentas Sim-Funded']
+        }
+    },
+    {
+        id: 27,
+        slug: 'straightprop',
+        name: 'StraightProp',
+        rating: 4.5,
+        verified: true,
+        maxDD: '6% Static',
+        profitSplit: '80-90%',
+        price: '$643.30',
+        oldPrice: '$919',
+        coupon: 'LAUNCH',
+        offer: '30% OFF (Launch)',
+        link: 'https://straightpropdashboard.propaccount.com/challenges?affiliateId=Hgc',
+        logoUrl: '/logos/straightprop.svg',
+        platforms: ['DXtrade', 'cTrader', 'Match-Trader', 'PropX'],
+        challengeType: '1-Step',
+        marketType: 'forex',
+        features: {
+            instantFunding: true,
+            hftAllowed: false,
+            newsTrading: false,
+            cryptoPayout: false,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$41.30', oldPrice: '$59' },
+            10000: { price: '$71.40', oldPrice: '$102' },
+            15000: { price: '$112', oldPrice: '$160' },
+            25000: { price: '$176.40', oldPrice: '$252' },
+            50000: { price: '$321.30', oldPrice: '$459' },
+            100000: { price: '$643.30', oldPrice: '$919' },
+        },
+        description: {
+            en: 'StraightProp is a forex & CFD prop firm with accounts from $5,000 to $150,000 for a one-time fee. Choose a One Step Assessment (Growth Master with a 10% target and 6% static max loss, Growth Relaxed, Growth Standard, Flex or Daily), a Two Step Assessment or Instant Funding, trade on DXtrade, cTrader, Match-Trader or PropX, and keep up to 90% of your profits. No time limit, no consistency rule on Growth Master and payouts on request. Launch offer: 30% OFF with code LAUNCH.',
+            ro: 'StraightProp este o firmă prop de forex și CFD cu conturi de la $5.000 la $150.000, cu taxă unică. Alegi o evaluare One Step (Growth Master cu țintă de 10% și pierdere maximă statică de 6%, Growth Relaxed, Growth Standard, Flex sau Daily), Two Step sau Instant Funding, tranzacționezi pe DXtrade, cTrader, Match-Trader sau PropX și păstrezi până la 90% din profit. Fără limită de timp, fără regulă de consistență pe Growth Master și plăți la cerere. Ofertă de lansare: 30% reducere cu codul LAUNCH.',
+            es: 'StraightProp es una firma prop de forex y CFD con cuentas de $5,000 a $150,000 por una tarifa única. Elige una evaluación One Step (Growth Master con objetivo del 10% y pérdida máxima estática del 6%, Growth Relaxed, Growth Standard, Flex o Daily), Two Step o Instant Funding, opera en DXtrade, cTrader, Match-Trader o PropX y quédate hasta el 90% de las ganancias. Sin límite de tiempo, sin regla de consistencia en Growth Master y pagos a solicitud. Oferta de lanzamiento: 30% de descuento con el código LAUNCH.'
+        },
+        pros: {
+            en: ['30% OFF with code LAUNCH', '1-Step from $41.30 ($5K)', 'Static 6% max loss on Growth Master', 'No consistency rule (Growth Master)', 'No time limit, payouts on request', 'Up to 90% profit split', '1-Step, 2-Step & Instant Funding'],
+            ro: ['30% reducere cu codul LAUNCH', '1-Step de la $41.30 ($5K)', 'Pierdere maximă statică 6% pe Growth Master', 'Fără regulă de consistență (Growth Master)', 'Fără limită de timp, plăți la cerere', 'Până la 90% împărțire profit', '1-Step, 2-Step și Instant Funding'],
+            es: ['30% de descuento con el código LAUNCH', '1-Step desde $41.30 ($5K)', 'Pérdida máxima estática del 6% en Growth Master', 'Sin regla de consistencia (Growth Master)', 'Sin límite de tiempo, pagos a solicitud', 'Hasta 90% de división de ganancias', '1-Step, 2-Step e Instant Funding']
+        },
+        cons: {
+            en: ['New firm (launch phase)', '80% split by default (90% is a paid add-on)', '3% daily loss limit on Growth Master', 'No MT4/MT5'],
+            ro: ['Firmă nouă (în faza de lansare)', 'Split implicit 80% (90% este add-on plătit)', 'Limită de pierdere zilnică 3% pe Growth Master', 'Fără MT4/MT5'],
+            es: ['Firma nueva (fase de lanzamiento)', 'División por defecto 80% (90% es un extra de pago)', 'Límite de pérdida diaria del 3% en Growth Master', 'Sin MT4/MT5']
         }
     }
 ];

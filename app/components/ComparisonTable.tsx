@@ -986,6 +986,41 @@ const baseFirms: Firm[] = [
             100000: { price: '$136/mo', oldPrice: '$169/mo' },
             150000: { price: '$207/mo', oldPrice: '$229/mo' },
         }
+    },
+    {
+        id: 103,
+        name: 'StraightProp',
+        rating: 4.5,
+        verified: true,
+        rules: { maxDD: '6% Static', profit: '80-90%' },
+        price: '$643.30',
+        oldPrice: '$919',
+        coupon: 'LAUNCH',
+        offer: '30% OFF (Launch)',
+        action: 'Get Funded',
+        link: 'https://straightpropdashboard.propaccount.com/challenges?affiliateId=Hgc',
+        logoUrl: '/logos/straightprop.svg',
+        capital: 100000,
+        platform: ['DXtrade', 'cTrader', 'Match-Trader', 'PropX'],
+        challengeType: '1-Step',
+        marketType: 'forex',
+        instantFunding: true,
+        hftAllowed: false,
+        balanceBasedDD: true,
+        newsTrading: false,
+        cryptoPayout: false,
+        usaAccepted: false,
+        noTimeLimit: true,
+        weeklyPayouts: true,
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$41.30', oldPrice: '$59' },
+            10000: { price: '$71.40', oldPrice: '$102' },
+            15000: { price: '$112', oldPrice: '$160' },
+            25000: { price: '$176.40', oldPrice: '$252' },
+            50000: { price: '$321.30', oldPrice: '$459' },
+            100000: { price: '$643.30', oldPrice: '$919' },
+        }
     }
 ];
 

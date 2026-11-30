@@ -33,14 +33,22 @@ ratings, rules, or anything else.
      FunderPro Futures `HGC`, The Concept Trading `RESOLVE35`, Dominion Funding `PROPHUB`,
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
      Legacy Funded Futures `OG20`, TradingCult `AFF370DC`,
-     MyFundedPerps `HGC`, Vest Markets `R2PROPFIRMSHUB`.
+     MyFundedPerps `HGC`, Vest Markets `R2PROPFIRMSHUB`,
+     Dominion Funding currently shows its own Black Friday code `BF2026` (40% OFF); when
+     that sale ends, switch back to our code `PROPHUB` (5% OFF).
+     StraightProp `LAUNCH` (the firm's own 30% launch code; when the launch offer ends,
+     report it instead of inventing a replacement).
    - FTMO, FTMO Futures, Funded Trader Markets, FTM Perps: no code field at checkout,
      discount is applied automatically through the link → `coupon: 'No Code'`
      (or `'No Code (Auto-Applied)'`).
 4. When a time-limited sale has **ended** (e.g. Black Friday / Cyber Monday), replace the
    sale text with the firm's current regular offer / what our code gives. Do not leave
    expired event names on the site.
-5. If you cannot read a site (blocked, needs login, prices load only after sign-in),
+5. If the site's sale needs the firm's **own public code** (e.g. "use code BF2026") and that
+   is not our code, do **not** show the sale percentage next to our code: visitors typing
+   our code would not get it. Leave the firm unchanged and flag it in the summary
+   ("sale needs code X, ours is Y") so the owner can decide.
+6. If you cannot read a site (blocked, needs login, prices load only after sign-in),
    **leave that firm unchanged** and mention it in the summary. Never guess numbers.
 
 ## Other places with hard-coded offers
