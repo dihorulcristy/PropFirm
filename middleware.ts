@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { locales, defaultLocale, getLocaleFromHeaders, type Locale } from './lib/i18n/config';
+import { SOURCE_COOKIE, classifySource, decodeSource, encodeSource } from './lib/traffic-source';
 
 // Paths that should not be localized
 const publicPaths = [
@@ -26,6 +27,39 @@ function getLocaleFromPath(pathname: string): Locale | null {
 }
 
 export async function middleware(request: NextRequest) {
+    const response = await routeRequest(request);
+    rememberTrafficSource(request, response);
+    return response;
+}
+
+/**
+ * Stores where the visitor came from (Google, direct, social, ads...) in a session cookie,
+ * so affiliate clicks can be attributed to the original traffic source.
+ * Internal navigations keep the stored value; a new external source or campaign replaces it,
+ * but a later "direct" visit does not overwrite a known source.
+ */
+function rememberTrafficSource(request: NextRequest, response: NextResponse) {
+    const { pathname } = request.nextUrl;
+    if (pathname.startsWith('/api') || pathname.startsWith('/_next') || pathname.startsWith('/admin')) return;
+    if (request.headers.get('rsc') || request.headers.get('next-router-prefetch') || request.headers.get('purpose') === 'prefetch') return;
+    const dest = request.headers.get('sec-fetch-dest');
+    if (dest && dest !== 'document') return;
+
+    const source = classifySource(request.nextUrl, request.headers.get('referer'), request.headers.get('host') || request.nextUrl.host);
+    if (!source) return;
+    const existing = decodeSource(request.cookies.get(SOURCE_COOKIE)?.value);
+    if (source === 'direct / none' && existing.source) return;
+    if (existing.source === source) return;
+
+    response.cookies.set(SOURCE_COOKIE, encodeSource(source, pathname), {
+        path: '/',
+        sameSite: 'lax',
+        httpOnly: true,
+        secure: request.nextUrl.protocol === 'https:',
+    });
+}
+
+async function routeRequest(request: NextRequest): Promise<NextResponse> {
     const { pathname } = request.nextUrl;
 
     // Specialized redirect for prop-firm pages that are missing from root app directory

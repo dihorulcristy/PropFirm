@@ -14,6 +14,8 @@ type Stats = {
     legacyTotal?: number;
     verifiedTotal?: number;
     countries?: Record<string, number>;
+    sources?: Record<string, number>;
+    pages?: Record<string, number>;
 };
 
 export default function DashboardPage() {
@@ -121,20 +123,33 @@ export default function DashboardPage() {
                             </div>
                         </div>
 
-                        {stats.countries && Object.keys(stats.countries).length > 0 && (
-                            <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-                                <h2 className="text-xl font-bold mb-4">Clicks by Country</h2>
-                                <div className="flex flex-wrap gap-2">
-                                    {Object.entries(stats.countries)
-                                        .sort(([, a], [, b]) => b - a)
-                                        .map(([country, count]) => (
-                                            <span key={country} className="px-3 py-1 rounded-lg bg-slate-800 text-sm">
-                                                {country} <span className="font-mono text-emerald-400">{count}</span>
-                                            </span>
-                                        ))}
+                        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                            {([
+                                ['Clicks by Source', stats.sources, 'Where visitors came from before clicking'],
+                                ['Clicks by Page', stats.pages, 'Page the affiliate link was clicked on'],
+                                ['Clicks by Country', stats.countries, 'Visitor country'],
+                            ] as [string, Record<string, number> | undefined, string][]).map(([title, data, hint]) => (
+                                <div key={title} className="bg-slate-900 border border-slate-800 rounded-xl p-6">
+                                    <h2 className="text-lg font-bold">{title}</h2>
+                                    <p className="text-xs text-slate-500 mb-4">{hint}</p>
+                                    {data && Object.keys(data).length > 0 ? (
+                                        <ul className="space-y-2 text-sm">
+                                            {Object.entries(data)
+                                                .sort(([, a], [, b]) => b - a)
+                                                .slice(0, 12)
+                                                .map(([label, count]) => (
+                                                    <li key={label} className="flex justify-between gap-4">
+                                                        <span className="truncate text-slate-300" title={label}>{label}</span>
+                                                        <span className="font-mono text-emerald-400">{count}</span>
+                                                    </li>
+                                                ))}
+                                        </ul>
+                                    ) : (
+                                        <p className="text-sm text-slate-500">No data yet</p>
+                                    )}
                                 </div>
-                            </div>
-                        )}
+                            ))}
+                        </div>
 
                         {/* Table */}
                         <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">

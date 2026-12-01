@@ -9,6 +9,10 @@ export type ClickMeta = {
     referrer: string | null;
     /** Next.js' own bot detection (userAgent(request).isBot) */
     nextIsBot?: boolean;
+    /** Original traffic source, e.g. "google / organic" (from the pfh_src cookie) */
+    source?: string | null;
+    /** First page of the visit */
+    landing?: string | null;
 };
 
 // Crawlers, SEO tools, link-preview fetchers, uptime checkers, scripts and headless browsers.
@@ -35,6 +39,17 @@ export function isAllowedDestination(dest: string): boolean {
     }
 }
 
+/** Path of the profirmshub page the click happened on (from the Referer header). */
+function pagePath(referrer: string | null) {
+    if (!referrer) return 'Unknown';
+    try {
+        const url = new URL(referrer);
+        return url.pathname || '/';
+    } catch {
+        return 'Unknown';
+    }
+}
+
 // Same visitor clicking the same firm again within this window counts once.
 const DEDUPE_WINDOW_MS = 30_000;
 
@@ -46,6 +61,8 @@ function ensureSchema() {
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS referrer TEXT`;
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS visitor_id VARCHAR(32)`;
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS is_bot BOOLEAN`;
+        await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS source VARCHAR(120)`;
+        await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS landing_page TEXT`;
     })().catch((error) => {
         schemaReady = null;
         throw error;
@@ -77,8 +94,8 @@ export async function trackClick(firm: string, destination: string, meta: ClickM
         }
 
         await sql`
-            INSERT INTO analytics_clicks (firm, destination, click_timestamp, user_agent, country, referrer, visitor_id, is_bot)
-            VALUES (${firm}, ${destination}, ${timestamp}, ${meta.userAgent.slice(0, 500)}, ${meta.country}, ${meta.referrer?.slice(0, 500) ?? null}, ${visitor}, ${isBot})
+            INSERT INTO analytics_clicks (firm, destination, click_timestamp, user_agent, country, referrer, visitor_id, is_bot, source, landing_page)
+            VALUES (${firm}, ${destination}, ${timestamp}, ${meta.userAgent.slice(0, 500)}, ${meta.country}, ${meta.referrer?.slice(0, 500) ?? null}, ${visitor}, ${isBot}, ${meta.source?.slice(0, 120) ?? null}, ${meta.landing?.slice(0, 200) ?? null})
         `;
     } catch (error) {
         console.error('Failed to track click:', error);
@@ -117,6 +134,8 @@ export async function getStats(period: 'today' | 'yesterday' | '7d' | '30d' | 'a
             country: (row.country as string | null) ?? null,
             referrer: (row.referrer as string | null) ?? null,
             userAgent: (row.user_agent as string | null) ?? null,
+            source: (row.source as string | null) ?? null,
+            landing: (row.landing_page as string | null) ?? null,
             // Rows recorded before visitor details were stored have no visitor_id.
             legacy: !row.visitor_id,
             isBot: row.is_bot === true,
@@ -139,10 +158,13 @@ export async function getStats(period: 'today' | 'yesterday' | '7d' | '30d' | 'a
             legacyTotal: human.filter((c) => c.legacy).length,
             verifiedTotal: human.filter((c) => !c.legacy).length,
             countries: countBy(human.filter((c) => !c.legacy), (c) => c.country || 'Unknown'),
+            // Source tracking started later than visitor details; rows without it are skipped.
+            sources: countBy(human.filter((c) => c.source), (c) => c.source as string),
+            pages: countBy(human.filter((c) => !c.legacy), (c) => pagePath(c.referrer)),
             clicks: human.slice(0, 200),
         };
     } catch (error) {
         console.error('Failed to get stats:', error);
-        return { total: 0, summary: {}, botTotal: 0, legacyTotal: 0, verifiedTotal: 0, countries: {}, clicks: [] };
+        return { total: 0, summary: {}, botTotal: 0, legacyTotal: 0, verifiedTotal: 0, countries: {}, sources: {}, pages: {}, clicks: [] };
     }
 }

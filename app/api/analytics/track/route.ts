@@ -1,4 +1,5 @@
 import { isAllowedDestination, trackClick } from '@/lib/analytics';
+import { SOURCE_COOKIE, decodeSource } from '@/lib/traffic-source';
 import { NextRequest, NextResponse, userAgent } from 'next/server';
 
 export async function GET(request: NextRequest) {
@@ -16,12 +17,15 @@ export async function GET(request: NextRequest) {
     }
 
     const headers = request.headers;
+    const { source, landing } = decodeSource(request.cookies.get(SOURCE_COOKIE)?.value);
     await trackClick(firm, dest, {
         userAgent: headers.get('user-agent') || '',
         ip: (headers.get('x-forwarded-for') || '').split(',')[0].trim() || headers.get('x-real-ip') || '',
         country: headers.get('x-vercel-ip-country'),
         referrer: headers.get('referer'),
         nextIsBot: userAgent(request).isBot,
+        source,
+        landing,
     });
 
     const response = NextResponse.redirect(dest);

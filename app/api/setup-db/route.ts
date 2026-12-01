@@ -14,7 +14,9 @@ export async function GET() {
         country VARCHAR(8),
         referrer TEXT,
         visitor_id VARCHAR(32),
-        is_bot BOOLEAN
+        is_bot BOOLEAN,
+        source VARCHAR(120),
+        landing_page TEXT
       );
     `;
         return NextResponse.json({ message: 'Database initialized successfully' });
