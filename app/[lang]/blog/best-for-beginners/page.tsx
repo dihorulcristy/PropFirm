@@ -284,7 +284,7 @@ export default function BestForBeginnersPage() {
                                         <a
                                             href={firm.link}
                                             target="_blank"
-                                            rel="noopener noreferrer"
+                                            rel="sponsored nofollow noopener noreferrer"
                                             className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                                         >
                                             Get Started with {firm.name} →
@@ -315,7 +315,7 @@ export default function BestForBeginnersPage() {
                                         <tr key={firm.rank} className="border-t border-slate-800 hover:bg-slate-800/30">
                                             <td className="px-4 py-3 text-white font-bold">{firm.rank}</td>
                                             <td className="px-4 py-3">
-                                                <a href={firm.link} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline font-medium">
+                                                <a href={firm.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-emerald-400 hover:underline font-medium">
                                                     {firm.name}
                                                 </a>
                                             </td>

@@ -160,7 +160,7 @@ export default function PerpetualsSection({ lang = 'en' }: { lang?: Locale }) {
                                         <a
                                             href={`/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`}
                                             target="_blank"
-                                            rel="noopener noreferrer sponsored"
+                                            rel="sponsored nofollow noopener noreferrer"
                                             className="flex-1 flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-black font-bold py-3 rounded-xl transition-colors"
                                         >
                                             {t.getFunded} <ArrowRight className="h-4 w-4" />

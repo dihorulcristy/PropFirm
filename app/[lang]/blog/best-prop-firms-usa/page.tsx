@@ -267,7 +267,7 @@ export default function BestPropFirmsUSAPage() {
                                             <a
                                                 href={firm.link}
                                                 target="_blank"
-                                                rel="noopener noreferrer"
+                                                rel="sponsored nofollow noopener noreferrer"
                                                 className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-blue-500 px-4 py-2 text-sm font-bold text-white shadow-lg hover:shadow-blue-900/40 transition-all hover:scale-105"
                                             >
                                                 {firm.discount} →
@@ -313,7 +313,7 @@ export default function BestPropFirmsUSAPage() {
                                             <a
                                                 href={firm.link}
                                                 target="_blank"
-                                                rel="noopener noreferrer"
+                                                rel="sponsored nofollow noopener noreferrer"
                                                 className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-4 py-2 text-sm font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                                             >
                                                 {firm.discount} →
@@ -343,7 +343,7 @@ export default function BestPropFirmsUSAPage() {
                                     {usaFirms.map((firm) => (
                                         <tr key={firm.rank} className="border-t border-slate-800 hover:bg-slate-800/30">
                                             <td className="px-4 py-3">
-                                                <a href={firm.link} target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:underline font-medium">
+                                                <a href={firm.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-blue-400 hover:underline font-medium">
                                                     {firm.name}
                                                 </a>
                                             </td>

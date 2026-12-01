@@ -198,7 +198,7 @@ export default async function PropFirmPage({ params }: PageProps) {
                                 <a
                                     href={firm.link}
                                     target="_blank"
-                                    rel="noopener noreferrer"
+                                    rel="sponsored nofollow noopener noreferrer"
                                     className="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-8 py-4 text-lg font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                                 >
                                     {t.getFunded}
@@ -377,7 +377,7 @@ export default async function PropFirmPage({ params }: PageProps) {
                         <a
                             href={firm.link}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="sponsored nofollow noopener noreferrer"
                             className="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-10 py-5 text-xl font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                         >
                             {t.getFunded} – {firm.offer}

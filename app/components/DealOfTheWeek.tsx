@@ -188,7 +188,7 @@ export default function DealOfTheWeek({ lang = 'en' }: DealOfTheWeekProps) {
                             <motion.a
                                 href={`/api/analytics/track?dest=${encodeURIComponent('https://fundednext.com/?fpr=prophub')}&firm=${encodeURIComponent('FundedNext')}`}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="sponsored nofollow noopener noreferrer"
                                 className="block w-full bg-gradient-to-r from-emerald-600 via-green-500 to-emerald-500 hover:from-emerald-500 hover:via-green-400 hover:to-emerald-400 text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-2.5 rounded-lg sm:rounded-xl shadow-lg hover:shadow-emerald-500/50 text-center transition-all duration-300"
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}
@@ -269,7 +269,7 @@ export default function DealOfTheWeek({ lang = 'en' }: DealOfTheWeekProps) {
                             <motion.a
                                 href={`/api/analytics/track?dest=${encodeURIComponent('https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN')}&firm=${encodeURIComponent('Funded Futures Network')}`}
                                 target="_blank"
-                                rel="noopener noreferrer"
+                                rel="sponsored nofollow noopener noreferrer"
                                 className="block w-full bg-gradient-to-r from-orange-600 via-red-500 to-orange-500 hover:from-orange-500 hover:via-red-400 hover:to-orange-400 text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-2.5 rounded-lg sm:rounded-xl shadow-lg hover:shadow-orange-500/50 text-center transition-all duration-300"
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}

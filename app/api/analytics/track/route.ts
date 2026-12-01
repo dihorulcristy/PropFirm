@@ -1,6 +1,5 @@
-
-import { trackClick } from '@/lib/analytics';
-import { NextRequest, NextResponse } from 'next/server';
+import { isAllowedDestination, trackClick } from '@/lib/analytics';
+import { NextRequest, NextResponse, userAgent } from 'next/server';
 
 export async function GET(request: NextRequest) {
     const searchParams = request.nextUrl.searchParams;
@@ -11,9 +10,22 @@ export async function GET(request: NextRequest) {
         return NextResponse.json({ error: 'Missing destination or firm' }, { status: 400 });
     }
 
-    // Track the click asynchronously (fire and forget for speed, or await if critical)
-    await trackClick(firm, dest);
+    // Never redirect to sites we don't list (open-redirect protection).
+    if (!isAllowedDestination(dest)) {
+        return NextResponse.json({ error: 'Unknown destination' }, { status: 400 });
+    }
 
-    // Redirect to destination
-    return NextResponse.redirect(dest);
+    const headers = request.headers;
+    await trackClick(firm, dest, {
+        userAgent: headers.get('user-agent') || '',
+        ip: (headers.get('x-forwarded-for') || '').split(',')[0].trim() || headers.get('x-real-ip') || '',
+        country: headers.get('x-vercel-ip-country'),
+        referrer: headers.get('referer'),
+        nextIsBot: userAgent(request).isBot,
+    });
+
+    const response = NextResponse.redirect(dest);
+    // Tell crawlers not to index or follow the redirect.
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    return response;
 }

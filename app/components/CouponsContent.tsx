@@ -308,7 +308,7 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                                                     </p>
                                                                 </div>
                                                             </div>
-                                                            <a href={deal.link} target="_blank" rel="noopener noreferrer" className={`text-xs font-medium underline hover:opacity-80 ${style.text}`}>{t.viewOffer}</a>
+                                                            <a href={deal.link} target="_blank" rel="sponsored nofollow noopener noreferrer" className={`text-xs font-medium underline hover:opacity-80 ${style.text}`}>{t.viewOffer}</a>
                                                         </div>
                                                     );
                                                 })}

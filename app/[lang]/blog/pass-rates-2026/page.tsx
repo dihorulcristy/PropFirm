@@ -635,7 +635,7 @@ export default async function PassRates2026Page({ params }: PageProps) {
                                         key={i}
                                         href={firm.link}
                                         target="_blank"
-                                        rel="noopener noreferrer"
+                                        rel="sponsored nofollow noopener noreferrer"
                                         className="block bg-gradient-to-r from-slate-900/50 to-slate-800/30 border border-slate-700 rounded-lg p-5 hover:border-emerald-500/50 transition-all hover:scale-[1.02]"
                                     >
                                         <div className="flex items-center justify-between">

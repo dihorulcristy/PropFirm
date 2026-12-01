@@ -10,6 +10,10 @@ type Stats = {
     total: number;
     summary: Record<string, number>;
     clicks: any[];
+    botTotal?: number;
+    legacyTotal?: number;
+    verifiedTotal?: number;
+    countries?: Record<string, number>;
 };
 
 export default function DashboardPage() {
@@ -91,7 +95,14 @@ export default function DashboardPage() {
                             <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
                                 <div className="text-slate-400 text-sm mb-1">Total Clicks</div>
                                 <div className="text-3xl font-bold text-emerald-400">{stats.total}</div>
-                                <div className="text-xs text-slate-500 mt-2">In selected period</div>
+                                <div className="text-xs text-slate-500 mt-2">
+                                    Bots excluded
+                                    {(stats.legacyTotal ?? 0) > 0 && (
+                                        <span className="block text-amber-400/80">
+                                            {stats.legacyTotal} older clicks recorded before bot filtering
+                                        </span>
+                                    )}
+                                </div>
                             </div>
                             <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
                                 <div className="text-slate-400 text-sm mb-1">Top Performing Firm</div>
@@ -103,7 +114,27 @@ export default function DashboardPage() {
                                 <div className="text-3xl font-bold text-purple-400">{Object.keys(stats.summary).length}</div>
                                 <div className="text-xs text-slate-500 mt-2">With at least 1 click</div>
                             </div>
+                            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
+                                <div className="text-slate-400 text-sm mb-1">Bot Clicks Filtered</div>
+                                <div className="text-3xl font-bold text-rose-400">{stats.botTotal ?? 0}</div>
+                                <div className="text-xs text-slate-500 mt-2">Crawlers, link previews, scripts</div>
+                            </div>
                         </div>
+
+                        {stats.countries && Object.keys(stats.countries).length > 0 && (
+                            <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
+                                <h2 className="text-xl font-bold mb-4">Clicks by Country</h2>
+                                <div className="flex flex-wrap gap-2">
+                                    {Object.entries(stats.countries)
+                                        .sort(([, a], [, b]) => b - a)
+                                        .map(([country, count]) => (
+                                            <span key={country} className="px-3 py-1 rounded-lg bg-slate-800 text-sm">
+                                                {country} <span className="font-mono text-emerald-400">{count}</span>
+                                            </span>
+                                        ))}
+                                </div>
+                            </div>
+                        )}
 
                         {/* Table */}
                         <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">

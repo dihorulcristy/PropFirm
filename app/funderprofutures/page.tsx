@@ -160,7 +160,7 @@ export default function FunderProFuturesPage() {
                                 <a
                                     href={affiliateLink}
                                     target="_blank"
-                                    rel="noopener noreferrer"
+                                    rel="sponsored nofollow noopener noreferrer"
                                     className="w-full sm:w-auto px-8 py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl transition-all transform hover:scale-105 hover:shadow-[0_0_30px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2"
                                 >
                                     Get Funded Now
@@ -329,7 +329,7 @@ export default function FunderProFuturesPage() {
                                 <a
                                     href={affiliateLink}
                                     target="_blank"
-                                    rel="noopener noreferrer"
+                                    rel="sponsored nofollow noopener noreferrer"
                                     className="inline-flex items-center gap-2 px-8 py-4 bg-white text-emerald-900 font-bold rounded-xl hover:bg-emerald-50 transition-colors transform hover:scale-105"
                                 >
                                     Start Your Challenge

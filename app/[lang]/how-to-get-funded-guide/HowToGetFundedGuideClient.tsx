@@ -409,7 +409,7 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
                                             <td className="p-4"><span className="text-white font-semibold">{firm.price}</span></td>
                                             <td className="p-4"><span className="inline-block px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 rounded-full text-emerald-400 text-sm font-medium">{firm.advantage}</span></td>
                                             <td className="p-4">
-                                                <a href={`/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-lg font-semibold transition-all">
+                                                <a href={`/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-lg font-semibold transition-all">
                                                     {t.visitSite} <ArrowRight className="h-4 w-4" />
                                                 </a>
                                             </td>
@@ -453,7 +453,7 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
                                             </div>
                                         )}
                                     </div>
-                                    <a href={`/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`} target="_blank" rel="noopener noreferrer" className="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-6 py-3 rounded-lg font-bold transition-all">
+                                    <a href={`/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-6 py-3 rounded-lg font-bold transition-all">
                                         {t.visitSite} <ArrowRight className="h-5 w-5" />
                                     </a>
                                 </div>

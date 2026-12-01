@@ -213,7 +213,7 @@ export default function CheapestPropFirmsPage() {
                                                 <a
                                                     href={firm.link}
                                                     target="_blank"
-                                                    rel="noopener noreferrer"
+                                                    rel="sponsored nofollow noopener noreferrer"
                                                     className="inline-flex items-center gap-1 rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-emerald-500 transition"
                                                 >
                                                     Get →
@@ -260,7 +260,7 @@ export default function CheapestPropFirmsPage() {
                                             <a
                                                 href={firm.link}
                                                 target="_blank"
-                                                rel="noopener noreferrer"
+                                                rel="sponsored nofollow noopener noreferrer"
                                                 className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-amber-600 to-amber-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg hover:shadow-amber-900/40 transition-all hover:scale-105"
                                             >
                                                 {firm.discount} →
