@@ -758,7 +758,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$249',
         oldPrice: '$622',
         coupon: 'No Code (Auto-Applied)',
-        offer: 'Up to 75% OFF (Black Friday)',
+        offer: 'Up to 75% OFF',
         link: 'https://fundedtradermarkets.com/ref/dihorulcristy',
         logoUrl: '/logos/funded-trader-markets.svg',
         platforms: ['MT5', 'cTrader', 'TradeLocker', 'Match-Trader'],
