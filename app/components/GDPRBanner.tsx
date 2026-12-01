@@ -63,13 +63,27 @@ export default function GDPRBanner({ lang = 'en' }: GDPRBannerProps) {
         }
     }, []);
 
+    const updateGoogleConsent = (state: 'granted' | 'denied') => {
+        const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+        if (typeof gtag !== 'function') return;
+        gtag('consent', 'update', {
+            ad_storage: state,
+            ad_user_data: state,
+            ad_personalization: state,
+            analytics_storage: state,
+        });
+        gtag('set', 'ads_data_redaction', state === 'denied');
+    };
+
     const acceptCookies = () => {
         localStorage.setItem('cookie-consent', 'accepted');
+        updateGoogleConsent('granted');
         setShowBanner(false);
     };
 
     const declineCookies = () => {
         localStorage.setItem('cookie-consent', 'declined');
+        updateGoogleConsent('denied');
         setShowBanner(false);
     };
 

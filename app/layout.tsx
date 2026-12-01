@@ -3,6 +3,7 @@ import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import GDPRBanner from "./components/GDPRBanner";
 import EmailCapturePopup from "./components/EmailCapturePopup";
+import AffiliateClickTracker from "./components/AffiliateClickTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -82,6 +83,29 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* Google Consent Mode v2 defaults: must run before any Google tag */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              var __consent = null;
+              try { __consent = localStorage.getItem('cookie-consent'); } catch (e) {}
+              var __granted = __consent === 'accepted' ? 'granted' : 'denied';
+              gtag('consent', 'default', {
+                ad_storage: __granted,
+                ad_user_data: __granted,
+                ad_personalization: __granted,
+                analytics_storage: __granted,
+                wait_for_update: 500
+              });
+              gtag('set', 'ads_data_redaction', __granted === 'denied');
+              gtag('set', 'url_passthrough', true);
+            `,
+          }}
+        />
+        {/* End Consent Mode */}
+
         {/* Google tag (gtag.js) */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-M10QTFTVBQ"></script>
         <script
@@ -135,6 +159,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           ></iframe>
         </noscript>
         {/* End Google Tag Manager (noscript) */}
+        <AffiliateClickTracker />
         {children}
       </body>
     </html>
