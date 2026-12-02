@@ -6,9 +6,11 @@ import { Copy, Check } from 'lucide-react';
 interface CopyCouponButtonProps {
     coupon: string;
     variant?: 'badge' | 'large';
+    /** Text above the code in the large variant (defaults to English). */
+    labels?: { copy: string; copied: string };
 }
 
-export default function CopyCouponButton({ coupon, variant = 'large' }: CopyCouponButtonProps) {
+export default function CopyCouponButton({ coupon, variant = 'large', labels = { copy: 'Click to copy code', copied: 'Copied to clipboard' } }: CopyCouponButtonProps) {
     const [copied, setCopied] = useState(false);
 
     const handleCopy = (e: React.MouseEvent) => {
@@ -48,7 +50,7 @@ export default function CopyCouponButton({ coupon, variant = 'large' }: CopyCoup
 
             <div className="flex flex-col items-start gap-1 z-10">
                 <span className="text-[10px] uppercase tracking-[0.2em] font-sans font-bold text-emerald-400/80">
-                    {copied ? 'Copied to clipboard' : 'Click to copy code'}
+                    {copied ? labels.copied : labels.copy}
                 </span>
                 <span className="tracking-widest drop-shadow-lg">{coupon}</span>
             </div>

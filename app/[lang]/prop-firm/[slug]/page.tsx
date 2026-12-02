@@ -7,6 +7,7 @@ import type { Locale } from '@/lib/i18n/config';
 import type { Metadata } from 'next';
 import { getFirmBySlug, getAllFirmSlugs, pageTranslations, allPropFirms } from '@/lib/firms-data';
 import CopyCouponButton from '../../../components/CopyCouponButton';
+import { getDiscountPage } from '@/lib/discount-pages';
 import { notFound } from 'next/navigation';
 
 interface PageProps {
@@ -87,6 +88,9 @@ export default async function PropFirmPage({ params }: PageProps) {
 
     const t = pageTranslations[lang] || pageTranslations.en;
     const homeLink = `/${lang}`;
+    // Through our tracker, like the comparison table, so clicks here count in the admin.
+    const trackedLink = `/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`;
+    const discountPage = lang === 'ro' && getDiscountPage(firm.slug) ? `/ro/cod-reducere/${firm.slug}` : null;
 
     // Get related firms (same market type, exclude current)
     const relatedFirms = allPropFirms
@@ -119,13 +123,6 @@ export default async function PropFirmPage({ params }: PageProps) {
                 "worstRating": "1"
             },
             "reviewBody": firm.description[lang as keyof typeof firm.description] || firm.description.en
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": String(firm.rating),
-            "bestRating": "5",
-            "worstRating": "1",
-            "ratingCount": String(Math.round(firm.rating * 30 + 50))
         },
         "offers": {
             "@type": "Offer",
@@ -196,14 +193,19 @@ export default async function PropFirmPage({ params }: PageProps) {
                             {/* CTA */}
                             <div className="flex flex-col gap-3">
                                 <a
-                                    href={firm.link}
+                                    href={trackedLink}
                                     target="_blank"
-                                    rel="sponsored nofollow noopener noreferrer"
+                                    rel="sponsored nofollow noopener"
                                     className="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-8 py-4 text-lg font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                                 >
                                     {t.getFunded}
                                     <ExternalLink className="h-5 w-5" />
                                 </a>
+                                {discountPage && (
+                                    <Link href={discountPage} className="text-center text-emerald-400 hover:text-emerald-300 text-sm underline">
+                                        Cod reducere {firm.name}: cum îl aplici
+                                    </Link>
+                                )}
                                 <span className="text-center text-slate-400 text-sm">
                                     {t.price}: <span className="text-white font-bold">{firm.price}</span>
                                     {firm.oldPrice !== firm.price && (
@@ -375,9 +377,9 @@ export default async function PropFirmPage({ params }: PageProps) {
                         <h2 className="text-3xl font-bold text-white mb-4">{t.ctaTitle}</h2>
                         <p className="text-slate-300 text-lg mb-6">{t.ctaText}</p>
                         <a
-                            href={firm.link}
+                            href={trackedLink}
                             target="_blank"
-                            rel="sponsored nofollow noopener noreferrer"
+                            rel="sponsored nofollow noopener"
                             className="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-10 py-5 text-xl font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                         >
                             {t.getFunded} – {firm.offer}

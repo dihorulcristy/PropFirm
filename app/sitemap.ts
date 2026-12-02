@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllFirmSlugs } from '@/lib/firms-data'
+import { discountPages } from '@/lib/discount-pages'
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://profirmshub.com'
@@ -198,6 +199,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: OFFERS_UPDATED,
             changeFrequency: 'weekly',
             priority: 0.9,
+        })
+    }
+
+    // 7. Romanian discount-code landing pages (/ro/cod-reducere/<slug>)
+    for (const page of discountPages) {
+        sitemapEntries.push({
+            url: `${baseUrl}/ro/cod-reducere/${page.slug}`,
+            lastModified: OFFERS_UPDATED,
+            changeFrequency: 'daily',
+            priority: 0.95,
         })
     }
 
