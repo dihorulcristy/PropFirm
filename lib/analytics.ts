@@ -13,6 +13,8 @@ export type ClickMeta = {
     source?: string | null;
     /** First page of the visit */
     landing?: string | null;
+    /** The click came from our button in a browser that ran the page's JavaScript */
+    humanClick?: boolean;
 };
 
 // Crawlers, SEO tools, link-preview fetchers, uptime checkers, scripts and headless browsers.
@@ -63,6 +65,7 @@ function ensureSchema() {
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS is_bot BOOLEAN`;
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS source VARCHAR(120)`;
         await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS landing_page TEXT`;
+        await sql`ALTER TABLE analytics_clicks ADD COLUMN IF NOT EXISTS human_click BOOLEAN`;
     })().catch((error) => {
         schemaReady = null;
         throw error;
@@ -94,8 +97,8 @@ export async function trackClick(firm: string, destination: string, meta: ClickM
         }
 
         await sql`
-            INSERT INTO analytics_clicks (firm, destination, click_timestamp, user_agent, country, referrer, visitor_id, is_bot, source, landing_page)
-            VALUES (${firm}, ${destination}, ${timestamp}, ${meta.userAgent.slice(0, 500)}, ${meta.country}, ${meta.referrer?.slice(0, 500) ?? null}, ${visitor}, ${isBot}, ${meta.source?.slice(0, 120) ?? null}, ${meta.landing?.slice(0, 200) ?? null})
+            INSERT INTO analytics_clicks (firm, destination, click_timestamp, user_agent, country, referrer, visitor_id, is_bot, source, landing_page, human_click)
+            VALUES (${firm}, ${destination}, ${timestamp}, ${meta.userAgent.slice(0, 500)}, ${meta.country}, ${meta.referrer?.slice(0, 500) ?? null}, ${visitor}, ${isBot}, ${meta.source?.slice(0, 120) ?? null}, ${meta.landing?.slice(0, 200) ?? null}, ${Boolean(meta.humanClick)})
         `;
     } catch (error) {
         console.error('Failed to track click:', error);
@@ -136,13 +139,14 @@ export async function getStats(period: 'today' | 'yesterday' | '7d' | '30d' | 'a
             userAgent: (row.user_agent as string | null) ?? null,
             source: (row.source as string | null) ?? null,
             landing: (row.landing_page as string | null) ?? null,
-            // Rows recorded before visitor details were stored have no visitor_id.
-            legacy: !row.visitor_id,
             isBot: row.is_bot === true,
+            confirmed: row.human_click === true,
         }));
 
         const human = clicks.filter((c) => !c.isBot);
         const bots = clicks.filter((c) => c.isBot);
+        // Real clicks: a person pressed the affiliate button in a browser (see AffiliateClickTracker).
+        const real = human.filter((c) => c.confirmed);
 
         const countBy = <T,>(items: T[], key: (item: T) => string) =>
             items.reduce<Record<string, number>>((acc, item) => {
@@ -152,19 +156,18 @@ export async function getStats(period: 'today' | 'yesterday' | '7d' | '30d' | 'a
             }, {});
 
         return {
-            total: human.length,
-            summary: countBy(human, (c) => c.firm),
+            total: real.length,
+            summary: countBy(real, (c) => c.firm),
             botTotal: bots.length,
-            legacyTotal: human.filter((c) => c.legacy).length,
-            verifiedTotal: human.filter((c) => !c.legacy).length,
-            countries: countBy(human.filter((c) => !c.legacy), (c) => c.country || 'Unknown'),
-            // Source tracking started later than visitor details; rows without it are skipped.
-            sources: countBy(human.filter((c) => c.source), (c) => c.source as string),
-            pages: countBy(human.filter((c) => !c.legacy), (c) => pagePath(c.referrer)),
-            clicks: human.slice(0, 200),
+            // Not flagged as bots, but no proof a person clicked (older rows or direct hits on the link).
+            unconfirmedTotal: human.length - real.length,
+            countries: countBy(real, (c) => c.country || 'Unknown'),
+            sources: countBy(real, (c) => c.source || 'Unknown'),
+            pages: countBy(real, (c) => pagePath(c.referrer)),
+            clicks: real.slice(0, 200),
         };
     } catch (error) {
         console.error('Failed to get stats:', error);
-        return { total: 0, summary: {}, botTotal: 0, legacyTotal: 0, verifiedTotal: 0, countries: {}, sources: {}, pages: {}, clicks: [] };
+        return { total: 0, summary: {}, botTotal: 0, unconfirmedTotal: 0, countries: {}, sources: {}, pages: {}, clicks: [] };
     }
 }

@@ -23,7 +23,10 @@ const NON_AFFILIATE_HOSTS = [
     'google.com',
 ];
 
-type Gtag = (...args: unknown[]) => void;
+// Added to /api/analytics/track links at click time (see lib/analytics.ts).
+const HUMAN_CLICK_PARAM = 'hc';
+
+type Gtag =(...args: unknown[]) => void;
 
 function isNonAffiliateHost(hostname: string): boolean {
     const host = hostname.replace(/^www\./, '');
@@ -55,6 +58,12 @@ export default function AffiliateClickTracker() {
 
             if (url.origin === window.location.origin) {
                 if (url.pathname !== '/api/analytics/track') return;
+                // Mark the click as made by a person in a real browser: crawlers and
+                // link scanners request the bare href and never carry this marker.
+                if (url.searchParams.get(HUMAN_CLICK_PARAM) !== '1') {
+                    url.searchParams.set(HUMAN_CLICK_PARAM, '1');
+                    anchor.href = url.toString();
+                }
                 firm = url.searchParams.get('firm');
                 destination = url.searchParams.get('dest') || url.href;
             } else {

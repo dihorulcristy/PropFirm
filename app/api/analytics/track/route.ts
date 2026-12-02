@@ -26,6 +26,8 @@ export async function GET(request: NextRequest) {
         nextIsBot: userAgent(request).isBot,
         source,
         landing,
+        // Set by AffiliateClickTracker when a person clicks the button in a browser.
+        humanClick: searchParams.get('hc') === '1',
     });
 
     const response = NextResponse.redirect(dest);

@@ -11,8 +11,7 @@ type Stats = {
     summary: Record<string, number>;
     clicks: any[];
     botTotal?: number;
-    legacyTotal?: number;
-    verifiedTotal?: number;
+    unconfirmedTotal?: number;
     countries?: Record<string, number>;
     sources?: Record<string, number>;
     pages?: Record<string, number>;
@@ -98,10 +97,10 @@ export default function DashboardPage() {
                                 <div className="text-slate-400 text-sm mb-1">Total Clicks</div>
                                 <div className="text-3xl font-bold text-emerald-400">{stats.total}</div>
                                 <div className="text-xs text-slate-500 mt-2">
-                                    Bots excluded
-                                    {(stats.legacyTotal ?? 0) > 0 && (
+                                    Real button clicks only
+                                    {(stats.unconfirmedTotal ?? 0) > 0 && (
                                         <span className="block text-amber-400/80">
-                                            {stats.legacyTotal} older clicks recorded before bot filtering
+                                            {stats.unconfirmedTotal} unconfirmed clicks hidden (older or direct link hits)
                                         </span>
                                     )}
                                 </div>

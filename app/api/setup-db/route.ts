@@ -16,7 +16,8 @@ export async function GET() {
         visitor_id VARCHAR(32),
         is_bot BOOLEAN,
         source VARCHAR(120),
-        landing_page TEXT
+        landing_page TEXT,
+        human_click BOOLEAN
       );
     `;
         return NextResponse.json({ message: 'Database initialized successfully' });
