@@ -310,7 +310,7 @@ Friday: Close swing positions or hold over weekend
 
 ### Best for Swing Trading:
 1. **FTMO** - Perfect for swing traders, 19% OFF
-2. **FundedNext** - Flexible rules, 5% OFF (code: REFER7DVQ)
+2. **FundedNext** - Flexible rules, 5% OFF (code: REFUYFOQR)
 3. **The Concept Trading** - 35% OFF (code: RESOLVE35)
 
 ### Best for Hybrid:

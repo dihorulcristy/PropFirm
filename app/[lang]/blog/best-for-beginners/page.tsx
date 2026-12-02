@@ -112,7 +112,7 @@ const beginnerFirms = [
         payoutDays: 1,
         usaAccepted: false,
         discount: '5% OFF',
-        coupon: 'REFER7DVQ',
+        coupon: 'REFUYFOQR',
         link: 'https://fundednext.com/',
         bestFor: 'Beginners who want to earn money during evaluation',
         pros: ['Earn 15% during challenge', 'Same-day payouts', 'Up to 95% split', 'Weekly payouts'],

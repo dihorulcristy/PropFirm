@@ -59,7 +59,7 @@ const cheapestFirms = [
         platforms: 'MT4, MT5, cTrader',
         usaAccepted: false,
         discount: '5% OFF',
-        coupon: 'REFER7DVQ',
+        coupon: 'REFUYFOQR',
         link: 'https://fundednext.com/',
         highlight: 'Earn 15% during challenge',
     },

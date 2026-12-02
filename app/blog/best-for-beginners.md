@@ -169,7 +169,7 @@ FundedNext allows you to **earn 15% profit share during the challenge phase**, s
 
 **Why It's Great for Beginners:**
 - ✅ Earn money during evaluation
-- ✅ 5% OFF with code `REFER7DVQ`
+- ✅ 5% OFF with code `REFUYFOQR`
 - ✅ Same-day payouts
 - ✅ Up to 95% profit split
 - ✅ Weekly payouts available

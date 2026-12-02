@@ -62,7 +62,7 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Minimum**: $100
 - **Frequency**: On demand (after first payout)
 - **Rating**: 4.8/5
-- **Discount**: 5% OFF (code: REFER7DVQ)
+- **Discount**: 5% OFF (code: REFUYFOQR)
 - [Get Funded →](https://fundednext.com/)
 
 **Trader Review**: *"Crypto payouts in 6 hours. Bank transfers next day."* - Sarah, $200k trader
@@ -451,7 +451,7 @@ Result: Income every week!
 ### Fastest Overall:
 1. **FunderPro** - 1 day (20% OFF: hgc)
 2. **FunderPro Futures** - 1 day (10% OFF: HGC)
-3. **FundedNext** - 1-2 days (5% OFF: REFER7DVQ)
+3. **FundedNext** - 1-2 days (5% OFF: REFUYFOQR)
 
 ### Best for Crypto:
 1. **FunderPro** - Same day

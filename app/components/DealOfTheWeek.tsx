@@ -179,14 +179,14 @@ export default function DealOfTheWeek({ lang = 'en' }: DealOfTheWeekProps) {
                                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-600">{t.discount5}</span>
                                     </p>
                                     <p className="text-slate-200 text-xs sm:text-sm leading-relaxed mt-2">
-                                        {t.useCode} <span className="inline-flex items-center font-mono text-white bg-gradient-to-r from-emerald-600 to-green-600 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold shadow-md">REFER7DVQ</span>
+                                        {t.useCode} <span className="inline-flex items-center font-mono text-white bg-gradient-to-r from-emerald-600 to-green-600 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-bold shadow-md">REFUYFOQR</span>
                                     </p>
                                 </div>
                             </div>
 
                             {/* CTA Button */}
                             <motion.a
-                                href={`/api/analytics/track?dest=${encodeURIComponent('https://fundednext.com/?fpr=prophub')}&firm=${encodeURIComponent('FundedNext')}`}
+                                href={`/api/analytics/track?dest=${encodeURIComponent('https://fundednext.com/')}&firm=${encodeURIComponent('FundedNext')}`}
                                 target="_blank"
                                 rel="sponsored nofollow noopener"
                                 className="block w-full bg-gradient-to-r from-emerald-600 via-green-500 to-emerald-500 hover:from-emerald-500 hover:via-green-400 hover:to-emerald-400 text-white font-bold text-xs sm:text-sm px-4 sm:px-6 py-2 sm:py-2.5 rounded-lg sm:rounded-xl shadow-lg hover:shadow-emerald-500/50 text-center transition-all duration-300"

@@ -420,7 +420,7 @@ const baseFirms: Firm[] = [
         rules: { maxDD: '10%', profit: '80-95%' },
         price: '$549',
         oldPrice: '$549',
-        coupon: 'REFER7DVQ',
+        coupon: 'REFUYFOQR',
         offer: '5% OFF',
         action: 'Get Funded',
         link: 'https://fundednext.com/',

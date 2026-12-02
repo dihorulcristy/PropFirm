@@ -29,7 +29,7 @@ ratings, rules, or anything else.
    e.g. `(Cyber Monday)`).
 3. If the site shows no discount: the offer is what **our** code gives.
    Our codes (keep them as `coupon` unless the firm clearly retired them):
-   - FundedNext `REFER7DVQ`, FundingPips `b5420489`, FunderPro `hgc`,
+   - FundedNext `REFUYFOQR`, FundingPips `b5420489`, FunderPro `hgc`,
      FunderPro Futures `HGC`, The Concept Trading `RESOLVE35`, Dominion Funding `PROPHUB`,
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
      Legacy Funded Futures `OG20`, TradingCult `AFF370DC`,

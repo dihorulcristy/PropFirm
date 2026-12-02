@@ -160,7 +160,7 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: '80-95%',
         price: '$549',
         oldPrice: '$549',
-        coupon: 'REFER7DVQ',
+        coupon: 'REFUYFOQR',
         offer: '5% OFF',
         link: 'https://fundednext.com/',
         logoUrl: '/logos/fundednext.png',
