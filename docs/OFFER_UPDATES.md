@@ -32,7 +32,7 @@ ratings, rules, or anything else.
    - FundedNext `REFUYFOQR`, FundingPips `b5420489`, FunderPro `hgc`,
      FunderPro Futures `HGC`, The Concept Trading `RESOLVE35`, Dominion Funding `PROPHUB`,
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
-     Legacy Funded Futures `OG20`, TradingCult `AFF370DC`,
+     TradingCult `AFF370DC`,
      MyFundedPerps `HGC`, Vest Markets `R2PROPFIRMSHUB`,
      Dominion Funding currently shows its own Black Friday code `BF2026` (40% OFF); when
      that sale ends, switch back to our code `PROPHUB` (5% OFF).

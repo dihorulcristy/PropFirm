@@ -175,7 +175,6 @@ const DEAL_ORDER = [
     'instantfunding',
     'funderpro-futures',
     'dominion-funding',
-    'legacy-funded-futures',
 ];
 
 // Firms highlighted in the "Flash Sales" sidebar

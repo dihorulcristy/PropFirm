@@ -45,11 +45,6 @@
             "discount": "30% OFF (Pro & Lite)",
             "coupon": "IF30",
             "promoText": "30% OFF Pro & Lite with code IF30 (not valid on Evolve)"
-        },
-        "legacyfundedfutures": {
-            "discount": "20% OFF",
-            "coupon": "OG20",
-            "promoText": "20% OFF Pre-Sale"
         }
     }
 }
