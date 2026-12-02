@@ -165,7 +165,7 @@ export default function Home() {
         </div>
       </main>
       <Footer lang="en" />
-      <EmailCapturePopup delay={3000} />
+      <EmailCapturePopup delay={20000} />
       <GDPRBanner />
     </div>
   );

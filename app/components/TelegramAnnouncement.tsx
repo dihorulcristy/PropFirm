@@ -8,34 +8,34 @@ import type { Locale } from '@/lib/i18n/config';
 // Translations
 const translations = {
     en: {
-        giveaway: "GIVEAWAY",
-        message: "🎁 Join our Telegram for the",
-        fundedDraw: "Funded Account Draw",
-        signUp: "Sign Up",
+        giveaway: "NEW CODES",
+        message: "🏷️ Fresh prop firm discount codes every day on our",
+        fundedDraw: "Telegram channel",
+        signUp: "Weekly Email",
         joinTelegram: "Join",
         telegram: "Telegram"
     },
     ro: {
-        giveaway: "CONCURS",
-        message: "🎁 Alătură-te pe Telegram pentru",
-        fundedDraw: "Extragerea Contului Finanțat",
-        signUp: "Înscrie-te",
+        giveaway: "CODURI NOI",
+        message: "🏷️ Coduri de reducere noi în fiecare zi pe",
+        fundedDraw: "canalul nostru de Telegram",
+        signUp: "Email Săptămânal",
         joinTelegram: "Intră pe",
         telegram: "Telegram"
     },
     es: {
-        giveaway: "SORTEO",
-        message: "🎁 Únete a nuestro Telegram para el",
-        fundedDraw: "Sorteo de Cuenta Fondeada",
-        signUp: "Regístrate",
+        giveaway: "CÓDIGOS NUEVOS",
+        message: "🏷️ Códigos de descuento nuevos cada día en nuestro",
+        fundedDraw: "canal de Telegram",
+        signUp: "Email Semanal",
         joinTelegram: "Únete a",
         telegram: "Telegram"
     },
     it: {
-        giveaway: "OMAGGIO",
-        message: "🎁 Unisciti al nostro Telegram per il",
-        fundedDraw: "Sorteggio Conto Finanziato",
-        signUp: "Iscriviti",
+        giveaway: "NUOVI CODICI",
+        message: "🏷️ Nuovi codici sconto ogni giorno sul nostro",
+        fundedDraw: "canale Telegram",
+        signUp: "Email Settimanale",
         joinTelegram: "Unisciti a",
         telegram: "Telegram"
     }

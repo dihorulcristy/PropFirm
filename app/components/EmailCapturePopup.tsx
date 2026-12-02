@@ -7,87 +7,79 @@ import type { Locale } from '@/lib/i18n/config';
 // Translations for the popup
 const translations = {
     en: {
-        limitedTimeOffer: "LIMITED TIME OFFER",
-        getYourFree: "Get Your FREE",
-        fundedAccount: "$25,000 Funded Account",
-        joinTraders: "Join",
-        tradersCount: "10,000+ traders",
-        tradersText: "who are already trading with our capital. No strings attached!",
-        instantAccess: "Instant Access",
-        keepProfits: "Keep 80% Profits",
-        scaleTo: "Scale to $200K",
-        yourFullName: "Your Full Name",
+        badge: "FREE WEEKLY DEALS",
+        titleTop: "Never Miss a",
+        titleMain: "Prop Firm Discount Code",
+        introStart: "Get the",
+        introBold: "best active codes",
+        introEnd: "and new sales from FTMO, FundedNext, Funded Futures Network and more, once a week.",
+        feature1: "Checked Codes",
+        feature2: "Weekly Email",
+        feature3: "Unsubscribe Anytime",
+        yourFullName: "Your First Name",
         yourEmail: "Your Email Address",
         processing: "Processing...",
-        claimButton: "🎯 Claim My FREE $25K Account Now",
-        secureInfo: "🔒 Your information is 100% secure and will never be shared",
-        welcomeAboard: "Welcome Aboard! 🎉",
-        checkEmail: "Check your email for instant access to your $25,000 funded account!",
-        spotsLeft: "Only 7 spots left",
-        todayOffer: "today at this offer price",
+        submitButton: "📩 Send Me the Deals",
+        secureInfo: "🔒 No spam. We never share your email. Unsubscribe anytime.",
+        successTitle: "You're subscribed! 🎉",
+        successText: "You'll get our next deals email. For new codes every day, join our Telegram.",
         error: "Something went wrong. Please try again."
     },
     ro: {
-        limitedTimeOffer: "OFERTĂ LIMITATĂ",
-        getYourFree: "Primește GRATUIT",
-        fundedAccount: "Cont Finanțat de $25,000",
-        joinTraders: "Alătură-te celor",
-        tradersCount: "10,000+ traderi",
-        tradersText: "care deja tranzacționează cu capitalul nostru. Fără obligații!",
-        instantAccess: "Acces Instant",
-        keepProfits: "Păstrezi 80% Profit",
-        scaleTo: "Scalează la $200K",
-        yourFullName: "Numele Tău Complet",
+        badge: "OFERTE SĂPTĂMÂNALE GRATUITE",
+        titleTop: "Nu mai rata niciun",
+        titleMain: "Cod de Reducere la Prop Firms",
+        introStart: "Primești",
+        introBold: "cele mai bune coduri active",
+        introEnd: "și reducerile noi de la FTMO, FundedNext, Funded Futures Network și altele, o dată pe săptămână.",
+        feature1: "Coduri Verificate",
+        feature2: "Email Săptămânal",
+        feature3: "Dezabonare Oricând",
+        yourFullName: "Prenumele Tău",
         yourEmail: "Adresa Ta de Email",
         processing: "Se procesează...",
-        claimButton: "🎯 Revendică Contul Meu GRATUIT de $25K",
-        secureInfo: "🔒 Informațiile tale sunt 100% sigure și nu vor fi partajate",
-        welcomeAboard: "Bine ai venit! 🎉",
-        checkEmail: "Verifică emailul pentru acces instant la contul tău finanțat de $25,000!",
-        spotsLeft: "Doar 7 locuri rămase",
-        todayOffer: "astăzi la acest preț",
+        submitButton: "📩 Trimite-mi Ofertele",
+        secureInfo: "🔒 Fără spam. Nu îți dăm emailul nimănui. Te poți dezabona oricând.",
+        successTitle: "Te-ai abonat! 🎉",
+        successText: "Primești următorul nostru email cu oferte. Pentru coduri noi în fiecare zi, intră pe Telegram.",
         error: "Ceva nu a funcționat. Te rugăm să încerci din nou."
     },
     es: {
-        limitedTimeOffer: "OFERTA LIMITADA",
-        getYourFree: "Obtén tu GRATIS",
-        fundedAccount: "Cuenta Financiada de $25,000",
-        joinTraders: "Únete a",
-        tradersCount: "10,000+ traders",
-        tradersText: "que ya están operando con nuestro capital. ¡Sin ataduras!",
-        instantAccess: "Acceso Instantáneo",
-        keepProfits: "Quédate 80% Beneficios",
-        scaleTo: "Escala a $200K",
-        yourFullName: "Tu Nombre Completo",
+        badge: "OFERTAS SEMANALES GRATIS",
+        titleTop: "No te pierdas ningún",
+        titleMain: "Código de Descuento de Prop Firms",
+        introStart: "Recibe",
+        introBold: "los mejores códigos activos",
+        introEnd: "y las nuevas rebajas de FTMO, FundedNext, Funded Futures Network y más, una vez por semana.",
+        feature1: "Códigos Comprobados",
+        feature2: "Email Semanal",
+        feature3: "Baja Cuando Quieras",
+        yourFullName: "Tu Nombre",
         yourEmail: "Tu Dirección de Email",
         processing: "Procesando...",
-        claimButton: "🎯 Reclamar Mi Cuenta GRATIS de $25K",
-        secureInfo: "🔒 Tu información es 100% segura y nunca será compartida",
-        welcomeAboard: "¡Bienvenido a bordo! 🎉",
-        checkEmail: "¡Revisa tu correo para acceso instantáneo a tu cuenta financiada de $25,000!",
-        spotsLeft: "Solo quedan 7 lugares",
-        todayOffer: "hoy a este precio de oferta",
+        submitButton: "📩 Envíame las Ofertas",
+        secureInfo: "🔒 Sin spam. Nunca compartimos tu email. Date de baja cuando quieras.",
+        successTitle: "¡Ya estás suscrito! 🎉",
+        successText: "Recibirás nuestro próximo email de ofertas. Para códigos nuevos cada día, únete a nuestro Telegram.",
         error: "Algo salió mal. Por favor inténtalo de nuevo."
     },
     it: {
-        limitedTimeOffer: "OFFERTA A TEMPO LIMITATO",
-        getYourFree: "Ottieni il Tuo GRATUITO",
-        fundedAccount: "Conto Finanziato da $25,000",
-        joinTraders: "Unisciti a",
-        tradersCount: "10,000+ trader",
-        tradersText: "che stanno già operando con il nostro capitale. Senza vincoli!",
-        instantAccess: "Accesso Istantaneo",
-        keepProfits: "Tieni l'80% dei Profitti",
-        scaleTo: "Scala a $200K",
-        yourFullName: "Il Tuo Nome Completo",
+        badge: "OFFERTE SETTIMANALI GRATUITE",
+        titleTop: "Non perdere nessun",
+        titleMain: "Codice Sconto per Prop Firm",
+        introStart: "Ricevi",
+        introBold: "i migliori codici attivi",
+        introEnd: "e i nuovi saldi di FTMO, FundedNext, Funded Futures Network e altri, una volta a settimana.",
+        feature1: "Codici Verificati",
+        feature2: "Email Settimanale",
+        feature3: "Disiscriviti Quando Vuoi",
+        yourFullName: "Il Tuo Nome",
         yourEmail: "Il Tuo Indirizzo Email",
         processing: "Elaborazione...",
-        claimButton: "🎯 Richiedi il Mio Conto GRATUITO da $25K Ora",
-        secureInfo: "🔒 Le tue informazioni sono al 100% sicure e non saranno mai condivise",
-        welcomeAboard: "Benvenuto a Bordo! 🎉",
-        checkEmail: "Controlla la tua email per l'accesso istantaneo al tuo conto finanziato da $25,000!",
-        spotsLeft: "Solo 7 posti rimasti",
-        todayOffer: "oggi a questo prezzo",
+        submitButton: "📩 Inviami le Offerte",
+        secureInfo: "🔒 Niente spam. Non condividiamo mai la tua email. Puoi disiscriverti quando vuoi.",
+        successTitle: "Iscrizione completata! 🎉",
+        successText: "Riceverai la nostra prossima email con le offerte. Per nuovi codici ogni giorno, unisciti al nostro Telegram.",
         error: "Qualcosa è andato storto. Per favore riprova."
     }
 };
@@ -110,8 +102,11 @@ export default function EmailCapturePopup({ onClose, delay = 3000, forceShow = f
 
     useEffect(() => {
         const hasCompletedForm = localStorage.getItem('emailPopupCompleted');
+        // Someone who closed it is not shown it again by itself for a week.
+        const dismissedAt = Number(localStorage.getItem('emailPopupDismissedAt') || 0);
+        const recentlyDismissed = Date.now() - dismissedAt < 7 * 24 * 60 * 60 * 1000;
 
-        if (!hasCompletedForm || forceShow) {
+        if (forceShow || (!hasCompletedForm && !recentlyDismissed)) {
             const timer = setTimeout(() => {
                 setIsVisible(true);
             }, delay);
@@ -121,6 +116,7 @@ export default function EmailCapturePopup({ onClose, delay = 3000, forceShow = f
     }, [delay, forceShow]);
 
     const handleClose = () => {
+        localStorage.setItem('emailPopupDismissedAt', String(Date.now()));
         setIsClosing(true);
         setTimeout(() => {
             setIsVisible(false);
@@ -194,33 +190,33 @@ export default function EmailCapturePopup({ onClose, delay = 3000, forceShow = f
                                 <>
                                     <div className="flex justify-center mb-2 sm:mb-3">
                                         <div className="inline-flex items-center px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 text-[10px] font-bold text-gray-900 shadow-lg animate-pulse">
-                                            🎁 {t.limitedTimeOffer}
+                                            🏷️ {t.badge}
                                         </div>
                                     </div>
 
                                     <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-center text-white mb-2 leading-tight">
-                                        {t.getYourFree}
+                                        {t.titleTop}
                                         <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-400 to-pink-400 text-xl sm:text-2xl md:text-3xl mt-1">
-                                            {t.fundedAccount}
+                                            {t.titleMain}
                                         </span>
                                     </h2>
 
                                     <p className="text-center text-gray-300 text-xs sm:text-sm mb-3 max-w-md mx-auto">
-                                        {t.joinTraders} <span className="font-bold text-white">{t.tradersCount}</span> {t.tradersText}
+                                        {t.introStart} <span className="font-bold text-white">{t.introBold}</span> {t.introEnd}
                                     </p>
 
                                     <div className="grid grid-cols-3 gap-2 mb-3 sm:mb-4">
                                         <div className="text-center p-2 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
-                                            <div className="text-lg sm:text-xl mb-1">⚡</div>
-                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.instantAccess}</div>
+                                            <div className="text-lg sm:text-xl mb-1">✅</div>
+                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.feature1}</div>
                                         </div>
                                         <div className="text-center p-2 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
-                                            <div className="text-lg sm:text-xl mb-1">💎</div>
-                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.keepProfits}</div>
+                                            <div className="text-lg sm:text-xl mb-1">📩</div>
+                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.feature2}</div>
                                         </div>
                                         <div className="text-center p-2 bg-white/5 rounded-lg backdrop-blur-sm border border-white/10">
-                                            <div className="text-lg sm:text-xl mb-1">🚀</div>
-                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.scaleTo}</div>
+                                            <div className="text-lg sm:text-xl mb-1">🔓</div>
+                                            <div className="text-[9px] sm:text-[10px] md:text-xs text-gray-300 leading-tight">{t.feature3}</div>
                                         </div>
                                     </div>
 
@@ -255,7 +251,7 @@ export default function EmailCapturePopup({ onClose, delay = 3000, forceShow = f
                                                     {t.processing}
                                                 </span>
                                             ) : (
-                                                t.claimButton
+                                                t.submitButton
                                             )}
                                         </button>
                                     </form>
@@ -271,20 +267,14 @@ export default function EmailCapturePopup({ onClose, delay = 3000, forceShow = f
                                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                                         </svg>
                                     </div>
-                                    <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-3">{t.welcomeAboard}</h3>
+                                    <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-3">{t.successTitle}</h3>
                                     <p className="text-gray-300 text-base sm:text-lg">
-                                        {t.checkEmail}
+                                        {t.successText}
                                     </p>
                                 </div>
                             )}
                         </div>
                     </div>
-                </div>
-
-                <div className="text-center mt-4">
-                    <p className="text-sm text-gray-300">
-                        ⏰ <span className="font-bold">{t.spotsLeft}</span> {t.todayOffer}
-                    </p>
                 </div>
             </div>
 

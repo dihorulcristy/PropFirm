@@ -766,7 +766,7 @@ const baseFirms: Firm[] = [
         coupon: 'PFH',
         offer: '80% OFF',
         action: 'Get Funded',
-        link: 'https://nexgenprotraderfunding.com/?linkId=lp_263534&sourceId=herghiligiu-cristian&tenantId=protraderfunding&affS1=instagram',
+        link: 'https://nexgenprotraderfunding.com/?linkId=lp_263534&sourceId=herghiligiu-cristian&tenantId=protraderfunding&affS1=profirmshub',
         logoUrl: '/logos/nexgen-protrader.jpg',
         capital: 100000,
         platform: ['TradingView', 'Sierra Chart', 'CQG', 'Multi Charts', 'Bluewater', 'Agenda Trader', 'ZlanTrader', 'AdvancedTS', 'MotiveWave', 'Book Map', 'Jigsaw', 'Linn Soft', 'Rocket Scooter', 'Go Charting'],
