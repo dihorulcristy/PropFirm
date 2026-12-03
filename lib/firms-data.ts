@@ -61,7 +61,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$476',
         oldPrice: '$595',
         coupon: 'No Code',
-        offer: 'Up to 30% OFF (Cyber Monday)',
+        offer: '20% OFF',
         link: 'https://join.ftmo.com/4354',
         logoUrl: '/logos/ftmo.png',
         platforms: ['MT4/5', 'cTrader', 'DXtrade'],
@@ -810,7 +810,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$136/mo',
         oldPrice: '$169/mo',
         coupon: 'No Code',
-        offer: 'Up to 30% OFF (Cyber Monday)',
+        offer: '20% OFF',
         link: 'https://join.ftmo.com/futures/4354',
         logoUrl: '/logos/ftmo.png',
         platforms: ['Futures platforms'],
@@ -837,9 +837,9 @@ export const allPropFirms: PropFirm[] = [
             es: 'FTMO Futures lleva el nombre más confiable del prop trading a los futuros. Elige un plan Growth o Pro de $50K a $150K, alcanza el objetivo de ganancia con drawdown trailing al final del día (sin trailing intradía) y obtén una cuenta Sim-Funded con 90% de división, pagos cada 4 días, trading de noticias permitido, sin tarifa de activación y sin regla de consistencia una vez financiado. Cyber Monday: hasta 30% de descuento.'
         },
         pros: {
-            en: ['Up to 30% OFF (Cyber Monday)', 'Backed by FTMO ($650M+ paid since 2015)', '90% payout ratio', 'EOD drawdown, no intraday trailing', 'No consistency rule when Sim-Funded', 'Payouts every 4 days', 'No activation fee'],
-            ro: ['Până la 30% reducere (Cyber Monday)', 'Susținut de FTMO ($650M+ plătiți din 2015)', '90% împărțire profit', 'Drawdown EOD, fără trailing intraday', 'Fără regulă de consistență pe contul finanțat', 'Plăți la fiecare 4 zile', 'Fără taxă de activare'],
-            es: ['Hasta 30% de descuento (Cyber Monday)', 'Respaldado por FTMO ($650M+ pagados desde 2015)', '90% de división de ganancias', 'Drawdown EOD, sin trailing intradía', 'Sin regla de consistencia en Sim-Funded', 'Pagos cada 4 días', 'Sin tarifa de activación']
+            en: ['20% OFF', 'Backed by FTMO ($650M+ paid since 2015)', '90% payout ratio', 'EOD drawdown, no intraday trailing', 'No consistency rule when Sim-Funded', 'Payouts every 4 days', 'No activation fee'],
+            ro: ['20% reducere', 'Susținut de FTMO ($650M+ plătiți din 2015)', '90% împărțire profit', 'Drawdown EOD, fără trailing intraday', 'Fără regulă de consistență pe contul finanțat', 'Plăți la fiecare 4 zile', 'Fără taxă de activare'],
+            es: ['20% de descuento', 'Respaldado por FTMO ($650M+ pagados desde 2015)', '90% de división de ganancias', 'Drawdown EOD, sin trailing intradía', 'Sin regla de consistencia en Sim-Funded', 'Pagos cada 4 días', 'Sin tarifa de activación']
         },
         cons: {
             en: ['Monthly subscription pricing', '40% consistency rule during evaluation', 'Payout caps per request (Growth from $2,500)', 'Max 3 Sim-Funded accounts'],
