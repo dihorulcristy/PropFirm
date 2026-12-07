@@ -163,7 +163,6 @@ const DEAL_ORDER = [
     'ftmo-futures',
     'funded-trader-markets',
     'straightprop',
-    'myfundedperps',
     'funded-trader-markets-perps',
     'vest-markets',
     'breakout',

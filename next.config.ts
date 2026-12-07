@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/:lang(en|ro|es|it)/prop-firm/:slug(dnafunded|spiceprop|qtfunded|fundedelite|legacy-funded-futures)',
+        source: '/:lang(en|ro|es|it)/prop-firm/:slug(dnafunded|spiceprop|qtfunded|fundedelite|legacy-funded-futures|myfundedperps)',
         destination: '/:lang/coupons',
         permanent: true,
       },

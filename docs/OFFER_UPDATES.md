@@ -33,7 +33,7 @@ ratings, rules, or anything else.
      FunderPro Futures `HGC`, The Concept Trading `RESOLVE35`, Dominion Funding `PROPHUB`,
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
      TradingCult `AFF370DC`,
-     MyFundedPerps `HGC`, Vest Markets `R2PROPFIRMSHUB`,
+     Vest Markets `R2PROPFIRMSHUB`,
      Breakout has no code: our referral link (`?ref=C959059`) gives 5% OFF the first
      evaluation, so keep `coupon` = `No Code (Auto-Applied)` and the link unchanged;
      prices in `capitalPricing` are the 1-Step Pro plan (breakoutprop.com/pricing).

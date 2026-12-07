@@ -651,55 +651,6 @@ export const allPropFirms: PropFirm[] = [
         }
     },
     {
-        id: 23,
-        slug: 'myfundedperps',
-        name: 'MyFundedPerps',
-        rating: 4.6,
-        verified: true,
-        maxDD: '3-6% Static',
-        profitSplit: '80-95%',
-        price: '$57',
-        oldPrice: '$95',
-        coupon: 'HGC',
-        offer: '40% OFF',
-        link: 'https://myfundedperpetuals.com/@HGC',
-        logoUrl: '/logos/myfundedperps.png',
-        platforms: ['MFP Web Terminal', 'API / MCP'],
-        challengeType: '1-Step',
-        marketType: 'perpetuals',
-        features: {
-            instantFunding: true,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: false,
-            usaAccepted: false,
-            noTimeLimit: true,
-            weeklyPayouts: true,
-        },
-        payoutDays: 1,
-        capitalPricing: {
-            5000: { price: '$29', oldPrice: '$49' },
-            10000: { price: '$57', oldPrice: '$95' },
-            25000: { price: '$149', oldPrice: '$249' },
-            50000: { price: '$297', oldPrice: '$495' },
-        },
-        description: {
-            en: 'MyFundedPerps is a perpetual-futures prop firm built by the team behind My Funded Futures. Choose a 1-Step evaluation (Select, Signature or Elite) or a Direct funded account, and trade crypto, stock, commodity, index and forex perpetuals on a web terminal with prices from Hyperliquid and Binance. Static drawdown, no minimum trading days, no time limit, no consistency rule and up to 90% profit split (95% on Direct). Use code HGC for 40% OFF.',
-            ro: 'MyFundedPerps este o firmă prop pentru perpetual futures construită de echipa din spatele My Funded Futures. Alegi o evaluare 1-Step (Select, Signature sau Elite) sau un cont Direct finanțat și tranzacționezi perpetuals pe crypto, acțiuni, mărfuri, indici și forex într-un terminal web cu prețuri de la Hyperliquid și Binance. Drawdown static, fără zile minime, fără limită de timp, fără regulă de consistență și până la 90% împărțire profit (95% pe Direct). Folosește codul HGC pentru 40% reducere.',
-            es: 'MyFundedPerps es una firma prop de futuros perpetuos creada por el equipo de My Funded Futures. Elige una evaluación 1-Step (Select, Signature o Elite) o una cuenta Direct financiada y opera perpetuos de cripto, acciones, materias primas, índices y forex en una terminal web con precios de Hyperliquid y Binance. Drawdown estático, sin días mínimos, sin límite de tiempo, sin regla de consistencia y hasta 90% de división de ganancias (95% en Direct). Usa el código HGC para un 40% de descuento.'
-        },
-        pros: {
-            en: ['40% OFF with code HGC', 'Built by the My Funded Futures team', 'Static drawdown (does not trail)', 'No consistency rule', 'No minimum days or time limit', 'Elite: withdraw anytime', 'Up to 95% split on Direct accounts', 'API / MCP access for algo traders'],
-            ro: ['40% reducere cu codul HGC', 'Construită de echipa My Funded Futures', 'Drawdown static (nu urmărește profitul)', 'Fără regulă de consistență', 'Fără zile minime sau limită de timp', 'Elite: retragi oricând', 'Până la 95% split pe conturile Direct', 'Acces API / MCP pentru algo traderi'],
-            es: ['40% de descuento con el código HGC', 'Creada por el equipo de My Funded Futures', 'Drawdown estático (no sigue las ganancias)', 'Sin regla de consistencia', 'Sin días mínimos ni límite de tiempo', 'Elite: retira cuando quieras', 'Hasta 95% en cuentas Direct', 'Acceso API / MCP para traders algorítmicos']
-        },
-        cons: {
-            en: ['Simulated trading (real payouts)', '80% default split (90% is a paid add-on)', 'Trading fees + hourly swaps', 'Funded accounts must trade every 7 days'],
-            ro: ['Tranzacționare simulată (plăți reale)', 'Split implicit 80% (90% este add-on plătit)', 'Comisioane + swap orar', 'Conturile finanțate trebuie tranzacționate la 7 zile'],
-            es: ['Trading simulado (pagos reales)', 'División por defecto 80% (90% es un extra de pago)', 'Comisiones + swaps por hora', 'Las cuentas financiadas deben operar cada 7 días']
-        }
-    },
-    {
         id: 24,
         slug: 'funded-trader-markets',
         name: 'Funded Trader Markets',
