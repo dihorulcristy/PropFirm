@@ -17,13 +17,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const currentPath = `/${lang}/blog/${slug}`;
 
     const titles: Record<string, string> = {
-        en: 'What Is a Prop Firm Account? Complete Guide 2026 | ProFirmsHub',
+        // Search Console: "prop firm account", "prop account", "prop trading account" (position ~16)
+        en: 'Prop Firm Account Explained: How a Prop Trading Account Works (2026)',
         ro: 'Ce Este un Cont la o Firmă Prop? Ghid Complet 2026 | ProFirmsHub',
         es: '¿Qué es una Cuenta de Firma Prop? Guía Completa 2026 | ProFirmsHub',
     };
 
     const descriptions: Record<string, string> = {
-        en: 'Learn what a prop firm account is, how it works, types of accounts, benefits, risks, and how to choose the right firm. Complete guide with FAQs.',
+        en: 'What a prop firm account (prop trading account) is, how the challenge and funded stages work, what it costs, the risks, and how to choose a firm. Guide with FAQ.',
         ro: 'Află ce este un cont prop firm, cum funcționează, tipurile de conturi, beneficii, riscuri și cum să alegi firma potrivită. Ghid complet cu FAQ.',
         es: 'Aprende qué es una cuenta de firma prop, cómo funciona, tipos de cuentas, beneficios, riesgos y cómo elegir la firma correcta. Guía completa con FAQ.',
     };

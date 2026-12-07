@@ -7,7 +7,7 @@ import type { Locale } from '@/lib/i18n/config';
 import type { Metadata } from 'next';
 import { getFirmBySlug, getAllFirmSlugs, pageTranslations, allPropFirms } from '@/lib/firms-data';
 import CopyCouponButton from '../../../components/CopyCouponButton';
-import { getDiscountPage } from '@/lib/discount-pages';
+import { discountPath } from '@/lib/discount-registry';
 import { notFound } from 'next/navigation';
 
 interface PageProps {
@@ -90,7 +90,7 @@ export default async function PropFirmPage({ params }: PageProps) {
     const homeLink = `/${lang}`;
     // Through our tracker, like the comparison table, so clicks here count in the admin.
     const trackedLink = `/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`;
-    const discountPage = lang === 'ro' && getDiscountPage(firm.slug) ? `/ro/cod-reducere/${firm.slug}` : null;
+    const discountPage = discountPath(lang, firm.slug);
 
     // Get related firms (same market type, exclude current)
     const relatedFirms = allPropFirms
@@ -203,7 +203,7 @@ export default async function PropFirmPage({ params }: PageProps) {
                                 </a>
                                 {discountPage && (
                                     <Link href={discountPage} className="text-center text-emerald-400 hover:text-emerald-300 text-sm underline">
-                                        Cod reducere {firm.name}: cum îl aplici
+                                        {lang === 'ro' ? `Cod reducere ${firm.name}: cum îl aplici` : `${firm.name} discount code: how to use it`}
                                     </Link>
                                 )}
                                 <span className="text-center text-slate-400 text-sm">

@@ -1,4 +1,6 @@
-// Romanian "cod reducere <firm>" landing pages (/ro/cod-reducere/<slug>).
+// Discount-code landing pages: shared types/helpers + the Romanian content
+// (/ro/cod-reducere/<slug>). English content is in discount-pages-en.ts, and
+// discount-registry.ts ties the languages together.
 // Offers, codes and prices are NOT written here: they come from lib/firms-data.ts,
 // so the daily offer update keeps these pages correct. Only evergreen text lives here.
 import type { PropFirm } from '@/lib/firms-data';
@@ -30,7 +32,7 @@ export function offerRo(offer: string): string {
         .replace(/\bBOGO\b/g, 'BOGO (1+1 gratis)');
 }
 
-function cheapest(firm: PropFirm): { size: string; price: string } | null {
+export function cheapest(firm: PropFirm): { size: string; price: string } | null {
     const entries = Object.entries(firm.capitalPricing)
         .map(([size, p]) => ({ size: Number(size), price: p.price, value: parseFloat(p.price.replace(/[^0-9.]/g, '')) }))
         .filter((e) => !Number.isNaN(e.value))
@@ -50,7 +52,7 @@ const commonFaqs = (firm: PropFirm): DiscountFaq[] => [
     },
 ];
 
-export const discountPages: DiscountPageContent[] = [
+export const discountPagesRo: DiscountPageContent[] = [
     {
         slug: 'ftmo',
         intro: (firm, offer) => [
@@ -154,7 +156,3 @@ export const discountPages: DiscountPageContent[] = [
         ],
     },
 ];
-
-export function getDiscountPage(slug: string): DiscountPageContent | undefined {
-    return discountPages.find((p) => p.slug === slug);
-}

@@ -545,9 +545,9 @@ export const allPropFirms: PropFirm[] = [
             es: ['Traders de EE.UU. aceptados', 'Precios iniciales bajos', 'Múltiples plataformas', 'Sin límite de tiempo', 'Pagos crypto']
         },
         cons: {
-            en: ['Only 80% profit split', 'No current discount', '14-day payout cycle'],
-            ro: ['Doar 80% împărțire profit', 'Fără reducere curentă', 'Ciclu de plată de 14 zile'],
-            es: ['Solo 80% división de ganancias', 'Sin descuento actual', 'Ciclo de pago de 14 días']
+            en: ['Only 80% profit split', 'Discount code not valid on every program', '14-day payout cycle'],
+            ro: ['Doar 80% împărțire profit', 'Codul de reducere nu e valabil pe toate programele', 'Ciclu de plată de 14 zile'],
+            es: ['Solo 80% división de ganancias', 'El código no es válido en todos los programas', 'Ciclo de pago de 14 días']
         }
     },
     {
