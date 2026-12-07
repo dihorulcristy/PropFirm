@@ -34,6 +34,9 @@ ratings, rules, or anything else.
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
      TradingCult `AFF370DC`,
      MyFundedPerps `HGC`, Vest Markets `R2PROPFIRMSHUB`,
+     Breakout has no code: our referral link (`?ref=C959059`) gives 5% OFF the first
+     evaluation, so keep `coupon` = `No Code (Auto-Applied)` and the link unchanged;
+     prices in `capitalPricing` are the 1-Step Pro plan (breakoutprop.com/pricing).
      Dominion Funding currently shows its own Black Friday code `BF2026` (40% OFF); when
      that sale ends, switch back to our code `PROPHUB` (5% OFF).
      StraightProp `LAUNCH` (the firm's own 30% launch code; when the launch offer ends,

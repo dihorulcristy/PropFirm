@@ -166,6 +166,7 @@ const DEAL_ORDER = [
     'myfundedperps',
     'funded-trader-markets-perps',
     'vest-markets',
+    'breakout',
     'nexgen-protrader-funding',
     'tradingcult',
     'the-concept-trading',

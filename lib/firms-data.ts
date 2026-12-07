@@ -800,6 +800,57 @@ export const allPropFirms: PropFirm[] = [
         }
     },
     {
+        id: 28,
+        slug: 'breakout',
+        name: 'Breakout',
+        rating: 4.7,
+        verified: true,
+        maxDD: '5% Static',
+        profitSplit: '80-90%',
+        price: '$65',
+        oldPrice: '$65',
+        coupon: 'No Code (Auto-Applied)',
+        offer: '5% OFF (first evaluation)',
+        link: 'https://portal.breakoutprop.com/buy-evaluation?ref=C959059',
+        logoUrl: '/logos/breakout.svg',
+        platforms: ['Breakout Terminal'],
+        challengeType: '1-Step',
+        marketType: 'perpetuals',
+        features: {
+            instantFunding: false,
+            hftAllowed: false,
+            newsTrading: true,
+            cryptoPayout: true,
+            usaAccepted: false,
+            noTimeLimit: true,
+            weeklyPayouts: true,
+        },
+        payoutDays: 1,
+        capitalPricing: {
+            5000: { price: '$33', oldPrice: '$33' },
+            10000: { price: '$65', oldPrice: '$65' },
+            25000: { price: '$150', oldPrice: '$150' },
+            50000: { price: '$280', oldPrice: '$280' },
+            100000: { price: '$545', oldPrice: '$545' },
+            200000: { price: '$1,090', oldPrice: '$1,090' },
+        },
+        description: {
+            en: 'Breakout is a crypto-native prop firm owned by Kraken. You pay a one-time fee for a 1-Step evaluation (Turbo, Pro or Classic) from $5K up to $200K and trade 63 perpetual markets 24/7 (BTC, ETH, SOL, the Nasdaq 100, the S&P 500, gold and oil) with up to 10x leverage on the Breakout terminal. 3% daily loss, 3-6% static max drawdown, 9-12% profit target, no time limit and no minimum trading days. Payouts on demand in USDC from $50, with an 80% split or 90% if you upgrade at checkout. Prices shown are for the 1-Step Pro plan. Our link gives you 5% OFF your first evaluation, applied automatically.',
+            ro: 'Breakout este o firmă prop crypto deținută de Kraken. Plătești o singură dată pentru o evaluare 1-Step (Turbo, Pro sau Classic) de la $5K până la $200K și tranzacționezi 63 de piețe perpetuals 24/7 (BTC, ETH, SOL, Nasdaq 100, S&P 500, aur și petrol), cu levier de până la 10x, pe terminalul Breakout. Pierdere zilnică 3%, drawdown maxim static 3-6%, țintă de profit 9-12%, fără limită de timp și fără zile minime. Plăți la cerere în USDC, de la $50, cu split de 80% sau 90% dacă faci upgrade la checkout. Prețurile afișate sunt pentru planul 1-Step Pro. Linkul nostru îți dă 5% reducere la prima evaluare, aplicată automat.',
+            es: 'Breakout es una firma prop cripto propiedad de Kraken. Pagas una sola vez por una evaluación 1-Step (Turbo, Pro o Classic) de $5K a $200K y operas 63 mercados perpetuos 24/7 (BTC, ETH, SOL, Nasdaq 100, S&P 500, oro y petróleo) con apalancamiento de hasta 10x en el terminal de Breakout. Pérdida diaria del 3%, drawdown máximo estático del 3-6%, objetivo del 9-12%, sin límite de tiempo ni días mínimos. Pagos bajo demanda en USDC desde $50, con división del 80% o del 90% si la mejoras al pagar. Los precios mostrados son del plan 1-Step Pro. Nuestro enlace te da un 5% de descuento en tu primera evaluación, aplicado automáticamente.'
+        },
+        pros: {
+            en: ['Owned by Kraken', 'One-time fee from $20 (Turbo $5K)', 'On-demand USDC payouts, $50 minimum', 'Static drawdown, no consistency rule', 'No time limit or minimum trading days', '63 markets 24/7: crypto, indices, metals, oil', 'Accounts up to $200K'],
+            ro: ['Deținută de Kraken', 'Taxă unică de la $20 (Turbo $5K)', 'Plăți la cerere în USDC, minim $50', 'Drawdown static, fără regulă de consistență', 'Fără limită de timp sau zile minime', '63 de piețe 24/7: crypto, indici, metale, petrol', 'Conturi de până la $200K'],
+            es: ['Propiedad de Kraken', 'Pago único desde $20 (Turbo $5K)', 'Pagos bajo demanda en USDC, mínimo $50', 'Drawdown estático, sin regla de consistencia', 'Sin límite de tiempo ni días mínimos', '63 mercados 24/7: cripto, índices, metales, petróleo', 'Cuentas de hasta $200K']
+        },
+        cons: {
+            en: ['Only a 5% discount (first evaluation)', '90% split costs extra at checkout', '3% daily loss on every plan', 'Leverage capped at 10x (2-5x on many altcoins)'],
+            ro: ['Doar 5% reducere (prima evaluare)', 'Split-ul de 90% costă în plus la checkout', 'Pierdere zilnică de 3% pe toate planurile', 'Levier maxim 10x (2-5x pe multe altcoin-uri)'],
+            es: ['Solo 5% de descuento (primera evaluación)', 'La división del 90% cuesta extra al pagar', 'Pérdida diaria del 3% en todos los planes', 'Apalancamiento máximo 10x (2-5x en muchas altcoins)']
+        }
+    },
+    {
         id: 26,
         slug: 'ftmo-futures',
         name: 'FTMO Futures',
