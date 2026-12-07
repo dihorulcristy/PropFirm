@@ -935,7 +935,7 @@ const baseFirms: Firm[] = [
         offer: '5% OFF (first evaluation)',
         action: 'Get Funded',
         link: 'https://portal.breakoutprop.com/buy-evaluation?ref=C959059',
-        logoUrl: '/logos/breakout.svg',
+        logoUrl: '/logos/breakout.png',
         capital: 10000,
         platform: ['Breakout Terminal'],
         challengeType: '1-Step',

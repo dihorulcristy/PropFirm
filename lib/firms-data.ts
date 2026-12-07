@@ -812,7 +812,7 @@ export const allPropFirms: PropFirm[] = [
         coupon: 'No Code (Auto-Applied)',
         offer: '5% OFF (first evaluation)',
         link: 'https://portal.breakoutprop.com/buy-evaluation?ref=C959059',
-        logoUrl: '/logos/breakout.svg',
+        logoUrl: '/logos/breakout.png',
         platforms: ['Breakout Terminal'],
         challengeType: '1-Step',
         marketType: 'perpetuals',
