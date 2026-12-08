@@ -25,8 +25,8 @@ const translations = {
         discount5: "5% DISCOUNT",
         challengeAccounts: "CHALLENGE ACCOUNTS",
         nowJust: "now just",
-        ffnOff: "70% OFF Nexus Connect",
-        ffnBogo: "or 50% OFF + Buy 1 Get 1 FREE on MAX accounts"
+        ffnOff: "60% OFF Steady & Max (Winter Holiday Sale)",
+        ffnBogo: "with code NEXUS"
     },
     ro: {
         forex: "FOREX",

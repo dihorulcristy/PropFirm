@@ -459,7 +459,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$104.40',
         oldPrice: '$348',
         coupon: 'NEXUS',
-        offer: '70% OFF (Nexus) / 50% OFF + BOGO (MAX)',
+        offer: '60% OFF (Winter Holiday Sale)',
         link: 'https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN',
         logoUrl: '/logos/funded-futures-network.png',
         platforms: ['Nexus Trader', 'Rithmic', 'DeepCharts', 'Quantower', 'MotiveWave', 'EdgeProX'],
@@ -483,14 +483,14 @@ export const allPropFirms: PropFirm[] = [
             250000: { price: '$197.40', oldPrice: '$658' },
         },
         description: {
-            en: 'Funded Futures Network is a top-rated futures prop firm with same-day payouts and up to 90% profit split (STEADY accounts). They use EOD (End-of-Day) drawdown — the most trader-friendly type — and have an average support response time of just 10 seconds. With 300,000+ accounts and $57M+ paid out, FFN is one of the most trusted firms for futures traders. Use code NEXUS for 70% off Nexus Connect evaluations or 50% OFF + Buy 1 Get 1 Free on MAX accounts.',
-            ro: 'Funded Futures Network este o firmă prop de top pentru futures cu plăți în aceeași zi și până la 90% împărțire profit (conturi STEADY). Folosesc drawdown EOD (End-of-Day) — cel mai favorabil tip pentru traderi — și au un timp mediu de răspuns suport de doar 10 secunde. Cu peste 300.000 de conturi și $57M+ plătiți, FFN este una dintre cele mai de încredere firme. Folosiți codul NEXUS pentru 70% reducere la evaluările Nexus Connect sau 50% OFF + BOGO pe conturi MAX.',
-            es: 'Funded Futures Network es una firma prop de futuros de primer nivel con pagos el mismo día y hasta 90% de división de ganancias (cuentas STEADY). Usan drawdown EOD (End-of-Day) — el tipo más amigable para traders — y tienen un tiempo promedio de respuesta de soporte de solo 10 segundos. Con más de 300,000 cuentas y $57M+ pagados, FFN es una de las firmas más confiables. Usa el código NEXUS para 70% de descuento en evaluaciones Nexus Connect o 50% OFF + BOGO en cuentas MAX.'
+            en: 'Funded Futures Network is a top-rated futures prop firm with same-day payouts and up to 90% profit split (STEADY accounts). They use EOD (End-of-Day) drawdown — the most trader-friendly type — and have an average support response time of just 10 seconds. With 300,000+ accounts and $57M+ paid out, FFN is one of the most trusted firms for futures traders. Use code NEXUS for 60% off Steady and Max accounts (Winter Holiday Sale).',
+            ro: 'Funded Futures Network este o firmă prop de top pentru futures cu plăți în aceeași zi și până la 90% împărțire profit (conturi STEADY). Folosesc drawdown EOD (End-of-Day) — cel mai favorabil tip pentru traderi — și au un timp mediu de răspuns suport de doar 10 secunde. Cu peste 300.000 de conturi și $57M+ plătiți, FFN este una dintre cele mai de încredere firme. Folosiți codul NEXUS pentru 60% reducere la conturile Steady și Max (Winter Holiday Sale).',
+            es: 'Funded Futures Network es una firma prop de futuros de primer nivel con pagos el mismo día y hasta 90% de división de ganancias (cuentas STEADY). Usan drawdown EOD (End-of-Day) — el tipo más amigable para traders — y tienen un tiempo promedio de respuesta de soporte de solo 10 segundos. Con más de 300,000 cuentas y $57M+ pagados, FFN es una de las firmas más confiables. Usa el código NEXUS para 60% de descuento en cuentas Steady y Max (Winter Holiday Sale).'
         },
         pros: {
-            en: ['70% OFF with code NEXUS (Nexus platform)', '50% OFF + BOGO on MAX accounts', 'Same-day payouts', 'Up to 90% profit split (STEADY)', 'EOD drawdown (most trader-friendly)', 'Avg. 10 sec support response', '300,000+ accounts funded', 'Skip-the-eval / Instant funded option', 'USA accepted'],
-            ro: ['70% reducere cu codul NEXUS (platforma Nexus)', '50% reducere + BOGO pe conturile MAX', 'Plăți în aceeași zi', 'Până la 90% împărțire profit (STEADY)', 'Drawdown EOD (cel mai favorabil)', 'Suport cu răspuns mediu de 10 sec', '300.000+ conturi finanțate', 'Opțiune Skip-the-eval disponibilă', 'SUA acceptat'],
-            es: ['70% descuento con código NEXUS (plataforma Nexus)', '50% descuento + BOGO en cuentas MAX', 'Pagos el mismo día', 'Hasta 90% división de ganancias (STEADY)', 'Drawdown EOD (más amigable para traders)', 'Tiempo de respuesta de soporte de 10 seg', '300,000+ cuentas financiadas', 'Opción Skip-the-eval disponible', 'EE.UU. aceptado']
+            en: ['60% OFF with code NEXUS (Winter Holiday Sale)', 'Same-day payouts', 'Up to 90% profit split (STEADY)', 'EOD drawdown (most trader-friendly)', 'Avg. 10 sec support response', '300,000+ accounts funded', 'Skip-the-eval / Instant funded option', 'USA accepted'],
+            ro: ['60% reducere cu codul NEXUS (Winter Holiday Sale)', 'Plăți în aceeași zi', 'Până la 90% împărțire profit (STEADY)', 'Drawdown EOD (cel mai favorabil)', 'Suport cu răspuns mediu de 10 sec', '300.000+ conturi finanțate', 'Opțiune Skip-the-eval disponibilă', 'SUA acceptat'],
+            es: ['60% descuento con código NEXUS (Winter Holiday Sale)', 'Pagos el mismo día', 'Hasta 90% división de ganancias (STEADY)', 'Drawdown EOD (más amigable para traders)', 'Tiempo de respuesta de soporte de 10 seg', '300,000+ cuentas financiadas', 'Opción Skip-the-eval disponible', 'EE.UU. aceptado']
         },
         cons: {
             en: ['Futures only (no forex)', 'Minimum payout $500', 'Consistency rule (40% on MAX / 52% on STEADY)', 'Live review triggers after 4 payouts per account'],

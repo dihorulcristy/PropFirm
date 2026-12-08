@@ -388,7 +388,7 @@ export default function BestPropFirmsUSAPage() {
                                 <div className="text-4xl mb-2">📊</div>
                                 <h3 className="text-lg font-bold text-white mb-1">Best Futures</h3>
                                 <div className="text-emerald-400 font-bold mb-1">Funded Futures Network</div>
-                                <div className="text-xs text-slate-400 mb-2">70% OFF with code NEXUS</div>
+                                <div className="text-xs text-slate-400 mb-2">60% OFF with code NEXUS</div>
                                 <a
                                     href="https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN"
                                     target="_blank"
