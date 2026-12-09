@@ -95,7 +95,7 @@ Getting paid quickly is crucial. Some firms pay in 24 hours, others take 60+ day
 - **Minimum**: $100
 - **Frequency**: Bi-weekly
 - **Rating**: 4.8/5
-- **Discount**: up to 62% OFF (code: AFF370DC)
+- **Discount**: 15% OFF (code: CULT15)
 - [Get Funded →](https://pro.tradingcult.com?ref=AFF370DC)
 
 ---
@@ -465,7 +465,7 @@ Result: Income every week!
 
 ### Best Value + Speed:
 1. **FunderPro** - 1 day + 20% OFF
-2. **TradingCult** - 7 days + up to 62% OFF
+2. **TradingCult** - 7 days + 15% OFF
 3. **The Concept Trading** - 2 days + 35% OFF
 
 ---

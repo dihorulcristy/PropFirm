@@ -25,17 +25,17 @@ const beginnerFirms = [
         rank: 1,
         name: 'TradingCult',
         badge: '🥇 Best Overall',
-        price: '$59',
+        price: '$89',
         accountSize: '10K',
         profitSplit: '95%',
         maxDD: '10%',
         payoutDays: 7,
-        usaAccepted: true,
-        discount: 'Up to 62% OFF (Black Friday)',
-        coupon: 'AFF370DC',
+        usaAccepted: false,
+        discount: '15% OFF',
+        coupon: 'CULT15',
         link: 'https://pro.tradingcult.com?ref=AFF370DC',
         bestFor: 'Complete beginners who want affordable pricing with high profit splits',
-        pros: ['Up to 95% profit split', 'USA traders accepted', 'Instant funding option', 'No time limit'],
+        pros: ['Up to 95% profit split', '1-Step, 2-Step and Instant accounts', 'Instant funding option', 'No time limit'],
     },
     {
         rank: 2,
@@ -371,7 +371,7 @@ export default function BestForBeginnersPage() {
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-500 transition"
                                 >
-                                    Up to 62% OFF →
+                                    15% OFF →
                                 </a>
                             </div>
                             <div className="text-center">

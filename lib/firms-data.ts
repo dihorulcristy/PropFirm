@@ -108,13 +108,13 @@ export const allPropFirms: PropFirm[] = [
         verified: true,
         maxDD: '10%',
         profitSplit: 'Up to 95%',
-        price: '$499',
-        oldPrice: '$499',
-        coupon: 'AFF370DC',
-        offer: 'Up to 62% OFF (Black Friday)',
+        price: '$459',
+        oldPrice: '$459',
+        coupon: 'CULT15',
+        offer: '15% OFF',
         link: 'https://pro.tradingcult.com?ref=AFF370DC',
         logoUrl: '/logos/tradingcult.png',
-        platforms: ['MT4'],
+        platforms: ['MT5'],
         challengeType: '2-Step',
         marketType: 'forex',
         features: {
@@ -122,17 +122,17 @@ export const allPropFirms: PropFirm[] = [
             hftAllowed: false,
             newsTrading: true,
             cryptoPayout: true,
-            usaAccepted: true,
+            usaAccepted: false,
             noTimeLimit: true,
             weeklyPayouts: false,
         },
         payoutDays: 14,
         capitalPricing: {
-            10000: { price: '$99', oldPrice: '$99' },
-            25000: { price: '$199', oldPrice: '$199' },
-            50000: { price: '$299', oldPrice: '$299' },
-            100000: { price: '$499', oldPrice: '$499' },
-            200000: { price: '$999', oldPrice: '$999' },
+            5000: { price: '$25', oldPrice: '$25' },
+            10000: { price: '$89', oldPrice: '$89' },
+            25000: { price: '$259', oldPrice: '$259' },
+            100000: { price: '$459', oldPrice: '$459' },
+            200000: { price: '$899', oldPrice: '$899' },
         },
         description: {
             en: 'TradingCult offers some of the best value in prop trading with up to 95% profit split and competitive pricing. Known for fast payouts and instant funding options.',
@@ -140,14 +140,14 @@ export const allPropFirms: PropFirm[] = [
             es: 'TradingCult ofrece algunos de los mejores valores en prop trading con hasta 95% de división de ganancias y precios competitivos. Conocido por pagos rápidos y opciones de financiación instantánea.'
         },
         pros: {
-            en: ['Up to 95% profit split', 'USA traders accepted', 'Instant funding available', 'Competitive pricing', 'Fast payouts'],
-            ro: ['Până la 95% împărțire profit', 'Traderi din SUA acceptați', 'Finanțare instantă disponibilă', 'Prețuri competitive', 'Plăți rapide'],
-            es: ['Hasta 95% división de ganancias', 'Traders de EE.UU. aceptados', 'Financiación instantánea disponible', 'Precios competitivos', 'Pagos rápidos']
+            en: ['Up to 95% profit split', '1-Step, 2-Step and Instant accounts', 'Instant funding available', 'Competitive pricing', 'Fast payouts'],
+            ro: ['Până la 95% împărțire profit', 'Conturi 1-Step, 2-Step și Instant', 'Finanțare instantă disponibilă', 'Prețuri competitive', 'Plăți rapide'],
+            es: ['Hasta 95% división de ganancias', 'Cuentas 1-Step, 2-Step e Instant', 'Financiación instantánea disponible', 'Precios competitivos', 'Pagos rápidos']
         },
         cons: {
-            en: ['MT4 only', 'Newer firm', 'Less established reputation'],
-            ro: ['Doar MT4', 'Firmă mai nouă', 'Reputație mai puțin stabilită'],
-            es: ['Solo MT4', 'Firma más nueva', 'Reputación menos establecida']
+            en: ['MT5 only', 'Not available in the USA', 'Newer firm'],
+            ro: ['Doar MT5', 'Nu este disponibil în SUA', 'Firmă mai nouă'],
+            es: ['Solo MT5', 'No disponible en EE.UU.', 'Firma más nueva']
         }
     },
     {
@@ -265,7 +265,7 @@ export const allPropFirms: PropFirm[] = [
         offer: '20% OFF',
         link: 'https://funderpro.cxclick.com/visit/?bta=35241&nci=5350',
         logoUrl: '/logos/funderpro.png',
-        platforms: ['TradeLocker', 'MT4', 'MT5', 'cTrader'],
+        platforms: ['TradeLocker', 'MT5', 'cTrader'],
         challengeType: '2-Step',
         marketType: 'forex',
         features: {
@@ -314,7 +314,7 @@ export const allPropFirms: PropFirm[] = [
         offer: '35% OFF',
         link: 'https://theconcepttrading.com/ref/1837/',
         logoUrl: '/logos/the-trading-concept.jpg',
-        platforms: ['MT4', 'MT5'],
+        platforms: ['MT5', 'TradeLocker'],
         challengeType: '2-Step',
         marketType: 'forex',
         features: {
@@ -333,14 +333,14 @@ export const allPropFirms: PropFirm[] = [
             100000: { price: '$997', oldPrice: '$997' },
         },
         description: {
-            en: 'The Concept Trading is known for instant funding options and accepting USA traders. They use a static drawdown which some traders prefer for better risk management.',
-            ro: 'The Concept Trading este cunoscut pentru opțiuni de finanțare instantă și acceptarea traderilor din SUA. Folosesc un drawdown static pe care unii traderi îl preferă pentru un management mai bun al riscului.',
-            es: 'The Concept Trading es conocido por opciones de financiación instantánea y aceptar traders de EE.UU. Usan un drawdown estático que algunos traders prefieren para mejor gestión de riesgo.'
+            en: 'The Concept Trading is known for instant funding options and accepting USA traders on TradeLocker. They use a static drawdown which some traders prefer for better risk management.',
+            ro: 'The Concept Trading este cunoscut pentru opțiuni de finanțare instantă și acceptarea traderilor din SUA pe TradeLocker. Folosesc un drawdown static pe care unii traderi îl preferă pentru un management mai bun al riscului.',
+            es: 'The Concept Trading es conocido por opciones de financiación instantánea y aceptar traders de EE.UU. en TradeLocker. Usan un drawdown estático que algunos traders prefieren para mejor gestión de riesgo.'
         },
         pros: {
-            en: ['USA traders accepted', 'Instant funding option', 'Static drawdown', 'Fast 2-day payouts', '35% discount available'],
-            ro: ['Traderi din SUA acceptați', 'Opțiune de finanțare instantă', 'Drawdown static', 'Plăți rapide în 2 zile', '35% reducere disponibilă'],
-            es: ['Traders de EE.UU. aceptados', 'Opción de financiación instantánea', 'Drawdown estático', 'Pagos rápidos en 2 días', '35% descuento disponible']
+            en: ['USA traders accepted (TradeLocker)', 'Instant funding option', 'Static drawdown', 'Fast 2-day payouts', '35% discount available'],
+            ro: ['Traderi din SUA acceptați (TradeLocker)', 'Opțiune de finanțare instantă', 'Drawdown static', 'Plăți rapide în 2 zile', '35% reducere disponibilă'],
+            es: ['Traders de EE.UU. aceptados (TradeLocker)', 'Opción de financiación instantánea', 'Drawdown estático', 'Pagos rápidos en 2 días', '35% descuento disponible']
         },
         cons: {
             en: ['Stricter 6% drawdown', 'Limited platform options', 'Higher base prices'],
@@ -387,9 +387,9 @@ export const allPropFirms: PropFirm[] = [
             es: 'FunderPro Futures trae el mismo servicio confiable a traders de futuros. Pagos el mismo día, EE.UU. aceptado y precios competitivos lo hacen una opción top para trading de futuros.'
         },
         pros: {
-            en: ['Same-day payouts', 'USA traders accepted', 'Weekly payouts', 'Multiple futures platforms', '20% permanent discount'],
-            ro: ['Plăți în aceeași zi', 'Traderi din SUA acceptați', 'Plăți săptămânale', 'Platforme multiple de futures', '20% reducere permanentă'],
-            es: ['Pagos el mismo día', 'Traders de EE.UU. aceptados', 'Pagos semanales', 'Múltiples plataformas de futuros', '20% descuento permanente']
+            en: ['Same-day payouts', 'USA traders accepted', 'Weekly payouts', 'Multiple futures platforms', 'Discount with code HGC'],
+            ro: ['Plăți în aceeași zi', 'Traderi din SUA acceptați', 'Plăți săptămânale', 'Platforme multiple de futures', 'Reducere cu codul HGC'],
+            es: ['Pagos el mismo día', 'Traders de EE.UU. aceptados', 'Pagos semanales', 'Múltiples plataformas de futuros', 'Descuento con el código HGC']
         },
         cons: {
             en: ['Futures only', 'Higher capital requirements', 'Newer in the market'],
@@ -404,12 +404,12 @@ export const allPropFirms: PropFirm[] = [
         name: 'Dominion Funding',
         rating: 4.6,
         verified: true,
-        maxDD: '10%',
-        profitSplit: '80%',
-        price: '$549',
-        oldPrice: '$549',
-        coupon: 'BF2026',
-        offer: '40% OFF (Black Friday)',
+        maxDD: '8%',
+        profitSplit: 'Up to 90%',
+        price: '$559',
+        oldPrice: '$559',
+        coupon: 'PROPHUB',
+        offer: '5% OFF',
         link: 'https://dominionfunding.trade//?affId=06bqracaI4',
         logoUrl: '/logos/dominion-funding.png',
         platforms: ['cTrader', 'Match-Trader'],
@@ -426,26 +426,26 @@ export const allPropFirms: PropFirm[] = [
         },
         payoutDays: 14,
         capitalPricing: {
-            7500: { price: '$89', oldPrice: '$89' },
-            10000: { price: '$119', oldPrice: '$119' },
-            25000: { price: '$249', oldPrice: '$249' },
-            50000: { price: '$349', oldPrice: '$349' },
-            100000: { price: '$549', oldPrice: '$549' },
+            7500: { price: '$69', oldPrice: '$69' },
+            12500: { price: '$109', oldPrice: '$109' },
+            25000: { price: '$189', oldPrice: '$189' },
+            50000: { price: '$295', oldPrice: '$295' },
+            100000: { price: '$559', oldPrice: '$559' },
         },
         description: {
-            en: 'Dominion Funding offers a 30% discount with modern platforms. Good option for forex traders looking for value.',
-            ro: 'Dominion Funding oferă o reducere de 30% cu platforme moderne. Opțiune bună pentru traderii forex care caută valoare.',
-            es: 'Dominion Funding ofrece un 30% de descuento con plataformas modernas. Buena opción para traders de forex que buscan valor.'
+            en: 'Dominion Funding offers 1-Step, 2-Step and Instant accounts on cTrader and Match-Trader, with a static drawdown and a fee that is refunded on your second reward. A good option for forex traders looking for value.',
+            ro: 'Dominion Funding oferă conturi 1-Step, 2-Step și Instant pe cTrader și Match-Trader, cu drawdown static și taxă returnată la a doua plată. O opțiune bună pentru traderii forex care caută valoare.',
+            es: 'Dominion Funding ofrece cuentas 1-Step, 2-Step e Instant en cTrader y Match-Trader, con drawdown estático y una tarifa que se reembolsa con tu segunda recompensa. Buena opción para traders de forex que buscan valor.'
         },
         pros: {
-            en: ['30% permanent discount', 'Modern platforms', 'No time limit', 'Competitive pricing', 'Crypto payouts'],
-            ro: ['30% reducere permanentă', 'Platforme moderne', 'Fără limită de timp', 'Prețuri competitive', 'Plăți crypto'],
-            es: ['30% descuento permanente', 'Plataformas modernas', 'Sin límite de tiempo', 'Precios competitivos', 'Pagos crypto']
+            en: ['Fee refunded on your 2nd reward', 'Modern platforms', 'No time limit', 'Competitive pricing', 'Crypto payouts'],
+            ro: ['Taxa returnată la a 2-a plată', 'Platforme moderne', 'Fără limită de timp', 'Prețuri competitive', 'Plăți crypto'],
+            es: ['Tarifa reembolsada con la 2.ª recompensa', 'Plataformas modernas', 'Sin límite de tiempo', 'Precios competitivos', 'Pagos crypto']
         },
         cons: {
-            en: ['Not available in USA', 'Only 80% profit split', 'No weekly payouts'],
-            ro: ['Nu este disponibil în SUA', 'Doar 80% împărțire profit', 'Fără plăți săptămânale'],
-            es: ['No disponible en EE.UU.', 'Solo 80% división de ganancias', 'Sin pagos semanales']
+            en: ['Not available in USA', '8% max loss on the 2-Step', 'No weekly payouts'],
+            ro: ['Nu este disponibil în SUA', 'Pierdere maximă 8% la 2-Step', 'Fără plăți săptămânale'],
+            es: ['No disponible en EE.UU.', 'Pérdida máxima del 8% en el 2-Step', 'Sin pagos semanales']
         }
     },
     {
@@ -687,14 +687,14 @@ export const allPropFirms: PropFirm[] = [
             300000: { price: '$649', oldPrice: '$1,622' },
         },
         description: {
-            en: 'Funded Trader Markets (FTM) is a forex prop firm offering 1-Step (Nitro), 2-Step (Plus) and Instant funding programs from $5K up to $300K. Trade forex, commodities, indices and crypto on MT5, cTrader, TradeLocker or Match-Trader with up to 1:100 leverage, swap-free accounts, news trading allowed and no time limits. Payouts are on-demand, paid in crypto or via Rise, with up to 90% profit split. Black Friday: up to 75% OFF, applied automatically at checkout.',
-            ro: 'Funded Trader Markets (FTM) este o firmă prop de forex cu programe 1-Step (Nitro), 2-Step (Plus) și Instant, de la $5K până la $300K. Tranzacționezi forex, mărfuri, indici și crypto pe MT5, cTrader, TradeLocker sau Match-Trader, cu levier de până la 1:100, conturi swap-free, știri permise și fără limită de timp. Plățile sunt la cerere, în crypto sau prin Rise, cu până la 90% împărțire profit. Black Friday: până la 75% reducere, aplicată automat la checkout.',
-            es: 'Funded Trader Markets (FTM) es una firma prop de forex con programas 1-Step (Nitro), 2-Step (Plus) e Instant desde $5K hasta $300K. Opera forex, materias primas, índices y cripto en MT5, cTrader, TradeLocker o Match-Trader con apalancamiento de hasta 1:100, cuentas swap-free, trading de noticias permitido y sin límite de tiempo. Pagos bajo demanda en cripto o vía Rise, con hasta 90% de división de ganancias. Black Friday: hasta 75% de descuento, aplicado automáticamente al pagar.'
+            en: 'Funded Trader Markets (FTM) is a forex prop firm offering 1-Step (Nitro), 2-Step (Plus) and Instant funding programs from $5K up to $300K. Trade forex, commodities, indices and crypto on MT5, cTrader, TradeLocker or Match-Trader with up to 1:100 leverage, swap-free accounts, news trading allowed and no time limits. Payouts are on-demand, paid in crypto or via Rise, with up to 90% profit split. Current offer: up to 75% OFF, applied automatically at checkout.',
+            ro: 'Funded Trader Markets (FTM) este o firmă prop de forex cu programe 1-Step (Nitro), 2-Step (Plus) și Instant, de la $5K până la $300K. Tranzacționezi forex, mărfuri, indici și crypto pe MT5, cTrader, TradeLocker sau Match-Trader, cu levier de până la 1:100, conturi swap-free, știri permise și fără limită de timp. Plățile sunt la cerere, în crypto sau prin Rise, cu până la 90% împărțire profit. Oferta actuală: până la 75% reducere, aplicată automat la checkout.',
+            es: 'Funded Trader Markets (FTM) es una firma prop de forex con programas 1-Step (Nitro), 2-Step (Plus) e Instant desde $5K hasta $300K. Opera forex, materias primas, índices y cripto en MT5, cTrader, TradeLocker o Match-Trader con apalancamiento de hasta 1:100, cuentas swap-free, trading de noticias permitido y sin límite de tiempo. Pagos bajo demanda en cripto o vía Rise, con hasta 90% de división de ganancias. Oferta actual: hasta 75% de descuento, aplicado automáticamente al pagar.'
         },
         pros: {
-            en: ['Up to 75% OFF (Black Friday, auto-applied)', '1-Step from $20 ($5K)', 'On-demand payouts (crypto or Rise)', 'Up to 90% profit split', 'News trading allowed', 'No time limits, swap-free', 'MT5, cTrader, TradeLocker & Match-Trader'],
-            ro: ['Până la 75% reducere (Black Friday, automat)', '1-Step de la $20 ($5K)', 'Plăți la cerere (crypto sau Rise)', 'Până la 90% împărțire profit', 'Tranzacționare pe știri permisă', 'Fără limită de timp, swap-free', 'MT5, cTrader, TradeLocker și Match-Trader'],
-            es: ['Hasta 75% de descuento (Black Friday, automático)', '1-Step desde $20 ($5K)', 'Pagos bajo demanda (cripto o Rise)', 'Hasta 90% de división de ganancias', 'Trading de noticias permitido', 'Sin límite de tiempo, swap-free', 'MT5, cTrader, TradeLocker y Match-Trader']
+            en: ['Up to 75% OFF (auto-applied)', '1-Step from $20 ($5K)', 'On-demand payouts (crypto or Rise)', 'Up to 90% profit split', 'News trading allowed', 'No time limits, swap-free', 'MT5, cTrader, TradeLocker & Match-Trader'],
+            ro: ['Până la 75% reducere (aplicată automat)', '1-Step de la $20 ($5K)', 'Plăți la cerere (crypto sau Rise)', 'Până la 90% împărțire profit', 'Tranzacționare pe știri permisă', 'Fără limită de timp, swap-free', 'MT5, cTrader, TradeLocker și Match-Trader'],
+            es: ['Hasta 75% de descuento (automático)', '1-Step desde $20 ($5K)', 'Pagos bajo demanda (cripto o Rise)', 'Hasta 90% de división de ganancias', 'Trading de noticias permitido', 'Sin límite de tiempo, swap-free', 'MT5, cTrader, TradeLocker y Match-Trader']
         },
         cons: {
             en: ['Trailing 6% max drawdown on 1-Step Nitro', 'Consistency rule on 1-Step Nitro', 'Split drops to 80% after first $10K profit (Nitro)', 'MT5 & cTrader not available to US residents'],

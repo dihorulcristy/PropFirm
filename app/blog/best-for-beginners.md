@@ -43,7 +43,7 @@ Before diving into our rankings, here's what beginners should look for:
 TradingCult offers the perfect combination of low prices, high profit splits, and beginner-friendly rules.
 
 **Why It's Great for Beginners:**
-- ✅ **Up to 62% OFF (Black Friday)** with code `AFF370DC`
+- ✅ **15% OFF** with code `CULT15`
 - ✅ Up to 95% profit split
 - ✅ No time limit on challenges
 - ✅ USA traders accepted
@@ -59,7 +59,7 @@ TradingCult offers the perfect combination of low prices, high profit splits, an
 
 **Best For**: Complete beginners who want affordable pricing with potential for high profit splits.
 
-[👉 Get Started with TradingCult (up to 62% OFF) →](https://pro.tradingcult.com?ref=AFF370DC)
+[👉 Get Started with TradingCult (15% OFF) →](https://pro.tradingcult.com?ref=AFF370DC)
 
 ---
 
@@ -284,7 +284,7 @@ Yes! Many beginners pass on their first or second try. The key is proper risk ma
 You can start with as little as **$32-$45** with firms like FundingPips or Funded Futures Network.
 
 ### Which prop firm is best for USA traders?
-For USA traders, **TradingCult**, **The Concept Trading**, and **Funded Futures Network** are excellent options.
+For USA traders, **InstantFunding**, **Funded Futures Network** and **FunderPro Futures** accept US residents.
 
 ### Should I start with forex or futures?
 Forex is generally easier for beginners to learn. Futures can be more volatile but offer different opportunities.
@@ -294,7 +294,7 @@ Forex is generally easier for beginners to learn. Futures can be more volatile b
 ## Summary: Our Top 3 Recommendations for Beginners
 
 ### 🏆 Best Overall: TradingCult
-**Up to 62% OFF (Black Friday)** with code `AFF370DC`
+**15% OFF** with code `CULT15`
 [→ Start Trading](https://pro.tradingcult.com?ref=AFF370DC)
 
 ### 💰 Best Budget: Funded Futures Network

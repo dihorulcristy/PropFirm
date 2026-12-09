@@ -8,6 +8,7 @@ import type { Metadata } from 'next';
 import { getFirmBySlug, getAllFirmSlugs, pageTranslations, allPropFirms } from '@/lib/firms-data';
 import CopyCouponButton from '../../../components/CopyCouponButton';
 import { discountPath } from '@/lib/discount-registry';
+import { comparisonsForFirm } from '@/lib/comparisons';
 import { notFound } from 'next/navigation';
 
 interface PageProps {
@@ -91,6 +92,12 @@ export default async function PropFirmPage({ params }: PageProps) {
     // Through our tracker, like the comparison table, so clicks here count in the admin.
     const trackedLink = `/api/analytics/track?dest=${encodeURIComponent(firm.link)}&firm=${encodeURIComponent(firm.name)}`;
     const discountPage = discountPath(lang, firm.slug);
+    const comparisonLinks = lang === 'en'
+        ? comparisonsForFirm(firm.slug).map((c) => ({
+            href: `/en/compare/${c.slug}`,
+            label: `${getFirmBySlug(c.a.firmSlug)?.name ?? c.a.firmSlug} vs ${getFirmBySlug(c.b.firmSlug)?.name ?? c.b.firmSlug}`,
+        }))
+        : [];
 
     // Get related firms (same market type, exclude current)
     const relatedFirms = allPropFirms
@@ -354,6 +361,20 @@ export default async function PropFirmPage({ params }: PageProps) {
                             </div>
                         </div>
                     </section>
+
+                    {/* Comparisons (EN only) */}
+                    {comparisonLinks.length > 0 && (
+                        <section className="mb-12">
+                            <h2 className="text-2xl font-bold text-white mb-4">Compare {firm.name}</h2>
+                            <div className="flex flex-wrap gap-3">
+                                {comparisonLinks.map((c) => (
+                                    <Link key={c.href} href={c.href} className="rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-2 text-emerald-400 hover:border-emerald-500/50 hover:text-emerald-300">
+                                        {c.label} →
+                                    </Link>
+                                ))}
+                            </div>
+                        </section>
+                    )}
 
                     {/* FAQ */}
                     <section className="mb-12">

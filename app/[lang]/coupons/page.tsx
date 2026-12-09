@@ -1,4 +1,6 @@
 import LocalizedCouponsPage from '../../components/CouponsContent';
+import { allPropFirms } from '@/lib/firms-data';
+import { discountPath } from '@/lib/discount-registry';
 import type { Locale } from '@/lib/i18n/config';
 import type { Metadata } from 'next';
 
@@ -51,5 +53,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function CouponsPage({ params }: PageProps) {
     const { lang } = await params;
-    return <LocalizedCouponsPage lang={lang} />;
+    const codePages: Record<string, string> = {};
+    for (const f of allPropFirms) {
+        const path = discountPath(lang, f.slug);
+        if (path) codePages[f.slug] = path;
+    }
+    return <LocalizedCouponsPage lang={lang} codePages={codePages} />;
 }

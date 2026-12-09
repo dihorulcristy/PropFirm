@@ -20,6 +20,8 @@ const translations = {
         flashSalesSubtitle: "Limited-time offers that expire soon",
         viewOffer: "View Offer →",
         proTip: "Pro Tip:",
+        howToUse: "How to use the code",
+        readReview: "Read the review",
         proTipText: "Codes are verified daily. Use them as soon as possible for the best price!",
         verified: "Verified",
         copyCoupon: "Copy & Go",
@@ -52,6 +54,8 @@ const translations = {
         flashSalesSubtitle: "Oferte pe timp limitat care expiră curând",
         viewOffer: "Vezi Oferta →",
         proTip: "Sfat Pro:",
+        howToUse: "Cum aplici codul",
+        readReview: "Citește recenzia",
         proTipText: "Codurile sunt verificate zilnic. Folosește-le cât mai curând pentru cel mai bun preț!",
         verified: "Verificat",
         copyCoupon: "Copiază",
@@ -84,6 +88,8 @@ const translations = {
         flashSalesSubtitle: "Ofertas por tiempo limitado que expiran pronto",
         viewOffer: "Ver Oferta →",
         proTip: "Consejo Pro:",
+        howToUse: "Cómo usar el código",
+        readReview: "Leer la reseña",
         proTipText: "Los códigos se verifican diariamente. ¡Úsalos lo antes posible para el mejor precio!",
         verified: "Verificado",
         copyCoupon: "Copiar",
@@ -116,6 +122,8 @@ const translations = {
         flashSalesSubtitle: "Offerte a tempo limitato che scadono presto",
         viewOffer: "Vedi Offerta →",
         proTip: "Consiglio Pro:",
+        howToUse: "Come usare il codice",
+        readReview: "Leggi la recensione",
         proTipText: "I codici vengono verificati quotidianamente. Usali il prima possibile per il miglior prezzo!",
         verified: "Verificato",
         copyCoupon: "Copia & Vai",
@@ -216,9 +224,11 @@ const flashSales = FLASH_SALE_SLUGS
 
 interface CouponsPageProps {
     lang?: Locale;
+    /** slug -> discount-code page path (only firms that have one in this language) */
+    codePages?: Record<string, string>;
 }
 
-export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) {
+export default function LocalizedCouponsPage({ lang = 'en', codePages = {} }: CouponsPageProps) {
     const [searchQuery, setSearchQuery] = useState('');
     const [copiedId, setCopiedId] = useState<string | null>(null);
 
@@ -374,6 +384,17 @@ export default function LocalizedCouponsPage({ lang = 'en' }: CouponsPageProps) 
                                                         </>
                                                     )}
                                                 </button>
+
+                                                <div className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm">
+                                                    {codePages[deal.slug] && (
+                                                        <Link href={codePages[deal.slug]} className="text-emerald-400 hover:text-emerald-300">
+                                                            {t.howToUse} →
+                                                        </Link>
+                                                    )}
+                                                    <Link href={`/${lang}/prop-firm/${deal.slug}`} className="text-slate-400 hover:text-white">
+                                                        {t.readReview} →
+                                                    </Link>
+                                                </div>
                                             </div>
                                         ))}
                                     </div>

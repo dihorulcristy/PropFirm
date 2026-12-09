@@ -16,8 +16,11 @@ import { discountPath } from '@/lib/discount-registry';
 // - InstantFunding: US is not in the restricted-countries list of its AML Policy (Nov 2026).
 // - Funded Futures Network: US not on its published restricted list (country trackers).
 // - Nexgen ProTrader Funding: US company (Nexgen ProTrader Funding LLC, Sarasota, Florida).
-// Left out until confirmed: FunderPro Futures, TradingCult, The Concept Trading
-// (accepts US residents only on non-MetaQuotes platforms; we list it as MT4/MT5 only).
+// Checked and left out (2026-12-09):
+// - TradingCult: the United States is on its restricted-jurisdictions list (site footer).
+// - FunderPro Futures: accepts US traders (US not on its help-center restricted list), but it
+//   moved to monthly plans and our data for it is outdated. Add it here once lib/firms-data.ts is refreshed.
+// - The Concept Trading: US residents only on TradeLocker (not MT5); our data for it is outdated too.
 // Offers, codes and prices come from lib/firms-data.ts.
 
 export const revalidate = 86400;

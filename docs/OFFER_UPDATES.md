@@ -32,13 +32,16 @@ ratings, rules, or anything else.
    - FundedNext `REFUYFOQR`, FundingPips `b5420489`, FunderPro `hgc`,
      FunderPro Futures `HGC`, The Concept Trading `RESOLVE35`, Dominion Funding `PROPHUB`,
      Funded Futures Network `NEXUS`, InstantFunding `IF30`, Nexgen `PFH`,
-     TradingCult `AFF370DC`,
+     TradingCult: `AFF370DC` is only our referral ID inside the link (`?ref=AFF370DC`), it is
+     not a discount code. The checkout advertises the firm's own public code (`CULT15`,
+     15% OFF, Dec 2026): set `coupon` to the code the TradingCult checkout advertises and
+     keep the link unchanged,
      Vest Markets `R2PROPFIRMSHUB`,
      Breakout has no code: our referral link (`?ref=C959059`) gives 5% OFF the first
      evaluation, so keep `coupon` = `No Code (Auto-Applied)` and the link unchanged;
      prices in `capitalPricing` are the 1-Step Pro plan (breakoutprop.com/pricing).
-     Dominion Funding currently shows its own Black Friday code `BF2026` (40% OFF); when
-     that sale ends, switch back to our code `PROPHUB` (5% OFF).
+     Dominion Funding: our code `PROPHUB` (5% OFF). If Dominion runs a sale that needs its
+     own public code, follow rule 5 below.
      StraightProp `LAUNCH` (the firm's own 30% launch code; when the launch offer ends,
      report it instead of inventing a replacement).
    - FTMO, FTMO Futures, Funded Trader Markets, FTM Perps: no code field at checkout,

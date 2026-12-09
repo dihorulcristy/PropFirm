@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next'
+import { comparisons } from '@/lib/comparisons'
 import { getAllFirmSlugs } from '@/lib/firms-data'
 import { discountPath, discountSlugs } from '@/lib/discount-registry'
 
@@ -226,6 +227,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: new Date('2026-12-09'),
             changeFrequency: 'monthly',
             priority: 0.9,
+        })
+    }
+
+    // 10. "X vs Y" comparison pages (EN only)
+    for (const c of comparisons) {
+        sitemapEntries.push({
+            url: `${baseUrl}/en/compare/${c.slug}`,
+            lastModified: new Date(c.checked),
+            changeFrequency: 'weekly',
+            priority: 0.85,
         })
     }
 
