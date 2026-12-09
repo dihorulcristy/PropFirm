@@ -35,6 +35,17 @@ const nextConfig: NextConfig = {
         destination: '/en/prop-firms-that-accept-us-traders',
         permanent: true,
       },
+      // Old English-only landing pages (outdated offers) -> the review pages fed by lib/firms-data.ts
+      {
+        source: '/dominion-funding',
+        destination: '/en/prop-firm/dominion-funding',
+        permanent: true,
+      },
+      {
+        source: '/funderprofutures',
+        destination: '/en/prop-firm/funderpro-futures',
+        permanent: true,
+      },
       // Redirect /blog to /en/blog
       {
         source: '/blog',

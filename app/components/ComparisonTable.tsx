@@ -418,8 +418,8 @@ const baseFirms: Firm[] = [
         rating: 4.8,
         verified: true,
         rules: { maxDD: '10%', profit: '80-95%' },
-        price: '$549',
-        oldPrice: '$549',
+        price: '$299.99',
+        oldPrice: '$299.99',
         coupon: 'REFUYFOQR',
         offer: '5% OFF',
         action: 'Get Funded',
@@ -439,12 +439,10 @@ const baseFirms: Firm[] = [
         weeklyPayouts: true,
         payoutDays: 1,
         capitalPricing: {
-            6000: { price: '$59', oldPrice: '$59' },
-            15000: { price: '$119', oldPrice: '$119' },
-            25000: { price: '$199', oldPrice: '$199' },
-            50000: { price: '$299', oldPrice: '$299' },
-            100000: { price: '$549', oldPrice: '$549' },
-            200000: { price: '$1099', oldPrice: '$1099' },
+            6000: { price: '$59.99', oldPrice: '$59.99' },
+            15000: { price: '$119.99', oldPrice: '$119.99' },
+            25000: { price: '$199.99', oldPrice: '$199.99' },
+            50000: { price: '$299.99', oldPrice: '$299.99' },
         }
     },
     {
@@ -503,7 +501,7 @@ const baseFirms: Firm[] = [
         balanceBasedDD: true,
         newsTrading: true,
         cryptoPayout: true,
-        usaAccepted: false,
+        usaAccepted: true,
         noTimeLimit: true,
         weeklyPayouts: true,
         payoutDays: 1,
@@ -520,8 +518,8 @@ const baseFirms: Firm[] = [
         rating: 4.8,
         verified: true,
         rules: { maxDD: '6% (Static)', profit: 'Up to 90%' },
-        price: '$997',
-        oldPrice: '$997',
+        price: '$260',
+        oldPrice: '$260',
         coupon: 'RESOLVE35',
         offer: '35% OFF (Ex-Instant)',
         action: 'Start Career',
@@ -539,11 +537,11 @@ const baseFirms: Firm[] = [
         usaAccepted: true,
         noTimeLimit: true,
         weeklyPayouts: true,
-        payoutDays: 2,
+        payoutDays: 7,
         capitalPricing: {
             5000: { price: '$65', oldPrice: '$65' },
             10000: { price: '$110', oldPrice: '$110' },
-            100000: { price: '$997', oldPrice: '$997' },
+            25000: { price: '$260', oldPrice: '$260' },
         }
     },
 
@@ -586,17 +584,17 @@ const baseFirms: Firm[] = [
         name: 'FunderPro Futures',
         rating: 4.7,
         verified: true,
-        rules: { maxDD: '10%', profit: '80-90%' },
-        price: '$549',
-        oldPrice: '$549',
+        rules: { maxDD: 'EOD Trailing', profit: '80-90%' },
+        price: '$149/mo',
+        oldPrice: '$149/mo',
         coupon: 'HGC',
         offer: '10% OFF',
         action: 'Get Funded',
         link: 'https://checkout.funderprofutures.com/products?aff=hgc',
         logoUrl: '/logos/funderpro-futures.png',
         capital: 100000,
-        platform: ['TradeLocker', 'NinjaTrader', 'Rithmic'],
-        challengeType: '2-Step',
+        platform: ['Quantower', 'ATAS', 'DeepCharts', 'WebTrader'],
+        challengeType: '1-Step',
         marketType: 'futures',
         instantFunding: false,
         hftAllowed: false,
@@ -608,10 +606,9 @@ const baseFirms: Firm[] = [
         weeklyPayouts: true,
         payoutDays: 1,
         capitalPricing: {
-            25000: { price: '$249', oldPrice: '$249' },
-            50000: { price: '$349', oldPrice: '$349' },
-            100000: { price: '$549', oldPrice: '$549' },
-            200000: { price: '$1099', oldPrice: '$1099' },
+            50000: { price: '$79/mo', oldPrice: '$79/mo' },
+            100000: { price: '$149/mo', oldPrice: '$149/mo' },
+            150000: { price: '$219/mo', oldPrice: '$219/mo' },
         }
     },
     {
@@ -1308,7 +1305,7 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
                                     <option value="Match-Trader" className="bg-slate-900 text-slate-300">Match-Trader</option>
                                     <option value="MT4/5" className="bg-slate-900 text-slate-300">MT4/5</option>
                                     <option value="MT5" className="bg-slate-900 text-slate-300">MT5</option>
-                                    <option value="NinjaTrader" className="bg-slate-900 text-slate-300">NinjaTrader</option>
+                                    <option value="TradeLocker" className="bg-slate-900 text-slate-300">TradeLocker</option>
                                     <option value="Rithmic" className="bg-slate-900 text-slate-300">Rithmic</option>
                                     <option value="TradingView" className="bg-slate-900 text-slate-300">TradingView</option>
                                 </select>
@@ -1485,7 +1482,6 @@ export default function ComparisonTable({ lang = 'en' }: ComparisonTableProps) {
                                     <option value="MT4/5" className="bg-black text-slate-200">MetaTrader 4/5</option>
                                     <option value="MT5" className="bg-black text-slate-200">MetaTrader 5</option>
                                     <option value="TradeLocker" className="bg-black text-slate-200">TradeLocker</option>
-                                    <option value="NinjaTrader" className="bg-black text-slate-200">NinjaTrader</option>
                                     <option value="Rithmic" className="bg-black text-slate-200">Rithmic</option>
                                     <option value="TradingView" className="bg-black text-slate-200">TradingView</option>
                                 </select>

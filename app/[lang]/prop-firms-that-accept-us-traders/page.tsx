@@ -14,13 +14,14 @@ import { discountPath } from '@/lib/discount-registry';
 // English landing page for US traders: /en/prop-firms-that-accept-us-traders
 // Only firms whose US eligibility we confirmed are listed (checked 2026-12-09):
 // - InstantFunding: US is not in the restricted-countries list of its AML Policy (Nov 2026).
+// - FunderPro: US is not on its help-center list of countries it cannot serve; its site says MT5
+//   is not intended for US residents, so US traders use TradeLocker.
+// - The Concept Trading: US residents accepted on TradeLocker only (not MT5).
 // - Funded Futures Network: US not on its published restricted list (country trackers).
+// - FunderPro Futures: US not on its help-center restricted list; Quantower/ATAS/DeepCharts/WebTrader.
 // - Nexgen ProTrader Funding: US company (Nexgen ProTrader Funding LLC, Sarasota, Florida).
 // Checked and left out (2026-12-09):
 // - TradingCult: the United States is on its restricted-jurisdictions list (site footer).
-// - FunderPro Futures: accepts US traders (US not on its help-center restricted list), but it
-//   moved to monthly plans and our data for it is outdated. Add it here once lib/firms-data.ts is refreshed.
-// - The Concept Trading: US residents only on TradeLocker (not MT5); our data for it is outdated too.
 // Offers, codes and prices come from lib/firms-data.ts.
 
 export const revalidate = 86400;
@@ -42,9 +43,21 @@ const notes: Record<string, { usNote: string; bestFor: string }> = {
         usNote: 'The United States is not on the restricted-countries list in Instant Funding\'s AML policy. Platform availability can differ for US residents, so check which platforms you are offered at checkout.',
         bestFor: 'Forex and CFD traders who want a low-cost evaluation.',
     },
+    funderpro: {
+        usNote: 'The United States is not on FunderPro\'s list of countries it cannot serve, but its MT5 service is not offered to US residents, so US traders trade on TradeLocker.',
+        bestFor: 'Forex and CFD traders who want a classic two-phase challenge with no trailing drawdown.',
+    },
+    'the-concept-trading': {
+        usNote: 'Accepts US residents on TradeLocker. MetaTrader 5 is not available to US traders.',
+        bestFor: 'Forex traders who want no daily drawdown and weekly payouts.',
+    },
     'funded-futures-network': {
         usNote: 'Accepts US traders. Futures are traded on CME markets through Rithmic, so there is no MetaTrader restriction.',
         bestFor: 'Futures traders who want an end-of-day drawdown.',
+    },
+    'funderpro-futures': {
+        usNote: 'Accepts US traders: the United States is not on its list of restricted countries. You trade CME, CBOT, NYMEX, COMEX and Eurex futures on Quantower, ATAS, DeepCharts or a browser WebTrader, so there is no MetaTrader restriction.',
+        bestFor: 'Futures traders who want a monthly plan with no activation fee (Beginner plan).',
     },
     'nexgen-protrader-funding': {
         usNote: 'A US company (Nexgen ProTrader Funding LLC, based in Sarasota, Florida) built for US futures traders.',
@@ -58,6 +71,10 @@ const faqs = [
     {
         q: 'Why do many prop firms not accept US traders?',
         a: 'In 2024 MetaQuotes, the company behind MetaTrader 4 and 5, pushed brokers to stop serving US prop firm clients, and in 2026 cTrader also restricted US prop firm access. Many forex prop firms paused US sign-ups or removed those platforms for US residents. Futures prop firms are less affected because they use futures platforms and data feeds such as Rithmic, CQG and Tradovate.',
+    },
+    {
+        q: 'Which platform can US traders use at forex prop firms?',
+        a: 'Usually TradeLocker. MetaTrader 5 is often not offered to US residents, and cTrader restricted US prop firm access in 2026. FunderPro and The Concept Trading both let US traders trade on TradeLocker.',
     },
     {
         q: 'Are futures prop firms better for US traders?',
@@ -78,7 +95,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (lang !== 'en') return { title: 'Not Found' };
     const year = new Date().getFullYear();
     const title = `Prop Firms That Accept US Traders (${year}): Verified List & Discount Codes`;
-    const description = 'Prop firms that accept traders from the USA, checked against each firm\'s rules: InstantFunding for forex, Funded Futures Network and Nexgen for futures. Prices, rules and working discount codes.';
+    const description = 'Prop firms that accept traders from the USA, checked against each firm\'s own rules: 3 forex firms and 3 futures firms, with prices, rules and working discount codes.';
     return {
         title,
         description,

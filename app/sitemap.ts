@@ -38,12 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { slug: 'cheapest-prop-firms', lastMod: '2026-01-31', priority: 0.9 },
     ]
 
-    // Other landing pages (English only - no redirect issues)
-    const landingPages = [
-        { path: '/dominion-funding', lastMod: '2026-02-18', priority: 0.7 },
-        { path: '/funderprofutures', lastMod: OFFERS_UPDATED, priority: 0.8 },
-    ]
-
     // Legal Pages - exist under /[lang]/(legal)/
     const legalPages = ['privacy-policy', 'terms-of-service', 'cookie-policy', 'affiliate-disclosure', 'contact', 'about']
 
@@ -125,16 +119,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: new Date(post.lastMod),
             changeFrequency: 'weekly',
             priority: post.priority,
-        })
-    }
-
-    // 4. Generate landing pages (English only - these don't redirect)
-    for (const page of landingPages) {
-        sitemapEntries.push({
-            url: `${baseUrl}${page.path}`,
-            lastModified: new Date(page.lastMod),
-            changeFrequency: 'weekly',
-            priority: page.priority,
         })
     }
 

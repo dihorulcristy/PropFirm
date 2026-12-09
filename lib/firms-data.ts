@@ -158,8 +158,8 @@ export const allPropFirms: PropFirm[] = [
         verified: true,
         maxDD: '10%',
         profitSplit: '80-95%',
-        price: '$549',
-        oldPrice: '$549',
+        price: '$299.99',
+        oldPrice: '$299.99',
         coupon: 'REFUYFOQR',
         offer: '5% OFF',
         link: 'https://fundednext.com/',
@@ -178,12 +178,10 @@ export const allPropFirms: PropFirm[] = [
         },
         payoutDays: 1,
         capitalPricing: {
-            6000: { price: '$59', oldPrice: '$59' },
-            15000: { price: '$119', oldPrice: '$119' },
-            25000: { price: '$199', oldPrice: '$199' },
-            50000: { price: '$299', oldPrice: '$299' },
-            100000: { price: '$549', oldPrice: '$549' },
-            200000: { price: '$1099', oldPrice: '$1099' },
+            6000: { price: '$59.99', oldPrice: '$59.99' },
+            15000: { price: '$119.99', oldPrice: '$119.99' },
+            25000: { price: '$199.99', oldPrice: '$199.99' },
+            50000: { price: '$299.99', oldPrice: '$299.99' },
         },
         description: {
             en: 'FundedNext offers one of the fastest payout systems in the industry with same-day processing. They feature 15% profit sharing during the challenge phase and up to 95% after.',
@@ -273,7 +271,7 @@ export const allPropFirms: PropFirm[] = [
             hftAllowed: false,
             newsTrading: true,
             cryptoPayout: true,
-            usaAccepted: false,
+            usaAccepted: true,
             noTimeLimit: true,
             weeklyPayouts: true,
         },
@@ -290,14 +288,14 @@ export const allPropFirms: PropFirm[] = [
             es: 'FunderPro ofrece pagos el mismo día y una amplia gama de plataformas incluyendo el popular TradeLocker. Excelente para traders que quieren acceso rápido a sus ganancias.'
         },
         pros: {
-            en: ['Same-day payouts', 'Multiple platforms', 'Weekly payouts', 'No time limit', '20% permanent discount'],
-            ro: ['Plăți în aceeași zi', 'Platforme multiple', 'Plăți săptămânale', 'Fără limită de timp', '20% reducere permanentă'],
-            es: ['Pagos el mismo día', 'Múltiples plataformas', 'Pagos semanales', 'Sin límite de tiempo', '20% descuento permanente']
+            en: ['Same-day payouts', 'Multiple platforms', 'Weekly payouts', 'No time limit', 'USA traders accepted (TradeLocker)'],
+            ro: ['Plăți în aceeași zi', 'Platforme multiple', 'Plăți săptămânale', 'Fără limită de timp', 'Traderi din SUA acceptați (TradeLocker)'],
+            es: ['Pagos el mismo día', 'Múltiples plataformas', 'Pagos semanales', 'Sin límite de tiempo', 'Traders de EE.UU. aceptados (TradeLocker)']
         },
         cons: {
-            en: ['Not available in USA', 'Higher starting capital', 'No HFT allowed'],
-            ro: ['Nu este disponibil în SUA', 'Capital de start mai mare', 'HFT nu este permis'],
-            es: ['No disponible en EE.UU.', 'Capital inicial más alto', 'HFT no permitido']
+            en: ['US traders cannot use MT5', 'Higher starting capital', 'No HFT allowed'],
+            ro: ['Traderii din SUA nu pot folosi MT5', 'Capital de start mai mare', 'HFT nu este permis'],
+            es: ['Los traders de EE.UU. no pueden usar MT5', 'Capital inicial más alto', 'HFT no permitido']
         }
     },
     {
@@ -308,8 +306,8 @@ export const allPropFirms: PropFirm[] = [
         verified: true,
         maxDD: '6% (Static)',
         profitSplit: 'Up to 90%',
-        price: '$997',
-        oldPrice: '$997',
+        price: '$260',
+        oldPrice: '$260',
         coupon: 'RESOLVE35',
         offer: '35% OFF',
         link: 'https://theconcepttrading.com/ref/1837/',
@@ -326,26 +324,26 @@ export const allPropFirms: PropFirm[] = [
             noTimeLimit: true,
             weeklyPayouts: true,
         },
-        payoutDays: 2,
+        payoutDays: 7,
         capitalPricing: {
             5000: { price: '$65', oldPrice: '$65' },
             10000: { price: '$110', oldPrice: '$110' },
-            100000: { price: '$997', oldPrice: '$997' },
+            25000: { price: '$260', oldPrice: '$260' },
         },
         description: {
-            en: 'The Concept Trading is known for instant funding options and accepting USA traders on TradeLocker. They use a static drawdown which some traders prefer for better risk management.',
-            ro: 'The Concept Trading este cunoscut pentru opțiuni de finanțare instantă și acceptarea traderilor din SUA pe TradeLocker. Folosesc un drawdown static pe care unii traderi îl preferă pentru un management mai bun al riscului.',
-            es: 'The Concept Trading es conocido por opciones de financiación instantánea y aceptar traders de EE.UU. en TradeLocker. Usan un drawdown estático que algunos traders prefieren para mejor gestión de riesgo.'
+            en: 'The Concept Trading has no daily drawdown on its programs, only a static maximum drawdown, and pays out weekly. Its Foundation challenge has two phases (10% and 5% profit targets) and a 6% static drawdown, and costs from $65 for a $5K account; the profit share rises from 65% to 90% as you progress. US traders are accepted on TradeLocker.',
+            ro: 'The Concept Trading nu are drawdown zilnic, doar un drawdown maxim static, și face plăți săptămânale. Challenge-ul Foundation are două faze (ținte de profit de 10% și 5%) și un drawdown static de 6%, iar prețul pornește de la $65 pentru un cont de $5K; împărțirea profitului crește de la 65% la 90% pe măsură ce avansezi. Traderii din SUA sunt acceptați pe TradeLocker.',
+            es: 'The Concept Trading no tiene drawdown diario en sus programas, solo un drawdown máximo estático, y paga semanalmente. Su desafío Foundation tiene dos fases (objetivos de ganancia del 10% y del 5%) y un drawdown estático del 6%, y cuesta desde $65 por una cuenta de $5K; la participación en ganancias sube del 65% al 90% a medida que avanzas. Los traders de EE.UU. son aceptados en TradeLocker.'
         },
         pros: {
-            en: ['USA traders accepted (TradeLocker)', 'Instant funding option', 'Static drawdown', 'Fast 2-day payouts', '35% discount available'],
-            ro: ['Traderi din SUA acceptați (TradeLocker)', 'Opțiune de finanțare instantă', 'Drawdown static', 'Plăți rapide în 2 zile', '35% reducere disponibilă'],
-            es: ['Traders de EE.UU. aceptados (TradeLocker)', 'Opción de financiación instantánea', 'Drawdown estático', 'Pagos rápidos en 2 días', '35% descuento disponible']
+            en: ['No daily drawdown', 'Static max drawdown', 'Weekly payouts', 'USA traders accepted (TradeLocker)', 'Accounts from $65'],
+            ro: ['Fără drawdown zilnic', 'Drawdown maxim static', 'Plăți săptămânale', 'Traderi din SUA acceptați (TradeLocker)', 'Conturi de la $65'],
+            es: ['Sin drawdown diario', 'Drawdown máximo estático', 'Pagos semanales', 'Traders de EE.UU. aceptados (TradeLocker)', 'Cuentas desde $65']
         },
         cons: {
-            en: ['Stricter 6% drawdown', 'Limited platform options', 'Higher base prices'],
-            ro: ['Drawdown mai strict de 6%', 'Opțiuni limitate de platformă', 'Prețuri de bază mai mari'],
-            es: ['Drawdown más estricto del 6%', 'Opciones de plataforma limitadas', 'Precios base más altos']
+            en: ['6% max drawdown on Foundation', 'Profit share starts at 65%', 'Foundation accounts only up to $25K'],
+            ro: ['Drawdown maxim de 6% la Foundation', 'Împărțirea profitului începe de la 65%', 'Conturi Foundation doar până la $25K'],
+            es: ['Drawdown máximo del 6% en Foundation', 'La participación en ganancias empieza en el 65%', 'Cuentas Foundation solo hasta $25K']
         }
     },
     {
@@ -354,16 +352,16 @@ export const allPropFirms: PropFirm[] = [
         name: 'FunderPro Futures',
         rating: 4.7,
         verified: true,
-        maxDD: '10%',
+        maxDD: 'EOD Trailing',
         profitSplit: '80-90%',
-        price: '$549',
-        oldPrice: '$549',
+        price: '$149/mo',
+        oldPrice: '$149/mo',
         coupon: 'HGC',
         offer: '10% OFF',
         link: 'https://checkout.funderprofutures.com/products?aff=hgc',
         logoUrl: '/logos/funderpro-futures.png',
-        platforms: ['TradeLocker', 'NinjaTrader', 'Rithmic'],
-        challengeType: '2-Step',
+        platforms: ['Quantower', 'ATAS', 'DeepCharts', 'WebTrader'],
+        challengeType: '1-Step',
         marketType: 'futures',
         features: {
             instantFunding: false,
@@ -376,25 +374,24 @@ export const allPropFirms: PropFirm[] = [
         },
         payoutDays: 1,
         capitalPricing: {
-            25000: { price: '$249', oldPrice: '$249' },
-            50000: { price: '$349', oldPrice: '$349' },
-            100000: { price: '$549', oldPrice: '$549' },
-            200000: { price: '$1099', oldPrice: '$1099' },
+            50000: { price: '$79/mo', oldPrice: '$79/mo' },
+            100000: { price: '$149/mo', oldPrice: '$149/mo' },
+            150000: { price: '$219/mo', oldPrice: '$219/mo' },
         },
         description: {
-            en: 'FunderPro Futures brings the same reliable service to futures traders. Same-day payouts, USA accepted, and competitive pricing make it a top choice for futures trading.',
-            ro: 'FunderPro Futures aduce același serviciu de încredere traderilor de futures. Plăți în aceeași zi, SUA acceptat și prețuri competitive îl fac o alegere de top pentru trading pe futures.',
-            es: 'FunderPro Futures trae el mismo servicio confiable a traders de futuros. Pagos el mismo día, EE.UU. aceptado y precios competitivos lo hacen una opción top para trading de futuros.'
+            en: 'FunderPro Futures runs a one-step futures challenge on a monthly plan. The Beginner plan costs $79/month for a $50K account, with a 6% profit target, no activation fee and an 80% profit share; the Mid-Level plan goes up to 90%. The max drawdown trails your end-of-day balance, rewards are processed the same day, and US traders are accepted. You trade on Quantower, ATAS, DeepCharts or the browser WebTrader.',
+            ro: 'FunderPro Futures are un challenge futures într-o singură etapă, cu abonament lunar. Planul Beginner costă $79/lună pentru un cont de $50K, cu țintă de profit de 6%, fără taxă de activare și 80% din profit pentru tine; planul Mid-Level ajunge la 90%. Drawdown-ul maxim urmărește soldul de la final de zi, plățile se procesează în aceeași zi, iar traderii din SUA sunt acceptați. Tranzacționezi pe Quantower, ATAS, DeepCharts sau WebTrader în browser.',
+            es: 'FunderPro Futures ofrece un desafío de futuros de una sola fase con plan mensual. El plan Beginner cuesta $79/mes por una cuenta de $50K, con un objetivo de ganancia del 6%, sin tarifa de activación y un 80% de las ganancias para ti; el plan Mid-Level llega al 90%. El drawdown máximo sigue tu balance al final del día, las recompensas se procesan el mismo día y se aceptan traders de EE.UU. Operas en Quantower, ATAS, DeepCharts o el WebTrader en el navegador.'
         },
         pros: {
-            en: ['Same-day payouts', 'USA traders accepted', 'Weekly payouts', 'Multiple futures platforms', 'Discount with code HGC'],
-            ro: ['Plăți în aceeași zi', 'Traderi din SUA acceptați', 'Plăți săptămânale', 'Platforme multiple de futures', 'Reducere cu codul HGC'],
-            es: ['Pagos el mismo día', 'Traders de EE.UU. aceptados', 'Pagos semanales', 'Múltiples plataformas de futuros', 'Descuento con el código HGC']
+            en: ['USA traders accepted', 'No activation fee on the Beginner plan', 'Rewards processed the same day', 'No time limit on the challenge', 'Discount with code HGC'],
+            ro: ['Traderi din SUA acceptați', 'Fără taxă de activare pe planul Beginner', 'Plăți procesate în aceeași zi', 'Fără limită de timp la challenge', 'Reducere cu codul HGC'],
+            es: ['Traders de EE.UU. aceptados', 'Sin tarifa de activación en el plan Beginner', 'Recompensas procesadas el mismo día', 'Sin límite de tiempo en el desafío', 'Descuento con el código HGC']
         },
         cons: {
-            en: ['Futures only', 'Higher capital requirements', 'Newer in the market'],
-            ro: ['Doar futures', 'Cerințe de capital mai mari', 'Mai nou pe piață'],
-            es: ['Solo futuros', 'Requisitos de capital más altos', 'Más nuevo en el mercado']
+            en: ['Monthly subscription', 'End-of-day trailing drawdown', 'Consistency rule on the challenge and the funded account', 'Mac users are limited to the WebTrader'],
+            ro: ['Abonament lunar', 'Drawdown trailing calculat la final de zi', 'Regulă de consistență la challenge și pe contul finanțat', 'Pe Mac poți folosi doar WebTrader'],
+            es: ['Suscripción mensual', 'Drawdown trailing al final del día', 'Regla de consistencia en el desafío y en la cuenta financiada', 'En Mac solo puedes usar el WebTrader']
         }
     },
 
