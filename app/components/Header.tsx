@@ -13,6 +13,7 @@ const translations = {
         home: "Home",
         compare: "Compare",
         coupons: "Coupons",
+        calculator: "Calculator",
         blog: "Blog",
         faq: "FAQ",
         searchPlaceholder: "Search firms..."
@@ -21,6 +22,7 @@ const translations = {
         home: "Acasă",
         compare: "Compară",
         coupons: "Cupoane",
+        calculator: "Calculator",
         blog: "Blog",
         faq: "Întrebări",
         searchPlaceholder: "Caută firme..."
@@ -29,6 +31,7 @@ const translations = {
         home: "Inicio",
         compare: "Comparar",
         coupons: "Cupones",
+        calculator: "",
         blog: "Blog",
         faq: "Preguntas",
         searchPlaceholder: "Buscar firmas..."
@@ -37,6 +40,7 @@ const translations = {
         home: "Home",
         compare: "Confronta",
         coupons: "Coupon",
+        calculator: "",
         blog: "Blog",
         faq: "FAQ",
         searchPlaceholder: "Cerca firm..."
@@ -114,6 +118,7 @@ export default function Header({ lang = 'en' }: HeaderProps) {
     };
 
     const getCouponsPath = () => lang === 'en' ? '/coupons' : `/${lang}/coupons`;
+    const calculatorPath = lang === 'en' || lang === 'ro' ? `/${lang}/tools/drawdown-calculator` : null;
     const getBlogPath = () => lang === 'en' ? '/blog' : `/${lang}/blog`;
 
     return (
@@ -145,6 +150,11 @@ export default function Header({ lang = 'en' }: HeaderProps) {
                         <Link href={getBlogPath()} className="hover:text-emerald-500 transition-colors">
                             {t.blog}
                         </Link>
+                        {calculatorPath && (
+                            <Link href={calculatorPath} className="hover:text-emerald-500 transition-colors">
+                                {t.calculator}
+                            </Link>
+                        )}
                         <button onClick={() => scrollToSection('faq')} className="hover:text-emerald-500 transition-colors">
                             {t.faq}
                         </button>
@@ -268,6 +278,15 @@ export default function Header({ lang = 'en' }: HeaderProps) {
                             >
                                 {t.blog}
                             </Link>
+                            {calculatorPath && (
+                                <Link
+                                    href={calculatorPath}
+                                    onClick={() => setMobileMenuOpen(false)}
+                                    className="text-left px-4 py-3 text-slate-300 hover:text-emerald-400 hover:bg-emerald-500/10 rounded-lg transition-all"
+                                >
+                                    {t.calculator}
+                                </Link>
+                            )}
                             <button
                                 onClick={() => scrollToSection('faq')}
                                 className="text-left px-4 py-3 text-slate-300 hover:text-emerald-400 hover:bg-emerald-500/10 rounded-lg transition-all"

@@ -212,5 +212,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })
     }
 
+    // 8. Free tools (EN + RO)
+    for (const lang of ['en', 'ro'] as const) {
+        sitemapEntries.push({
+            url: `${baseUrl}/${lang}/tools/drawdown-calculator`,
+            lastModified: new Date('2026-12-09'),
+            changeFrequency: 'monthly',
+            priority: 0.9,
+        })
+    }
+
     return sitemapEntries
 }
