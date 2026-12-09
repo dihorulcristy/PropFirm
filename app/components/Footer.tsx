@@ -129,6 +129,9 @@ export default function Footer({ lang = 'en' }: FooterProps) {
                             <li><Link href={`${basePath}/#compare`} className="text-slate-400 hover:text-emerald-400 transition-colors">{t.compareFirms}</Link></li>
                             <li><Link href={`${basePath}/#deal`} className="text-slate-400 hover:text-emerald-400 transition-colors">{t.dealOfTheWeek}</Link></li>
                             <li><Link href={`${basePath}/how-to-get-funded-guide`} className="text-slate-400 hover:text-emerald-400 transition-colors">{t.howToGetFunded}</Link></li>
+                            {lang === 'en' && (
+                                <li><Link href="/en/prop-firms-that-accept-us-traders" className="text-slate-400 hover:text-emerald-400 transition-colors">Prop Firms for US Traders</Link></li>
+                            )}
                             {(lang === 'en' || lang === 'ro') && (
                                 <li><Link href={`/${lang}/tools/drawdown-calculator`} className="text-slate-400 hover:text-emerald-400 transition-colors">{lang === 'ro' ? 'Calculator Drawdown' : 'Drawdown Calculator'}</Link></li>
                             )}

@@ -212,7 +212,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })
     }
 
-    // 8. Free tools (EN + RO)
+    // 8. US traders landing page (EN only)
+    sitemapEntries.push({
+        url: `${baseUrl}/en/prop-firms-that-accept-us-traders`,
+        lastModified: new Date('2026-12-09'),
+        changeFrequency: 'weekly',
+        priority: 0.9,
+    })
+
+    // 9. Free tools (EN + RO)
     for (const lang of ['en', 'ro'] as const) {
         sitemapEntries.push({
             url: `${baseUrl}/${lang}/tools/drawdown-calculator`,
