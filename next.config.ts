@@ -24,6 +24,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/coupons',
         permanent: true,
       },
+      // Old USA blog post -> verified US traders page (one page for this search intent)
+      {
+        source: '/:lang(en|ro|es|it)/blog/best-prop-firms-usa',
+        destination: '/en/prop-firms-that-accept-us-traders',
+        permanent: true,
+      },
+      {
+        source: '/blog/best-prop-firms-usa',
+        destination: '/en/prop-firms-that-accept-us-traders',
+        permanent: true,
+      },
       // Redirect /blog to /en/blog
       {
         source: '/blog',
