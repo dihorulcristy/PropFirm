@@ -29,6 +29,7 @@ export function offerRo(offer: string): string {
         .replace(/\bUp to\b/gi, 'Până la')
         .replace(/\bOFF\b/g, 'reducere')
         .replace(/\(Launch\)/g, '(lansare)')
+        .replace(/\(first evaluation\)/g, '(prima evaluare)')
         .replace(/\bBOGO\b/g, 'BOGO (1+1 gratis)');
 }
 
@@ -51,6 +52,16 @@ const commonFaqs = (firm: PropFirm): DiscountFaq[] => [
         a: `Da, primim un comision de afiliere de la ${firm.name}, fără niciun cost în plus pentru tine. Prețul pe care îl plătești este același sau mai mic decât fără link.`,
     },
 ];
+
+const priceFaqRo = (firm: PropFirm, unit = ''): DiscountFaq => {
+    const low = cheapest(firm);
+    return {
+        q: `Cât costă ${firm.name}?`,
+        a: low
+            ? `Prețul depinde de mărimea contului. Cel mai mic cont, de ${low.size}, costă ${low.price}${unit}. Toate prețurile sunt în tabelul de mai sus, în dolari.`
+            : 'Prețul depinde de mărimea contului. Vezi tabelul de prețuri de mai sus.',
+    };
+};
 
 export const discountPagesRo: DiscountPageContent[] = [
     {
@@ -151,6 +162,138 @@ export const discountPagesRo: DiscountPageContent[] = [
             {
                 q: 'Care sunt regulile la care trebuie să fiu atent?',
                 a: (firm.cons.ro || firm.cons.en).join('. ') + '.',
+            },
+            ...commonFaqs(firm),
+        ],
+    },
+    {
+        slug: 'instantfunding',
+        intro: (firm, offer) => [
+            `Codul nostru de reducere InstantFunding este ${firm.coupon}. Îl introduci la checkout și primești ${offer}.`,
+            /Pro\s*&\s*Lite/i.test(firm.offer)
+                ? 'Oferta actuală se aplică la challenge-urile Pro și Lite. La alte programe codul poate să nu meargă: la checkout vezi mereu prețul final înainte să plătești.'
+                : 'La checkout vezi mereu prețul final înainte să plătești, deci vezi dacă reducerea s-a aplicat.',
+            `InstantFunding este o firmă prop de forex${firm.features.usaAccepted ? ' care acceptă și traderi din SUA' : ''}, cu tranzacționare pe ${firm.platforms.join(', ')} și împărțire de profit ${firm.profitSplit}.`,
+        ],
+        steps: (firm) => [
+            `Copiază codul ${firm.coupon} cu butonul de mai sus.`,
+            'Apasă „Mergi la InstantFunding” și alege challenge-ul și mărimea contului.',
+            `La checkout, introdu codul ${firm.coupon} în câmpul pentru cupon și aplică-l.`,
+            'Verifică prețul redus înainte să plătești.',
+        ],
+        faqs: (firm) => [
+            {
+                q: 'La ce challenge-uri InstantFunding merge codul?',
+                a: /Pro\s*&\s*Lite/i.test(firm.offer)
+                    ? 'Oferta actuală este pentru challenge-urile Pro și Lite. Dacă un program nu e eligibil, la checkout vei vedea prețul întreg.'
+                    : 'Depinde de oferta actuală. La checkout vezi dacă reducerea s-a aplicat înainte să plătești.',
+            },
+            {
+                q: `Ce fac dacă codul ${firm.coupon} nu funcționează?`,
+                a: 'Verifică să nu ai spații înainte sau după cod și că l-ai scris exact. Dacă tot nu merge, scrie-ne prin pagina de contact și verificăm în aceeași zi.',
+            },
+            {
+                q: 'Pot tranzacționa la InstantFunding din România?',
+                a: 'Da, InstantFunding acceptă traderi din România. Contul se deschide online.',
+            },
+            priceFaqRo(firm),
+            ...commonFaqs(firm),
+        ],
+    },
+    {
+        slug: 'funded-trader-markets',
+        intro: (firm, offer) => [
+            `La Funded Trader Markets (FTM) nu ai nevoie de cod de reducere acum. Oferta pe care o vedem azi, ${offer}, se aplică automat la checkout când intri prin butonul de pe această pagină.`,
+            `FTM este o firmă prop de forex cu programe 1-Step (Nitro), 2-Step (Plus) și Instant. Tranzacționezi forex, mărfuri, indici și crypto pe ${firm.platforms.join(', ')}, cu levier de până la 1:100, știri permise și fără limită de timp.`,
+            'Verifică prețul din coș înainte să plătești: reducerea e deja inclusă.',
+        ],
+        steps: () => [
+            'Apasă „Mergi la Funded Trader Markets” de pe această pagină.',
+            'Alege programul (1-Step, 2-Step sau Instant) și mărimea contului.',
+            'Verifică prețul din coș: reducerea este deja aplicată.',
+            'Completează datele și plătește.',
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Există un cod de reducere Funded Trader Markets?',
+                a: `Nu în acest moment: oferta actuală (${offer}) se aplică automat, fără cod. Dacă FTM trece la coduri, îl afișăm pe această pagină.`,
+            },
+            priceFaqRo(firm),
+            {
+                q: 'Cum se fac plățile la FTM?',
+                a: 'Plățile sunt la cerere, în crypto sau prin Rise, cu împărțire de profit de până la 90%.',
+            },
+            {
+                q: 'Pot tranzacționa la FTM din România?',
+                a: 'Da, FTM acceptă traderi din România. Challenge-ul se cumpără online.',
+            },
+            {
+                q: 'La ce reguli trebuie să fiu atent?',
+                a: (firm.cons.ro || firm.cons.en).join('. ') + '.',
+            },
+            ...commonFaqs(firm),
+        ],
+    },
+    {
+        slug: 'vest-markets',
+        intro: (firm, offer) => [
+            `Codul nostru Vest Markets este ${firm.coupon}. Îți dă ${offer} la contul finanțat. Poți intra și direct prin butonul de pe această pagină.`,
+            'Vest Markets este o firmă prop pentru perpetuals, de la Vest Labs. Nu există evaluare: cumperi direct un cont finanțat și tranzacționezi perpetuals pe crypto, acțiuni și mărfuri 24/7, pe terminalul web Vest.',
+            `Taxa este egală cu drawdown-ul maxim al contului (${firm.maxDD}), împărțirea profitului ajunge până la 95%, iar profitul îl primești în USDC, direct în portofel.`,
+        ],
+        steps: (firm) => [
+            `Copiază codul ${firm.coupon} cu butonul de mai sus.`,
+            'Apasă „Mergi la Vest Markets” și conectează-ți sau creează-ți portofelul.',
+            'Alege mărimea contului.',
+            `Introdu ${firm.coupon} drept cod de referral, dacă ți se cere, și verifică prețul înainte să plătești.`,
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Mai funcționează codul Vest Markets?',
+                a: `Da, îl verificăm zilnic. Oferta actuală: ${offer} cu codul ${firm.coupon}.`,
+            },
+            {
+                q: 'Există evaluare la Vest Markets?',
+                a: 'Nu. Vest Markets vinde conturi finanțate instant: începi direct pe contul finanțat, fără challenge.',
+            },
+            priceFaqRo(firm),
+            {
+                q: 'La ce reguli trebuie să fiu atent?',
+                a: (firm.cons.ro || firm.cons.en).join('. ') + '.',
+            },
+            ...commonFaqs(firm),
+        ],
+    },
+    {
+        slug: 'breakout',
+        intro: (firm, offer) => [
+            `Breakout nu folosește un cod de reducere public. Prin linkul nostru primești ${offer.replace(/\s*\((first evaluation|prima evaluare)\)/i, '')} la prima evaluare, aplicat automat la checkout.`,
+            'Breakout este o firmă prop crypto deținută de Kraken. Plătești o singură dată pentru o evaluare 1-Step (Turbo, Pro sau Classic) și tranzacționezi 63 de piețe perpetuals 24/7: BTC, ETH, SOL, Nasdaq 100, S&P 500, aur și petrol.',
+            `Reguli: pierdere zilnică 3%, drawdown maxim static de 3-6% în funcție de plan, fără limită de timp și fără zile minime. Împărțire profit ${firm.profitSplit}, cu plăți la cerere în USDC.`,
+        ],
+        steps: () => [
+            'Apasă „Mergi la Breakout” de pe această pagină.',
+            'Alege planul (Turbo, Pro sau Classic) și mărimea contului.',
+            'Verifică prețul la checkout: acolo se aplică reducerea pentru prima evaluare.',
+            'Plătește și începi să tranzacționezi pe terminalul Breakout.',
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Există un cod de reducere Breakout?',
+                a: `Pentru oferta noastră nu ai de completat niciun cod. Prin linkul nostru primești ${offer}, aplicat automat la checkout. Codurile de pe alte site-uri sunt adesea expirate.`,
+            },
+            {
+                q: 'Care e diferența dintre Turbo, Pro și Classic?',
+                a: 'Turbo e cel mai ieftin, cu drawdown-ul cel mai strâns (3% static, țintă 9%). Pro e planul de mijloc (5% static, țintă 12%). Classic costă cel mai mult, dar are drawdown-ul cel mai larg (6% static, țintă 10%). Toate au o singură etapă și pierdere zilnică de 3%.',
+            },
+            priceFaqRo(firm, ' (planul 1-Step Pro; Turbo pornește mai jos)'),
+            {
+                q: 'Cum se fac plățile la Breakout?',
+                a: 'După ce ești finanțat, poți retrage oricând, 24/7, în USDC. Minimul este $50 după împărțirea profitului. Împărțirea standard e 80%; poți face upgrade la 90% la checkout.',
+            },
+            {
+                q: 'Pot tranzacționa la Breakout din România?',
+                a: 'Breakout spune că servește traderi din peste 160 de țări. Verifică la checkout dacă țara ta e eligibilă înainte să plătești.',
             },
             ...commonFaqs(firm),
         ],

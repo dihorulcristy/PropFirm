@@ -230,4 +230,102 @@ export const discountPagesEn: DiscountPageContent[] = [
             ...commonFaqsEn(firm),
         ],
     },
+    {
+        slug: 'funded-trader-markets',
+        intro: (firm, offer) => [
+            `Funded Trader Markets (FTM) does not need a discount code right now. The offer we see today, ${offer}, is applied automatically at checkout when you go through the button on this page.`,
+            `FTM is a forex prop firm with 1-Step (Nitro), 2-Step (Plus) and Instant programs. You trade forex, commodities, indices and crypto on ${firm.platforms.join(', ')}, with up to 1:100 leverage, news trading allowed and no time limit.`,
+            'Check the price in the cart before you pay: it already includes the discount.',
+        ],
+        steps: () => [
+            'Click "Go to Funded Trader Markets" on this page.',
+            'Choose the program (1-Step, 2-Step or Instant) and the account size.',
+            'Check the price in the cart: the discount is already applied.',
+            'Complete your details and pay.',
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Is there a Funded Trader Markets discount code?',
+                a: `Not at the moment: the current offer (${offer}) is applied automatically, without a code. If FTM switches to codes, this page will show the code.`,
+            },
+            priceFaq(firm),
+            {
+                q: 'How do FTM payouts work?',
+                a: `Payouts are on demand, paid in crypto or via Rise, with a profit split of ${firm.profitSplit.toLowerCase()}.`,
+            },
+            {
+                q: 'Which rules should I watch out for?',
+                a: firm.cons.en.join('. ') + '.',
+            },
+            {
+                q: 'Does FTM have a perpetuals program?',
+                a: 'Yes, FTM Perps (FTM ∞) is a separate program for crypto, stock and index perpetuals on FTM Terminal. You can find it in the perpetuals section of ProFirmsHub.',
+            },
+            ...commonFaqsEn(firm),
+        ],
+    },
+    {
+        slug: 'vest-markets',
+        intro: (firm, offer) => [
+            `Our Vest Markets referral code is ${firm.coupon}. It gives you ${offer} on your funded account, and you can also join through the button on this page.`,
+            'Vest Markets is a perpetuals prop firm from Vest Labs. There is no evaluation: you buy an instant funded account and trade crypto, stock and commodity perpetuals 24/7 on the Vest web terminal.',
+            `The fee equals the account's max drawdown (${firm.maxDD}), the profit split goes ${firm.profitSplit.toLowerCase()} and profits are paid in USDC to your wallet.`,
+        ],
+        steps: (firm) => [
+            `Copy the code ${firm.coupon} with the button above.`,
+            'Click "Go to Vest Markets" and connect or create your wallet.',
+            'Choose the account size.',
+            `Enter ${firm.coupon} as your referral code if asked and check the price before you pay.`,
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Is the Vest Markets code still working?',
+                a: `Yes. We check it every day. Current offer: ${offer} with code ${firm.coupon}.`,
+            },
+            {
+                q: 'Is there an evaluation at Vest Markets?',
+                a: 'No. Vest Markets sells instant funded accounts: you start trading the funded account right away, with no challenge to pass.',
+            },
+            priceFaq(firm),
+            {
+                q: 'Which rules should I watch out for?',
+                a: firm.cons.en.join('. ') + '.',
+            },
+            ...commonFaqsEn(firm),
+        ],
+    },
+    {
+        slug: 'breakout',
+        intro: (firm, offer) => [
+            `Breakout does not use a public discount code. Through our link you get ${offer.replace(/\s*\(first evaluation\)/i, '')} on your first evaluation, applied automatically at checkout.`,
+            'Breakout is a crypto-native prop firm owned by Kraken. You pay a one-time fee for a 1-Step evaluation (Turbo, Pro or Classic) and trade 63 perpetual markets 24/7: BTC, ETH, SOL, the Nasdaq 100, the S&P 500, gold and oil.',
+            `Rules: 3% daily loss, 3-6% static max drawdown depending on the plan, no time limit and no minimum trading days. Profit split ${firm.profitSplit}, with payouts on demand in USDC.`,
+        ],
+        steps: () => [
+            'Click "Go to Breakout" on this page.',
+            'Choose the plan (Turbo, Pro or Classic) and the account size.',
+            'Check the price at checkout: the first-evaluation discount is applied there.',
+            'Pay and start trading on the Breakout terminal.',
+        ],
+        faqs: (firm, offer) => [
+            {
+                q: 'Is there a Breakout discount code?',
+                a: `There is no public code field to fill in for our offer. Going through our link gives you ${offer}, applied automatically at checkout. Codes you see on other websites are often expired.`,
+            },
+            {
+                q: 'What is the difference between Turbo, Pro and Classic?',
+                a: 'Turbo is the cheapest with the tightest drawdown (3% static, 9% target). Pro is the middle plan (5% static, 12% target). Classic costs the most but gives the widest drawdown (6% static, 10% target). All three have one phase and a 3% daily loss limit.',
+            },
+            priceFaq(firm, ' (1-Step Pro; Turbo starts lower)'),
+            {
+                q: 'How do Breakout payouts work?',
+                a: 'Once funded, you can withdraw any time, 24/7, in USDC. The minimum is $50 after the split. The default split is 80%; you can upgrade to 90% at checkout.',
+            },
+            {
+                q: 'Is Breakout owned by Kraken?',
+                a: 'Yes, Kraken acquired Breakout in 2025. The evaluation is still simulated trading and the fee is not refunded if you fail.',
+            },
+            ...commonFaqsEn(firm),
+        ],
+    },
 ];
