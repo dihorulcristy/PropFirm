@@ -298,7 +298,7 @@ Forex is generally easier for beginners to learn. Futures can be more volatile b
 [→ Start Trading](https://pro.tradingcult.com?ref=AFF370DC)
 
 ### 💰 Best Budget: Funded Futures Network
-**60% OFF** with code `NEXUS`
+**70% OFF** with code `NEXUS`
 [→ Start Trading](https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN)
 
 ### ⭐ Best Reputation: FTMO

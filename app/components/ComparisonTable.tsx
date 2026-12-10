@@ -620,7 +620,7 @@ const baseFirms: Firm[] = [
         price: '$104.40',
         oldPrice: '$348',
         coupon: 'NEXUS',
-        offer: '60% OFF (Winter Holiday Sale)',
+        offer: '70% OFF (Winter Holiday Sale)',
         action: 'Get Funded',
         link: 'https://app.fundedfuturesnetwork.com/?ref=HERGHILIGIU-CRISTIAN',
         logoUrl: '/logos/funded-futures-network.png',

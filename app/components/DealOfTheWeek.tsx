@@ -25,7 +25,7 @@ const translations = {
         discount5: "5% DISCOUNT",
         challengeAccounts: "CHALLENGE ACCOUNTS",
         nowJust: "now just",
-        ffnOff: "60% OFF Steady & Max (Winter Holiday Sale)",
+        ffnOff: "70% OFF Steady & Max (Winter Holiday Sale)",
         ffnBogo: "with code NEXUS"
     },
     ro: {
