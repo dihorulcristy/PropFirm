@@ -17,9 +17,9 @@
             "promoText": "15% off every challenge with code CULT15"
         },
         "fundingpips": {
-            "discount": "5% OFF",
-            "coupon": "b5420489",
-            "promoText": "Your code offers 5% discount"
+            "discount": "22% OFF (Christmas Sale)",
+            "coupon": "XMAS22",
+            "promoText": "22% off all accounts with code XMAS22"
         },
         "funderpro": {
             "discount": "20% OFF",
@@ -32,9 +32,9 @@
             "promoText": "Your code offers 10% discount"
         },
         "dominionfunding": {
-            "discount": "5% OFF",
-            "coupon": "PROPHUB",
-            "promoText": "Your code offers 5% discount"
+            "discount": "25% OFF (Christmas Sale)",
+            "coupon": "SANTA25",
+            "promoText": "25% off every evaluation with code SANTA25"
         },
         "fundedfuturesnetwork": {
             "discount": "70% OFF (Winter Holiday Sale)",
@@ -42,9 +42,9 @@
             "promoText": "70% off Steady and Max accounts with code NEXUS"
         },
         "instantfunding": {
-            "discount": "30% OFF (Pro & Lite)",
-            "coupon": "IF30",
-            "promoText": "30% OFF Pro & Lite with code IF30 (not valid on Evolve)"
+            "discount": "35% OFF (Pro & Lite)",
+            "coupon": "IF35",
+            "promoText": "35% OFF Pro & Lite with code IF35 (not valid on Evolve)"
         }
     }
 }

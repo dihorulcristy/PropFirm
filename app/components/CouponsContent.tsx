@@ -174,7 +174,6 @@ const DEAL_ORDER = [
     'funded-trader-markets-perps',
     'vest-markets',
     'breakout',
-    'nexgen-protrader-funding',
     'tradingcult',
     'the-concept-trading',
     'fundingpips',
@@ -186,7 +185,7 @@ const DEAL_ORDER = [
 ];
 
 // Firms highlighted in the "Flash Sales" sidebar
-const FLASH_SALE_SLUGS = ['funded-futures-network', 'nexgen-protrader-funding', 'the-concept-trading', 'ftmo'];
+const FLASH_SALE_SLUGS = ['funded-futures-network', 'funded-trader-markets', 'the-concept-trading', 'ftmo'];
 const FLASH_SALE_STYLES = [
     { box: 'from-yellow-900/60 to-yellow-950/60 border-yellow-500/30', text: 'text-yellow-400' },
     { box: 'from-orange-900/60 to-orange-950/60 border-orange-500/30', text: 'text-orange-400' },
@@ -201,7 +200,9 @@ const orderIndex = (slug: string) => {
 };
 
 // All deals come from lib/firms-data.ts so the coupons page always matches the rest of the site
-const allDeals: DealFirm[] = [...allPropFirms]
+// (firms without a current offer are left out: this page only lists active deals)
+const allDeals: DealFirm[] = allPropFirms
+    .filter((firm) => firm.offer)
     .sort((a, b) => orderIndex(a.slug) - orderIndex(b.slug) || b.rating - a.rating)
     .map((firm) => ({
         id: firm.id,

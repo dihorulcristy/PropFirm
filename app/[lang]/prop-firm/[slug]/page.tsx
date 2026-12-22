@@ -36,11 +36,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const baseUrl = 'https://profirmshub.com';
     const path = `/${lang}/prop-firm/${slug}`;
 
-    const titles = {
+    // firm.offer is empty when the firm has no promotion right now
+    const titles = firm.offer ? {
         en: `${firm.name} Review 2026 – ${firm.offer} Discount Code & Pricing`,
         ro: `${firm.name} Recenzie 2026 – ${firm.offer} Cod Reducere & Prețuri`,
         es: `${firm.name} Reseña 2026 – ${firm.offer} Código Descuento & Precios`,
         it: `${firm.name} Recensione 2026 – ${firm.offer} Codice Sconto & Prezzi`
+    } : {
+        en: `${firm.name} Review 2026 – Pricing, Rules & Discounts`,
+        ro: `${firm.name} Recenzie 2026 – Prețuri, Reguli & Reduceri`,
+        es: `${firm.name} Reseña 2026 – Precios, Reglas & Descuentos`,
+        it: `${firm.name} Recensione 2026 – Prezzi, Regole & Sconti`
     };
 
     const hasCode = !!firm.coupon && !/^no code/i.test(firm.coupon);
@@ -50,10 +56,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const codeIt = hasCode ? ` con il codice ${firm.coupon}` : ' (nessun codice)';
 
     const descriptions = {
-        en: `${firm.name} review: ${firm.profitSplit} profit split, ${firm.maxDD} max drawdown. Get ${firm.offer}${codeEn}. Full pricing, rules & trader reviews.`,
-        ro: `${firm.name} recenzie: ${firm.profitSplit} împărțire profit, ${firm.maxDD} drawdown maxim. Obține ${firm.offer}${codeRo}. Prețuri, reguli și recenzii.`,
-        es: `${firm.name} reseña: ${firm.profitSplit} división de ganancias, ${firm.maxDD} drawdown máximo. Obtén ${firm.offer}${codeEs}. Precios, reglas y reseñas.`,
-        it: `${firm.name} recensione: ${firm.profitSplit} divisione dei profitti, ${firm.maxDD} drawdown massimo. Ottieni ${firm.offer}${codeIt}. Prezzi, regole e recensioni.`
+        en: `${firm.name} review: ${firm.profitSplit} profit split, ${firm.maxDD} max drawdown.${firm.offer ? ` Get ${firm.offer}${codeEn}.` : ''} Full pricing, rules & trader reviews.`,
+        ro: `${firm.name} recenzie: ${firm.profitSplit} împărțire profit, ${firm.maxDD} drawdown maxim.${firm.offer ? ` Obține ${firm.offer}${codeRo}.` : ''} Prețuri, reguli și recenzii.`,
+        es: `${firm.name} reseña: ${firm.profitSplit} división de ganancias, ${firm.maxDD} drawdown máximo.${firm.offer ? ` Obtén ${firm.offer}${codeEs}.` : ''} Precios, reglas y reseñas.`,
+        it: `${firm.name} recensione: ${firm.profitSplit} divisione dei profitti, ${firm.maxDD} drawdown massimo.${firm.offer ? ` Ottieni ${firm.offer}${codeIt}.` : ''} Prezzi, regole e recensioni.`
     };
 
     return {
@@ -403,7 +409,7 @@ export default async function PropFirmPage({ params }: PageProps) {
                             rel="sponsored nofollow noopener"
                             className="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-emerald-500 px-10 py-5 text-xl font-bold text-white shadow-lg hover:shadow-emerald-900/40 transition-all hover:scale-105"
                         >
-                            {t.getFunded} – {firm.offer}
+                            {t.getFunded}{firm.offer && ` – ${firm.offer}`}
                             <ExternalLink className="h-5 w-5" />
                         </a>
                         {firm.coupon && firm.coupon !== 'No Code' && (

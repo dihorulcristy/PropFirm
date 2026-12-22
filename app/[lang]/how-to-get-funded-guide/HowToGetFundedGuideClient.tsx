@@ -6,6 +6,7 @@ import { Search, TrendingUp, DollarSign, ChevronDown, ChevronUp, ArrowRight } fr
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import type { Locale } from '@/lib/i18n/config';
+import { allPropFirms } from '@/lib/firms-data';
 
 interface HowToGetFundedGuideClientProps {
     lang: Locale;
@@ -255,6 +256,12 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
         }
     };
 
+    // Offer, code and link come from lib/firms-data.ts so this page never shows an expired deal.
+    const withLiveOffer = <T extends { name: string }>(picks: T[]) => picks.map((pick) => {
+        const live = allPropFirms.find((f) => f.name === pick.name);
+        return live ? { ...pick, offer: live.offer, coupon: /^no code/i.test(live.coupon) ? '' : live.coupon, link: live.link } : pick;
+    });
+
     const topPicks: { [key: string]: any[] } = {
         cheapest: [
             { name: 'FundingPips', logo: 'https://logo.clearbit.com/fundingpips.com', rating: 4.8, price: '$399', advantage: lang === 'ro' ? 'Cel Mai Accesibil' : 'Most Affordable', link: 'https://app.fundingpips.com/register?ref=b5420489', coupon: 'b5420489', offer: '5% OFF' },
@@ -394,7 +401,7 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
                                     </tr>
                                 </thead>
                                 <tbody className="bg-slate-950">
-                                    {topPicks[activeFilter].map((firm, index) => (
+                                    {withLiveOffer(topPicks[activeFilter]).map((firm, index) => (
                                         <tr key={index} className="border-t border-slate-800 hover:bg-slate-900/50 transition-colors">
                                             <td className="p-4">
                                                 <div className="flex items-center gap-3">
@@ -420,7 +427,7 @@ export default function HowToGetFundedGuideClient({ lang }: HowToGetFundedGuideC
 
                         {/* Mobile Cards */}
                         <div className="md:hidden space-y-4">
-                            {topPicks[activeFilter].map((firm, index) => (
+                            {withLiveOffer(topPicks[activeFilter]).map((firm, index) => (
                                 <div key={index} className="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-emerald-500/50 transition-all">
                                     <div className="flex items-center justify-between mb-4">
                                         <div className="flex items-center gap-3">

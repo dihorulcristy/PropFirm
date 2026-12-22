@@ -61,7 +61,7 @@ export const allPropFirms: PropFirm[] = [
         price: '$476',
         oldPrice: '$595',
         coupon: 'No Code',
-        offer: '20% OFF',
+        offer: '20% OFF ($100K)',
         link: 'https://join.ftmo.com/4354',
         logoUrl: '/logos/ftmo.png',
         platforms: ['MT4/5', 'cTrader', 'DXtrade'],
@@ -209,8 +209,8 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: '80-100%',
         price: '$399',
         oldPrice: '$399',
-        coupon: 'b5420489',
-        offer: '5% OFF',
+        coupon: 'XMAS22',
+        offer: '22% OFF (Christmas Sale)',
         link: 'https://app.fundingpips.com/register?ref=b5420489',
         logoUrl: '/logos/fundingpips.png',
         platforms: ['Match-Trader', 'cTrader', 'TradeLocker'],
@@ -405,8 +405,8 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: 'Up to 90%',
         price: '$559',
         oldPrice: '$559',
-        coupon: 'PROPHUB',
-        offer: '5% OFF',
+        coupon: 'SANTA25',
+        offer: '25% OFF (Christmas Sale)',
         link: 'https://dominionfunding.trade//?affId=06bqracaI4',
         logoUrl: '/logos/dominion-funding.png',
         platforms: ['cTrader', 'Match-Trader'],
@@ -506,8 +506,8 @@ export const allPropFirms: PropFirm[] = [
         profitSplit: '80%',
         price: '$39',
         oldPrice: '$39',
-        coupon: 'IF30',
-        offer: '30% OFF (Pro & Lite)',
+        coupon: 'IF35',
+        offer: '35% OFF (Pro & Lite)',
         link: 'https://instantfunding.com/?partner=419',
         logoUrl: '/logos/instantfunding.png',
         platforms: ['MT5', 'cTrader', 'Match-Trader'],
@@ -545,56 +545,6 @@ export const allPropFirms: PropFirm[] = [
             en: ['Only 80% profit split', 'Discount code not valid on every program', '14-day payout cycle'],
             ro: ['Doar 80% împărțire profit', 'Codul de reducere nu e valabil pe toate programele', 'Ciclu de plată de 14 zile'],
             es: ['Solo 80% división de ganancias', 'El código no es válido en todos los programas', 'Ciclo de pago de 14 días']
-        }
-    },
-    {
-        id: 19,
-        slug: 'nexgen-protrader-funding',
-        name: 'Nexgen ProTrader Funding',
-        rating: 4.7,
-        verified: true,
-        maxDD: '3-7%',
-        profitSplit: '100%',
-        price: '$63.80/mo',
-        oldPrice: '$319',
-        coupon: 'PFH',
-        offer: '80% OFF',
-        link: 'https://nexgenprotraderfunding.com/?linkId=lp_263534&sourceId=herghiligiu-cristian&tenantId=protraderfunding&affS1=profirmshub',
-        logoUrl: '/logos/nexgen-protrader.jpg',
-        platforms: ['TradingView', 'Sierra Chart', 'CQG', 'Multi Charts', 'Bluewater', 'Agenda Trader', 'ZlanTrader', 'AdvancedTS', 'MotiveWave', 'Book Map', 'Jigsaw', 'Linn Soft', 'Rocket Scooter', 'Go Charting'],
-        challengeType: '1-Step',
-        marketType: 'futures',
-        features: {
-            instantFunding: true,
-            hftAllowed: false,
-            newsTrading: true,
-            cryptoPayout: false,
-            usaAccepted: true,
-            noTimeLimit: true,
-            weeklyPayouts: true,
-        },
-        payoutDays: 1,
-        capitalPricing: {
-            25000: { price: '$29.80/mo', oldPrice: '$149' },
-            50000: { price: '$49.80/mo', oldPrice: '$249' },
-            75000: { price: '$59.80/mo', oldPrice: '$299' },
-            100000: { price: '$63.80/mo', oldPrice: '$319' },
-            150000: { price: '$79.80/mo', oldPrice: '$399' },
-        },
-        description: {
-            en: 'Nexgen ProTrader Funding offers an innovative subscription-based futures evaluation program. With just 1 day to pass and up to 100% profit split after 16 payouts, it\'s perfect for consistent traders looking for affordable entry into futures trading.',
-            ro: 'Nexgen ProTrader Funding oferă un program innovativ de evaluare futures bazat pe abonament. Cu doar 1 zi pentru a trece și până la 100% împărțire profit după 16 plăți, este perfect pentru traderii constanți care caută o intrare accesibilă în trading pe futures.',
-            es: 'Nexgen ProTrader Funding ofrece un innovador programa de evaluación de futuros basado en suscripción. Con solo 1 día para pasar y hasta 100% de división de ganancias después de 16 pagos, es perfecto para traders consistentes que buscan una entrada asequible al trading de futuros.'
-        },
-        pros: {
-            en: ['80% OFF Evals (Code: PFH)', '40% OFF Instant & Activation (Code: PFH40)', 'Up to 100% profit split', '1-Step evaluation', 'USA traders accepted', 'Subscription-based (low entry cost)', 'Same Drawdown in ALL accounts (Evals and Funded)', 'Up to 5 funded accounts', 'Built-in trade copier available'],
-            ro: ['80% reducere Evaluări (Cod: PFH)', '40% reducere Instant & Activare (Cod: PFH40)', 'Până la 100% împărțire profit', 'Evaluare 1-Step', 'Traderi din SUA acceptați', 'Bazat pe abonament (cost de intrare redus)', 'Același Drawdown în TOATE conturile (Evaluare și Finanțate)', 'Până la 5 conturi finanțate', 'Trade copier integrat disponibil'],
-            es: ['80% dto. Evaluaciones (Código: PFH)', '40% dto. Instantáneas y Activación (Código: PFH40)', 'Hasta 100% división de ganancias', 'Evaluación 1-Step', 'Traders de EE.UU. aceptados', 'Basado en suscripción (bajo costo de entrada)', 'Mismo Drawdown en TODAS las cuentas (Evaluación y Financiadas)', 'Hasta 5 cuentas financiadas', 'Copiadora de operaciones integrada disponible']
-        },
-        cons: {
-            en: ['Futures only', 'Subscription model (recurring payments)'],
-            ro: ['Doar futures', 'Model de abonament (plăți recurente)'],
-            es: ['Solo futuros', 'Modelo de suscripción (pagos recurrentes)']
         }
     },
     {
@@ -806,10 +756,10 @@ export const allPropFirms: PropFirm[] = [
         verified: true,
         maxDD: 'EOD Trailing',
         profitSplit: '90%',
-        price: '$136/mo',
+        price: '$169/mo',
         oldPrice: '$169/mo',
         coupon: 'No Code',
-        offer: '20% OFF',
+        offer: '', // no promotion right now: pages show "no active discount"
         link: 'https://join.ftmo.com/futures/4354',
         logoUrl: '/logos/ftmo.png',
         platforms: ['Futures platforms'],
@@ -826,19 +776,19 @@ export const allPropFirms: PropFirm[] = [
         },
         payoutDays: 4,
         capitalPricing: {
-            50000: { price: '$84/mo', oldPrice: '$119/mo' },
-            100000: { price: '$136/mo', oldPrice: '$169/mo' },
-            150000: { price: '$207/mo', oldPrice: '$229/mo' },
+            50000: { price: '$119/mo', oldPrice: '$119/mo' },
+            100000: { price: '$169/mo', oldPrice: '$169/mo' },
+            150000: { price: '$229/mo', oldPrice: '$229/mo' },
         },
         description: {
-            en: 'FTMO Futures brings the most trusted name in prop trading to futures. Choose a Growth or Pro plan from $50K to $150K, hit the profit target with an end-of-day trailing drawdown (no intraday trailing), and get a Sim-Funded account with a 90% payout ratio, payouts every 4 days, news trading allowed, no activation fee and no consistency rule once funded. Cyber Monday: up to 30% OFF.',
-            ro: 'FTMO Futures aduce cel mai de încredere nume din prop trading pe piața futures. Alegi un plan Growth sau Pro de la $50K la $150K, atingi ținta de profit cu drawdown trailing la final de zi (fără trailing intraday) și primești un cont Sim-Funded cu 90% împărțire profit, plăți la fiecare 4 zile, știri permise, fără taxă de activare și fără regulă de consistență pe contul finanțat. Cyber Monday: până la 30% reducere.',
-            es: 'FTMO Futures lleva el nombre más confiable del prop trading a los futuros. Elige un plan Growth o Pro de $50K a $150K, alcanza el objetivo de ganancia con drawdown trailing al final del día (sin trailing intradía) y obtén una cuenta Sim-Funded con 90% de división, pagos cada 4 días, trading de noticias permitido, sin tarifa de activación y sin regla de consistencia una vez financiado. Cyber Monday: hasta 30% de descuento.'
+            en: 'FTMO Futures brings the most trusted name in prop trading to futures. Choose a Growth or Pro plan from $50K to $150K, hit the profit target with an end-of-day trailing drawdown (no intraday trailing), and get a Sim-Funded account with a 90% payout ratio, payouts every 4 days, news trading allowed, no activation fee and no consistency rule once funded.',
+            ro: 'FTMO Futures aduce cel mai de încredere nume din prop trading pe piața futures. Alegi un plan Growth sau Pro de la $50K la $150K, atingi ținta de profit cu drawdown trailing la final de zi (fără trailing intraday) și primești un cont Sim-Funded cu 90% împărțire profit, plăți la fiecare 4 zile, știri permise, fără taxă de activare și fără regulă de consistență pe contul finanțat.',
+            es: 'FTMO Futures lleva el nombre más confiable del prop trading a los futuros. Elige un plan Growth o Pro de $50K a $150K, alcanza el objetivo de ganancia con drawdown trailing al final del día (sin trailing intradía) y obtén una cuenta Sim-Funded con 90% de división, pagos cada 4 días, trading de noticias permitido, sin tarifa de activación y sin regla de consistencia una vez financiado.'
         },
         pros: {
-            en: ['20% OFF', 'Backed by FTMO ($650M+ paid since 2015)', '90% payout ratio', 'EOD drawdown, no intraday trailing', 'No consistency rule when Sim-Funded', 'Payouts every 4 days', 'No activation fee'],
-            ro: ['20% reducere', 'Susținut de FTMO ($650M+ plătiți din 2015)', '90% împărțire profit', 'Drawdown EOD, fără trailing intraday', 'Fără regulă de consistență pe contul finanțat', 'Plăți la fiecare 4 zile', 'Fără taxă de activare'],
-            es: ['20% de descuento', 'Respaldado por FTMO ($650M+ pagados desde 2015)', '90% de división de ganancias', 'Drawdown EOD, sin trailing intradía', 'Sin regla de consistencia en Sim-Funded', 'Pagos cada 4 días', 'Sin tarifa de activación']
+            en: ['Backed by FTMO ($650M+ paid since 2015)', '90% payout ratio', 'EOD drawdown, no intraday trailing', 'No consistency rule when Sim-Funded', 'Payouts every 4 days', 'No activation fee'],
+            ro: ['Susținut de FTMO ($650M+ plătiți din 2015)', '90% împărțire profit', 'Drawdown EOD, fără trailing intraday', 'Fără regulă de consistență pe contul finanțat', 'Plăți la fiecare 4 zile', 'Fără taxă de activare'],
+            es: ['Respaldado por FTMO ($650M+ pagados desde 2015)', '90% de división de ganancias', 'Drawdown EOD, sin trailing intradía', 'Sin regla de consistencia en Sim-Funded', 'Pagos cada 4 días', 'Sin tarifa de activación']
         },
         cons: {
             en: ['Monthly subscription pricing', '40% consistency rule during evaluation', 'Payout caps per request (Growth from $2,500)', 'Max 3 Sim-Funded accounts'],

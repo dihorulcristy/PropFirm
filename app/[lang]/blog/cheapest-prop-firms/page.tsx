@@ -3,6 +3,7 @@ import Footer from '../../../components/Footer';
 import Link from 'next/link';
 import { ArrowLeft, DollarSign, TrendingDown, Zap, CheckCircle, Award } from 'lucide-react';
 import type { Metadata } from 'next';
+import { allPropFirms } from '@/lib/firms-data';
 
 export const metadata: Metadata = {
     title: 'Cheapest Prop Firms Under $100 in 2026 (15 Budget Options) | ProFirmsHub',
@@ -105,7 +106,11 @@ const cheapestFirms = [
         link: 'https://dominionfunding.trade//?affId=06bqracaI4',
         highlight: 'Fee refunded on your 2nd reward',
     },
-];
+].map((firm) => {
+    // Offer, code and link come from lib/firms-data.ts so this page never shows an expired deal.
+    const live = allPropFirms.find((f) => f.name === firm.name);
+    return live ? { ...firm, discount: live.offer || 'No active discount', coupon: live.coupon, link: live.link } : firm;
+});
 
 export default function CheapestPropFirmsPage() {
     return (

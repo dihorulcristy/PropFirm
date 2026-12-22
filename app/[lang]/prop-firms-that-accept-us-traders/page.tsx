@@ -19,9 +19,9 @@ import { discountPath } from '@/lib/discount-registry';
 // - The Concept Trading: US residents accepted on TradeLocker only (not MT5).
 // - Funded Futures Network: US not on its published restricted list (country trackers).
 // - FunderPro Futures: US not on its help-center restricted list; Quantower/ATAS/DeepCharts/WebTrader.
-// - Nexgen ProTrader Funding: US company (Nexgen ProTrader Funding LLC, Sarasota, Florida).
 // Checked and left out (2026-12-09):
 // - TradingCult: the United States is on its restricted-jurisdictions list (site footer).
+// Removed 2026-12-22: Nexgen ProTrader Funding, which stopped operating on 2026-10-01.
 // Offers, codes and prices come from lib/firms-data.ts.
 
 export const revalidate = 86400;
@@ -59,10 +59,6 @@ const notes: Record<string, { usNote: string; bestFor: string }> = {
         usNote: 'Accepts US traders: the United States is not on its list of restricted countries. You trade CME, CBOT, NYMEX, COMEX and Eurex futures on Quantower, ATAS, DeepCharts or a browser WebTrader, so there is no MetaTrader restriction.',
         bestFor: 'Futures traders who want a monthly plan with no activation fee (Beginner plan).',
     },
-    'nexgen-protrader-funding': {
-        usNote: 'A US company (Nexgen ProTrader Funding LLC, based in Sarasota, Florida) built for US futures traders.',
-        bestFor: 'Futures traders who want a monthly subscription and a long list of charting platforms.',
-    },
 };
 
 const SLUGS = Object.keys(notes);
@@ -95,7 +91,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (lang !== 'en') return { title: 'Not Found' };
     const year = new Date().getFullYear();
     const title = `Prop Firms That Accept US Traders (${year}): Verified List & Discount Codes`;
-    const description = 'Prop firms that accept traders from the USA, checked against each firm\'s own rules: 3 forex firms and 3 futures firms, with prices, rules and working discount codes.';
+    const description = 'Prop firms that accept traders from the USA, checked against each firm\'s own rules: 3 forex firms and 2 futures firms, with prices, rules and working discount codes.';
     return {
         title,
         description,

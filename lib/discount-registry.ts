@@ -50,6 +50,9 @@ export const discountUi = {
         metaTitle: (name: string, month: string, offer: string) => `${name} Discount Code ${month}: ${offer}`,
         metaDescription: (name: string, offer: string, code: string | null) =>
             `Working ${name} discount code: ${offer}${code ? ` with code ${code}` : ' (no code needed, applied automatically)'}. How to apply it step by step, prices per account and FAQ.`,
+        noOffer: 'No active discount',
+        noOfferDescription: (name: string, month: string) =>
+            `Is there a ${name} discount code in ${month}? Not right now. We check the firm's website every day: current prices per account, how its promotions work and FAQ.`,
         copy: 'Click to copy',
         copied: 'Code copied',
         goTo: (name: string) => `Go to ${name}`,
@@ -81,6 +84,9 @@ export const discountUi = {
         metaTitle: (name: string, month: string, offer: string) => `Cod Reducere ${name} ${month}: ${offer}`,
         metaDescription: (name: string, offer: string, code: string | null) =>
             `Cod de reducere ${name} verificat: ${offer} (${code ? `cod ${code}` : 'fără cod, reducere automată'}). Cum aplici reducerea pas cu pas, prețuri pe fiecare cont și întrebări frecvente.`,
+        noOffer: 'Nicio reducere activă',
+        noOfferDescription: (name: string, month: string) =>
+            `Există un cod de reducere ${name} în ${month}? Momentan nu. Verificăm zilnic site-ul firmei: prețuri actuale pe fiecare cont, cum funcționează promoțiile și întrebări frecvente.`,
         copy: 'Apasă ca să copiezi',
         copied: 'Cod copiat',
         goTo: (name: string) => `Mergi la ${name}`,

@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Best Prop Trading Discount Codes 2026 | Exclusive Coupons Active Today',
-    description: 'The best discount codes for prop trading firms in 2026. Save up to 80% with our exclusive verified coupons. FTMO, FunderPro, TradingCult, and more.',
+    description: 'The best discount codes for prop trading firms in 2026. Save up to 75% with our exclusive verified coupons. FTMO, FunderPro, TradingCult, and more.',
     keywords: [
         'prop trading discount codes',
         'prop firm coupons',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     ],
     openGraph: {
         title: 'Best Prop Trading Discount Codes 2026 | Exclusive Coupons',
-        description: 'Save up to 80% with our exclusive verified coupons for the best prop firms.',
+        description: 'Save up to 75% with our exclusive verified coupons for the best prop firms.',
         type: 'website',
         locale: 'en_US',
         siteName: 'ProFirmsHub',

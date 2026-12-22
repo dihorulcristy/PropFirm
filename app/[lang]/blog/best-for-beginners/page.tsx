@@ -3,6 +3,7 @@ import Footer from '../../../components/Footer';
 import Link from 'next/link';
 import { ArrowLeft, Star, DollarSign, Users, Clock, Award, CheckCircle } from 'lucide-react';
 import type { Metadata } from 'next';
+import { allPropFirms } from '@/lib/firms-data';
 
 export const metadata: Metadata = {
     title: '10 Best Prop Firms for Beginners in 2026 (Easy to Pass) | ProFirmsHub',
@@ -149,7 +150,11 @@ const beginnerFirms = [
         bestFor: 'Beginners who need fast access to profits',
         pros: ['Same-day payouts', 'Multiple platforms', 'Weekly payouts', 'No time limit'],
     },
-];
+].map((firm) => {
+    // Offer, code and link come from lib/firms-data.ts so this page never shows an expired deal.
+    const live = allPropFirms.find((f) => f.name === firm.name);
+    return live ? { ...firm, discount: live.offer || 'No active discount', coupon: live.coupon, link: live.link } : firm;
+});
 
 export default function BestForBeginnersPage() {
     return (

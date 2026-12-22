@@ -24,7 +24,7 @@ export function loadDiscountPage(lang: DiscountLang, slug: string) {
     const content = getDiscountContent(lang, slug);
     const firm = getFirmBySlug(slug);
     if (!content || !firm) return null;
-    return { content, firm, offer: localizeOffer(lang, firm.offer) };
+    return { content, firm, offer: localizeOffer(lang, firm.offer) || discountUi[lang].noOffer };
 }
 
 export function discountMetadata(lang: DiscountLang, slug: string): Metadata {
@@ -34,7 +34,9 @@ export function discountMetadata(lang: DiscountLang, slug: string): Metadata {
     const ui = discountUi[lang];
     // Keep the title short: only the first offer when there are several ("A / B").
     const title = ui.metaTitle(firm.name, monthYear(lang), offer.split(' / ')[0]);
-    const description = ui.metaDescription(firm.name, offer, hasCouponCode(firm) ? firm.coupon : null);
+    const description = firm.offer
+        ? ui.metaDescription(firm.name, offer, hasCouponCode(firm) ? firm.coupon : null)
+        : ui.noOfferDescription(firm.name, monthYear(lang));
     const url = `${baseUrl}${discountPath(lang, slug)}`;
 
     // hreflang between the language versions that exist for this firm
@@ -236,10 +238,10 @@ export default function DiscountCodeView({ lang, slug }: { lang: DiscountLang; s
 
                     {/* Final CTA */}
                     <section className="bg-gradient-to-br from-emerald-600/20 to-blue-600/20 border-2 border-emerald-500/50 rounded-2xl p-8 mb-10 text-center">
-                        <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">{ui.ctaTitle(offer, firm.name)}</h2>
+                        <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">{firm.offer ? ui.ctaTitle(offer, firm.name) : firm.name}</h2>
                         {withCode
                             ? <p className="text-slate-300 mb-6">{ui.ctaCode} <span className="font-mono font-bold text-white">{firm.coupon}</span> {ui.ctaCodeAfter}</p>
-                            : <p className="text-slate-300 mb-6">{ui.ctaNoCode}</p>}
+                            : <p className="text-slate-300 mb-6">{firm.offer ? ui.ctaNoCode : ui.noCodeText}</p>}
                         {cta(true)}
                         <p className="mt-6">
                             <Link href={`/${lang}/prop-firm/${firm.slug}`} className="text-emerald-400 hover:text-emerald-300 underline">
@@ -257,7 +259,7 @@ export default function DiscountCodeView({ lang, slug }: { lang: DiscountLang; s
                                         <img src={f.logoUrl} alt={f.name} className="w-12 h-12 rounded-lg bg-white p-1 object-contain" />
                                         <div>
                                             <div className="text-white font-bold">{ui.card(f.name)}</div>
-                                            <div className="text-emerald-400 text-sm">{localizeOffer(lang, f.offer)}</div>
+                                            <div className="text-emerald-400 text-sm">{localizeOffer(lang, f.offer) || ui.noOffer}</div>
                                         </div>
                                     </Link>
                                 ))}
